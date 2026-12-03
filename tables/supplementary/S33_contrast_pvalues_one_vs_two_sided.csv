@@ -1,0 +1,15 @@
+tree,scheme,gene1,gene2,direction_chosen_from_data,supporting_contrasts,opposing_contrasts,total_contrasts,binomial_p_one_sided_as_implemented,binomial_p_one_sided_stored,binomial_p_two_sided_corrected,bh_p_one_sided_as_implemented,bh_p_two_sided_corrected
+core_tree (full loci),A_single_cluster,Hemagglutinin,Flagellin_structural,positive,33,13,46,0.0022669307910945236,0.0022669307910945236,0.004533861582189047,0.0075564359703150785,0.015112871940630157
+core_tree (full loci),A_single_cluster,T6SS_TssG,Flagellin_structural,positive,8,0,8,0.00390625,0.00390625,0.0078125,0.009765625,0.01953125
+core_tree (full loci),A_single_cluster,SrfA_family,SrfC_Virulence,positive,2,0,2,0.25,0.25,0.5,0.35714285714285715,0.7142857142857143
+core_tree (full loci),A_single_cluster,Hemagglutinin,CDI_Toxin,negative,1,3,4,0.3125,0.3125,0.625,0.3819444444444444,0.763888888888889
+core_tree (full loci),A_single_cluster,Hemagglutinin,T6SS_TssG,positive,6,2,8,0.14453125,0.14453125,0.2890625,0.24088541666666669,0.48177083333333337
+core_tree (full loci),A_single_cluster,AmpC_acquired_ESBL,Hemagglutinin,positive,3,3,6,0.65625,0.65625,1.0,0.65625,1.0
+core_tree (full loci),D_function_closure,Hemagglutinin_TPS,CDI_immunity,positive,14,8,22,0.14313936233520508,0.14313936233520508,0.28627872467041016,0.24088541666666669,0.48177083333333337
+core_tree (full loci),D_function_closure,CDI_effector,T6SS_TssG,negative,2,4,6,0.34375,0.34375,0.6875,0.3819444444444444,0.763888888888889
+core_tree (full loci),B_curated_family,Hemagglutinin_TPS,CDI_system_any,positive,43,19,62,0.0015780301255105297,0.0015780301255105297,0.0031560602510210594,0.0075564359703150785,0.015112871940630157
+core_tree (full loci),B_curated_family,Hemagglutinin_TPS,Flagellin_structural,positive,38,8,46,4.623849960694315e-06,4.623849960694315e-06,9.24769992138863e-06,4.623849960694315e-05,9.24769992138863e-05
+core_tree_halfloci,A_single_cluster,Hemagglutinin,Flagellin_structural,positive,33,13,46,0.0022669307910945236,0.0022669307910945236,0.004533861582189047,,
+core_tree_halfloci,A_single_cluster,T6SS_TssG,Flagellin_structural,positive,8,0,8,0.00390625,0.00390625,0.0078125,,
+core_tree_halfloci,B_curated_family,Hemagglutinin_TPS,CDI_system_any,positive,43,19,62,0.0015780301255105297,0.0015780301255105297,0.0031560602510210594,,
+core_tree_halfloci,B_curated_family,Hemagglutinin_TPS,Flagellin_structural,positive,38,8,46,4.623849960694315e-06,4.623849960694315e-06,9.24769992138863e-06,,

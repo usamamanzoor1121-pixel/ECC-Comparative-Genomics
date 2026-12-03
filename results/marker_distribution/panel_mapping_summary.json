@@ -1,0 +1,1928 @@
+{
+  "n_genomes": 148,
+  "original_keyword_targets": 16,
+  "mapping_reproduction": {
+    "Ribonuclease_E": {
+      "baseline_n_families": 4,
+      "recomputed_n_families": 4,
+      "match": true
+    },
+    "CTP_Synthase": {
+      "baseline_n_families": 2,
+      "recomputed_n_families": 2,
+      "match": true
+    },
+    "Beta_N_acetylhexosaminidase": {
+      "baseline_n_families": 2,
+      "recomputed_n_families": 2,
+      "match": true
+    },
+    "SrfA_family": {
+      "baseline_n_families": 2,
+      "recomputed_n_families": 2,
+      "match": true
+    },
+    "SrfC_Virulence": {
+      "baseline_n_families": 4,
+      "recomputed_n_families": 4,
+      "match": true
+    },
+    "CDI_Toxin": {
+      "baseline_n_families": 4,
+      "recomputed_n_families": 4,
+      "match": true
+    },
+    "TrmG_Methyltransferase": {
+      "baseline_n_families": 1,
+      "recomputed_n_families": 1,
+      "match": true
+    },
+    "Hemagglutinin": {
+      "baseline_n_families": 9,
+      "recomputed_n_families": 9,
+      "match": true
+    },
+    "Tyrosine_Recombinase": {
+      "baseline_n_families": 157,
+      "recomputed_n_families": 157,
+      "match": true
+    },
+    "PFL_Activating_Protein": {
+      "baseline_n_families": 1,
+      "recomputed_n_families": 1,
+      "match": true
+    },
+    "AraC_Regulator": {
+      "baseline_n_families": 43,
+      "recomputed_n_families": 43,
+      "match": true
+    },
+    "HTH_Domain_Protein": {
+      "baseline_n_families": 581,
+      "recomputed_n_families": 581,
+      "match": true
+    },
+    "TonB_Siderophore_Receptor": {
+      "baseline_n_families": 28,
+      "recomputed_n_families": 28,
+      "match": true
+    },
+    "Integrase_ARM_DNA_binding": {
+      "baseline_n_families": 8,
+      "recomputed_n_families": 8,
+      "match": true
+    },
+    "SrfB_Virulence": {
+      "baseline_n_families": 2,
+      "recomputed_n_families": 2,
+      "match": true
+    },
+    "FlhC_Flagellar_Regulator": {
+      "baseline_n_families": 5,
+      "recomputed_n_families": 5,
+      "match": true
+    }
+  },
+  "cross_target_ambiguous_families": [
+    {
+      "family_id": "ABR32_RS12825",
+      "targets": "CDI_Toxin; Hemagglutinin",
+      "n_targets": 2,
+      "partition": "persistent",
+      "n_genes": 122,
+      "n_genomes": 116,
+      "all_products": "hemagglutinin repeat-containing protein (n=83) | contact-dependent inhibition effector 16S rRNA endonuclease (n=30) | DNA/RNA non-specific endonuclease (n=5) | two-partner secretion domain-containing protein (n=4)"
+    },
+    {
+      "family_id": "ADC09_RS18305",
+      "targets": "AraC_Regulator; HTH_Domain_Protein",
+      "n_targets": 2,
+      "partition": "persistent",
+      "n_genes": 138,
+      "n_genomes": 138,
+      "all_products": "helix-turn-helix domain-containing protein (n=120) | AraC family transcriptional regulator (n=18)"
+    },
+    {
+      "family_id": "ADJ87_RS22665",
+      "targets": "AraC_Regulator; HTH_Domain_Protein",
+      "n_targets": 2,
+      "partition": "cloud",
+      "n_genes": 5,
+      "n_genomes": 5,
+      "all_products": "AraC family transcriptional regulator (n=4) | helix-turn-helix domain-containing protein (n=1)"
+    },
+    {
+      "family_id": "AWS52_RS18640",
+      "targets": "Integrase_ARM_DNA_binding; Tyrosine_Recombinase",
+      "n_targets": 2,
+      "partition": "cloud",
+      "n_genes": 11,
+      "n_genomes": 11,
+      "all_products": "phage integrase Arm DNA-binding domain-containing protein (n=8) | site-specific integrase (n=2) | tyrosine-type recombinase/integrase (n=1)"
+    },
+    {
+      "family_id": "DR74_RS01100",
+      "targets": "AraC_Regulator; HTH_Domain_Protein",
+      "n_targets": 2,
+      "partition": "persistent",
+      "n_genes": 126,
+      "n_genomes": 124,
+      "all_products": "helix-turn-helix domain-containing protein (n=124) | AraC family transcriptional regulator (n=2)"
+    },
+    {
+      "family_id": "DR74_RS02940",
+      "targets": "AraC_Regulator; HTH_Domain_Protein",
+      "n_targets": 2,
+      "partition": "persistent",
+      "n_genes": 121,
+      "n_genomes": 121,
+      "all_products": "helix-turn-helix transcriptional regulator (n=115) | AraC family transcriptional regulator (n=6)"
+    },
+    {
+      "family_id": "EC036_RS05765",
+      "targets": "AraC_Regulator; HTH_Domain_Protein",
+      "n_targets": 2,
+      "partition": "shell",
+      "n_genes": 101,
+      "n_genomes": 98,
+      "all_products": "AraC family transcriptional regulator (n=96) | helix-turn-helix domain-containing protein (n=5)"
+    },
+    {
+      "family_id": "GRI03_RS03710",
+      "targets": "AraC_Regulator; HTH_Domain_Protein",
+      "n_targets": 2,
+      "partition": "persistent",
+      "n_genes": 142,
+      "n_genomes": 142,
+      "all_products": "helix-turn-helix transcriptional regulator (n=122) | AraC family transcriptional regulator (n=18) | helix-turn-helix domain-containing protein (n=2)"
+    },
+    {
+      "family_id": "HWQ17_RS10940",
+      "targets": "SrfB_Virulence; SrfC_Virulence",
+      "n_targets": 2,
+      "partition": "cloud",
+      "n_genes": 1,
+      "n_genomes": 1,
+      "all_products": "virulence factor SrfB (n=1)"
+    },
+    {
+      "family_id": "LPV50_RS11620",
+      "targets": "AraC_Regulator; HTH_Domain_Protein",
+      "n_targets": 2,
+      "partition": "cloud",
+      "n_genes": 7,
+      "n_genomes": 7,
+      "all_products": "helix-turn-helix transcriptional regulator (n=5) | helix-turn-helix domain-containing protein (n=1) | AraC family transcriptional regulator (n=1)"
+    },
+    {
+      "family_id": "LPV54_RS23955",
+      "targets": "AraC_Regulator; HTH_Domain_Protein",
+      "n_targets": 2,
+      "partition": "cloud",
+      "n_genes": 2,
+      "n_genomes": 2,
+      "all_products": "AraC family transcriptional regulator (n=1) | helix-turn-helix domain-containing protein (n=1)"
+    },
+    {
+      "family_id": "P698_RS0104860",
+      "targets": "SrfB_Virulence; SrfC_Virulence",
+      "n_targets": 2,
+      "partition": "persistent",
+      "n_genes": 143,
+      "n_genomes": 143,
+      "all_products": "virulence factor SrfB (n=143)"
+    },
+    {
+      "family_id": "P698_RS0112020",
+      "targets": "AraC_Regulator; HTH_Domain_Protein",
+      "n_targets": 2,
+      "partition": "shell",
+      "n_genes": 25,
+      "n_genomes": 25,
+      "all_products": "AraC family transcriptional regulator (n=20) | helix-turn-helix transcriptional regulator (n=3) | helix-turn-helix domain-containing protein (n=2)"
+    },
+    {
+      "family_id": "P698_RS0116835",
+      "targets": "AraC_Regulator; HTH_Domain_Protein",
+      "n_targets": 2,
+      "partition": "shell",
+      "n_genes": 51,
+      "n_genomes": 51,
+      "all_products": "AraC family transcriptional regulator (n=36) | helix-turn-helix transcriptional regulator (n=15)"
+    }
+  ],
+  "single_cluster_matrix_reproduction": [
+    {
+      "gene": "Ribonuclease_E",
+      "baseline_n_present": 148,
+      "reproduced_n_present": 148,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "CTP_Synthase",
+      "baseline_n_present": 148,
+      "reproduced_n_present": 148,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "Beta_N_acetylhexosaminidase",
+      "baseline_n_present": 148,
+      "reproduced_n_present": 148,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "TrmG_Methyltransferase",
+      "baseline_n_present": 148,
+      "reproduced_n_present": 148,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "PFL_Activating_Protein",
+      "baseline_n_present": 148,
+      "reproduced_n_present": 148,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "FlhC_Flagellar_Regulator",
+      "baseline_n_present": 147,
+      "reproduced_n_present": 147,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "Hemagglutinin",
+      "baseline_n_present": 91,
+      "reproduced_n_present": 91,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "CDI_Toxin",
+      "baseline_n_present": 4,
+      "reproduced_n_present": 4,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "SrfA_family",
+      "baseline_n_present": 146,
+      "reproduced_n_present": 146,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "SrfB_Virulence",
+      "baseline_n_present": 0,
+      "reproduced_n_present": 0,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "SrfC_Virulence",
+      "baseline_n_present": 146,
+      "reproduced_n_present": 146,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "T6SS_TssG",
+      "baseline_n_present": 140,
+      "reproduced_n_present": 140,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "Enterobactin_EntC",
+      "baseline_n_present": 147,
+      "reproduced_n_present": 147,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "AmpC_intrinsic",
+      "baseline_n_present": 148,
+      "reproduced_n_present": 148,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "AmpC_acquired_ESBL",
+      "baseline_n_present": 6,
+      "reproduced_n_present": 6,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "Flagellin_structural",
+      "baseline_n_present": 102,
+      "reproduced_n_present": 102,
+      "n_genomes_differing": 0
+    },
+    {
+      "gene": "Fimbrial_FimA",
+      "baseline_n_present": 148,
+      "reproduced_n_present": 148,
+      "n_genomes_differing": 0
+    }
+  ],
+  "single_cluster_matrix_reproduced_exactly": true,
+  "targets_dropped_without_stated_reason": [
+    "Integrase_ARM_DNA_binding"
+  ],
+  "broad_domain_targets": {
+    "Tyrosine_Recombinase": 157,
+    "AraC_Regulator": 43,
+    "HTH_Domain_Protein": 581,
+    "TonB_Siderophore_Receptor": 28
+  },
+  "scheme_prevalence": {
+    "AmpC_acquired": {
+      "A_single_cluster_n": NaN,
+      "A_pct": NaN,
+      "B_curatedfam_n": 4.0,
+      "B_pct": 2.7,
+      "C_geneannot_n": 6.0,
+      "C_pct": 4.05,
+      "D_famclosure_n": 6.0,
+      "D_pct": 4.05,
+      "Dpure_famclosure_n": 6.0,
+      "Dpure_pct": 4.05
+    },
+    "AmpC_acquired_ESBL": {
+      "A_single_cluster_n": 6.0,
+      "A_pct": 4.05,
+      "B_curatedfam_n": NaN,
+      "B_pct": NaN,
+      "C_geneannot_n": NaN,
+      "C_pct": NaN,
+      "D_famclosure_n": NaN,
+      "D_pct": NaN,
+      "Dpure_famclosure_n": NaN,
+      "Dpure_pct": NaN
+    },
+    "AmpC_chromosomal": {
+      "A_single_cluster_n": NaN,
+      "A_pct": NaN,
+      "B_curatedfam_n": 148.0,
+      "B_pct": 100.0,
+      "C_geneannot_n": 148.0,
+      "C_pct": 100.0,
+      "D_famclosure_n": 148.0,
+      "D_pct": 100.0,
+      "Dpure_famclosure_n": 148.0,
+      "Dpure_pct": 100.0
+    },
+    "AmpC_intrinsic": {
+      "A_single_cluster_n": 148.0,
+      "A_pct": 100.0,
+      "B_curatedfam_n": NaN,
+      "B_pct": NaN,
+      "C_geneannot_n": NaN,
+      "C_pct": NaN,
+      "D_famclosure_n": NaN,
+      "D_pct": NaN,
+      "Dpure_famclosure_n": NaN,
+      "Dpure_pct": NaN
+    },
+    "Beta_N_acetylhexosaminidase": {
+      "A_single_cluster_n": 148.0,
+      "A_pct": 100.0,
+      "B_curatedfam_n": 147.0,
+      "B_pct": 99.32,
+      "C_geneannot_n": 148.0,
+      "C_pct": 100.0,
+      "D_famclosure_n": 148.0,
+      "D_pct": 100.0,
+      "Dpure_famclosure_n": 148.0,
+      "Dpure_pct": 100.0
+    },
+    "CDI_Toxin": {
+      "A_single_cluster_n": 4.0,
+      "A_pct": 2.7,
+      "B_curatedfam_n": NaN,
+      "B_pct": NaN,
+      "C_geneannot_n": NaN,
+      "C_pct": NaN,
+      "D_famclosure_n": NaN,
+      "D_pct": NaN,
+      "Dpure_famclosure_n": NaN,
+      "Dpure_pct": NaN
+    },
+    "CDI_effector": {
+      "A_single_cluster_n": NaN,
+      "A_pct": NaN,
+      "B_curatedfam_n": 1.0,
+      "B_pct": 0.68,
+      "C_geneannot_n": 31.0,
+      "C_pct": 20.95,
+      "D_famclosure_n": 117.0,
+      "D_pct": 79.05,
+      "Dpure_famclosure_n": 1.0,
+      "Dpure_pct": 0.68
+    },
+    "CDI_immunity": {
+      "A_single_cluster_n": NaN,
+      "A_pct": NaN,
+      "B_curatedfam_n": 75.0,
+      "B_pct": 50.68,
+      "C_geneannot_n": 102.0,
+      "C_pct": 68.92,
+      "D_famclosure_n": 104.0,
+      "D_pct": 70.27,
+      "Dpure_famclosure_n": 102.0,
+      "Dpure_pct": 68.92
+    },
+    "CDI_system_any": {
+      "A_single_cluster_n": NaN,
+      "A_pct": NaN,
+      "B_curatedfam_n": 75.0,
+      "B_pct": 50.68,
+      "C_geneannot_n": 106.0,
+      "C_pct": 71.62,
+      "D_famclosure_n": 132.0,
+      "D_pct": 89.19,
+      "Dpure_famclosure_n": 103.0,
+      "Dpure_pct": 69.59
+    },
+    "CTP_Synthase": {
+      "A_single_cluster_n": 148.0,
+      "A_pct": 100.0,
+      "B_curatedfam_n": 148.0,
+      "B_pct": 100.0,
+      "C_geneannot_n": 148.0,
+      "C_pct": 100.0,
+      "D_famclosure_n": 148.0,
+      "D_pct": 100.0,
+      "Dpure_famclosure_n": 148.0,
+      "Dpure_pct": 100.0
+    },
+    "CdiA_toxin_named": {
+      "A_single_cluster_n": NaN,
+      "A_pct": NaN,
+      "B_curatedfam_n": 1.0,
+      "B_pct": 0.68,
+      "C_geneannot_n": 1.0,
+      "C_pct": 0.68,
+      "D_famclosure_n": 1.0,
+      "D_pct": 0.68,
+      "Dpure_famclosure_n": 1.0,
+      "Dpure_pct": 0.68
+    },
+    "Enterobactin_EntC": {
+      "A_single_cluster_n": 147.0,
+      "A_pct": 99.32,
+      "B_curatedfam_n": 147.0,
+      "B_pct": 99.32,
+      "C_geneannot_n": 147.0,
+      "C_pct": 99.32,
+      "D_famclosure_n": 147.0,
+      "D_pct": 99.32,
+      "Dpure_famclosure_n": 147.0,
+      "Dpure_pct": 99.32
+    },
+    "Fimbrial_FimA": {
+      "A_single_cluster_n": 148.0,
+      "A_pct": 100.0,
+      "B_curatedfam_n": 148.0,
+      "B_pct": 100.0,
+      "C_geneannot_n": 148.0,
+      "C_pct": 100.0,
+      "D_famclosure_n": 148.0,
+      "D_pct": 100.0,
+      "Dpure_famclosure_n": 148.0,
+      "Dpure_pct": 100.0
+    },
+    "Flagellin_structural": {
+      "A_single_cluster_n": 102.0,
+      "A_pct": 68.92,
+      "B_curatedfam_n": 102.0,
+      "B_pct": 68.92,
+      "C_geneannot_n": 148.0,
+      "C_pct": 100.0,
+      "D_famclosure_n": 148.0,
+      "D_pct": 100.0,
+      "Dpure_famclosure_n": 148.0,
+      "Dpure_pct": 100.0
+    },
+    "FlhC_Flagellar_Regulator": {
+      "A_single_cluster_n": 147.0,
+      "A_pct": 99.32,
+      "B_curatedfam_n": 147.0,
+      "B_pct": 99.32,
+      "C_geneannot_n": 147.0,
+      "C_pct": 99.32,
+      "D_famclosure_n": 147.0,
+      "D_pct": 99.32,
+      "Dpure_famclosure_n": 147.0,
+      "Dpure_pct": 99.32
+    },
+    "Hemagglutinin": {
+      "A_single_cluster_n": 91.0,
+      "A_pct": 61.49,
+      "B_curatedfam_n": NaN,
+      "B_pct": NaN,
+      "C_geneannot_n": NaN,
+      "C_pct": NaN,
+      "D_famclosure_n": NaN,
+      "D_pct": NaN,
+      "Dpure_famclosure_n": NaN,
+      "Dpure_pct": NaN
+    },
+    "Hemagglutinin_TPS": {
+      "A_single_cluster_n": NaN,
+      "A_pct": NaN,
+      "B_curatedfam_n": 86.0,
+      "B_pct": 58.11,
+      "C_geneannot_n": 118.0,
+      "C_pct": 79.73,
+      "D_famclosure_n": 126.0,
+      "D_pct": 85.14,
+      "Dpure_famclosure_n": 126.0,
+      "Dpure_pct": 85.14
+    },
+    "PFL_Activating_Protein": {
+      "A_single_cluster_n": 148.0,
+      "A_pct": 100.0,
+      "B_curatedfam_n": 148.0,
+      "B_pct": 100.0,
+      "C_geneannot_n": 147.0,
+      "C_pct": 99.32,
+      "D_famclosure_n": 148.0,
+      "D_pct": 100.0,
+      "Dpure_famclosure_n": 148.0,
+      "Dpure_pct": 100.0
+    },
+    "Ribonuclease_E": {
+      "A_single_cluster_n": 148.0,
+      "A_pct": 100.0,
+      "B_curatedfam_n": 148.0,
+      "B_pct": 100.0,
+      "C_geneannot_n": 148.0,
+      "C_pct": 100.0,
+      "D_famclosure_n": 148.0,
+      "D_pct": 100.0,
+      "Dpure_famclosure_n": 148.0,
+      "Dpure_pct": 100.0
+    },
+    "SrfA_family": {
+      "A_single_cluster_n": 146.0,
+      "A_pct": 98.65,
+      "B_curatedfam_n": 146.0,
+      "B_pct": 98.65,
+      "C_geneannot_n": 146.0,
+      "C_pct": 98.65,
+      "D_famclosure_n": 146.0,
+      "D_pct": 98.65,
+      "Dpure_famclosure_n": 146.0,
+      "Dpure_pct": 98.65
+    },
+    "SrfB_Virulence": {
+      "A_single_cluster_n": 0.0,
+      "A_pct": 0.0,
+      "B_curatedfam_n": 143.0,
+      "B_pct": 96.62,
+      "C_geneannot_n": 144.0,
+      "C_pct": 97.3,
+      "D_famclosure_n": 144.0,
+      "D_pct": 97.3,
+      "Dpure_famclosure_n": 144.0,
+      "Dpure_pct": 97.3
+    },
+    "SrfC_Virulence": {
+      "A_single_cluster_n": 146.0,
+      "A_pct": 98.65,
+      "B_curatedfam_n": 146.0,
+      "B_pct": 98.65,
+      "C_geneannot_n": 146.0,
+      "C_pct": 98.65,
+      "D_famclosure_n": 146.0,
+      "D_pct": 98.65,
+      "Dpure_famclosure_n": 146.0,
+      "Dpure_pct": 98.65
+    },
+    "T6SS_TssG": {
+      "A_single_cluster_n": 140.0,
+      "A_pct": 94.59,
+      "B_curatedfam_n": 140.0,
+      "B_pct": 94.59,
+      "C_geneannot_n": 142.0,
+      "C_pct": 95.95,
+      "D_famclosure_n": 142.0,
+      "D_pct": 95.95,
+      "Dpure_famclosure_n": 142.0,
+      "Dpure_pct": 95.95
+    },
+    "T6SS_core": {
+      "A_single_cluster_n": NaN,
+      "A_pct": NaN,
+      "B_curatedfam_n": 140.0,
+      "B_pct": 94.59,
+      "C_geneannot_n": 148.0,
+      "C_pct": 100.0,
+      "D_famclosure_n": 148.0,
+      "D_pct": 100.0,
+      "Dpure_famclosure_n": 148.0,
+      "Dpure_pct": 100.0
+    },
+    "TrmG_Methyltransferase": {
+      "A_single_cluster_n": 148.0,
+      "A_pct": 100.0,
+      "B_curatedfam_n": 148.0,
+      "B_pct": 100.0,
+      "C_geneannot_n": 148.0,
+      "C_pct": 100.0,
+      "D_famclosure_n": 148.0,
+      "D_pct": 100.0,
+      "Dpure_famclosure_n": 148.0,
+      "Dpure_pct": 100.0
+    }
+  },
+  "schemeB_family_choices": {
+    "Ribonuclease_E": {
+      "family_id": "P698_RS0102270",
+      "frac_members_matching": 1.0,
+      "n_genomes": 148,
+      "n_candidate_families": 4,
+      "n_families_with_frac_ge_0.8": 4,
+      "fallback_used": false
+    },
+    "CTP_Synthase": {
+      "family_id": "ADB56_RS10010",
+      "frac_members_matching": 1.0,
+      "n_genomes": 148,
+      "n_candidate_families": 2,
+      "n_families_with_frac_ge_0.8": 2,
+      "fallback_used": false
+    },
+    "Beta_N_acetylhexosaminidase": {
+      "family_id": "DR74_RS15405",
+      "frac_members_matching": 1.0,
+      "n_genomes": 147,
+      "n_candidate_families": 2,
+      "n_families_with_frac_ge_0.8": 2,
+      "fallback_used": false
+    },
+    "TrmG_Methyltransferase": {
+      "family_id": "P698_RS0108095",
+      "frac_members_matching": 1.0,
+      "n_genomes": 148,
+      "n_candidate_families": 1,
+      "n_families_with_frac_ge_0.8": 1,
+      "fallback_used": false
+    },
+    "PFL_Activating_Protein": {
+      "family_id": "P698_RS0112320",
+      "frac_members_matching": 0.993,
+      "n_genomes": 148,
+      "n_candidate_families": 1,
+      "n_families_with_frac_ge_0.8": 1,
+      "fallback_used": false
+    },
+    "FlhC_Flagellar_Regulator": {
+      "family_id": "P698_RS0103300",
+      "frac_members_matching": 1.0,
+      "n_genomes": 147,
+      "n_candidate_families": 5,
+      "n_families_with_frac_ge_0.8": 5,
+      "fallback_used": false
+    },
+    "Fimbrial_FimA": {
+      "family_id": "DR74_RS19350",
+      "frac_members_matching": 1.0,
+      "n_genomes": 148,
+      "n_candidate_families": 2,
+      "n_families_with_frac_ge_0.8": 1,
+      "fallback_used": false
+    },
+    "Enterobactin_EntC": {
+      "family_id": "DR74_RS18600",
+      "frac_members_matching": 1.0,
+      "n_genomes": 147,
+      "n_candidate_families": 1,
+      "n_families_with_frac_ge_0.8": 1,
+      "fallback_used": false
+    },
+    "AmpC_chromosomal": {
+      "family_id": "L8P05_RS20430",
+      "frac_members_matching": 1.0,
+      "n_genomes": 148,
+      "n_candidate_families": 2,
+      "n_families_with_frac_ge_0.8": 2,
+      "fallback_used": false
+    },
+    "AmpC_acquired": {
+      "family_id": "DD600_RS24445",
+      "frac_members_matching": 1.0,
+      "n_genomes": 4,
+      "n_candidate_families": 2,
+      "n_families_with_frac_ge_0.8": 2,
+      "fallback_used": false
+    },
+    "Flagellin_structural": {
+      "family_id": "CGQ17_RS18255",
+      "frac_members_matching": 1.0,
+      "n_genomes": 102,
+      "n_candidate_families": 37,
+      "n_families_with_frac_ge_0.8": 34,
+      "fallback_used": false
+    },
+    "T6SS_core": {
+      "family_id": "DR74_RS09860",
+      "frac_members_matching": 1.0,
+      "n_genomes": 140,
+      "n_candidate_families": 167,
+      "n_families_with_frac_ge_0.8": 151,
+      "fallback_used": false
+    },
+    "T6SS_TssG": {
+      "family_id": "DR74_RS09860",
+      "frac_members_matching": 1.0,
+      "n_genomes": 140,
+      "n_candidate_families": 12,
+      "n_families_with_frac_ge_0.8": 12,
+      "fallback_used": false
+    },
+    "CDI_effector": {
+      "family_id": "P698_RS23625",
+      "frac_members_matching": 1.0,
+      "n_genomes": 1,
+      "n_candidate_families": 2,
+      "n_families_with_frac_ge_0.8": 1,
+      "fallback_used": false
+    },
+    "CDI_immunity": {
+      "family_id": "DR74_RS25060",
+      "frac_members_matching": 1.0,
+      "n_genomes": 75,
+      "n_candidate_families": 11,
+      "n_families_with_frac_ge_0.8": 10,
+      "fallback_used": false
+    },
+    "CDI_system_any": {
+      "family_id": "DR74_RS25060",
+      "frac_members_matching": 1.0,
+      "n_genomes": 75,
+      "n_candidate_families": 13,
+      "n_families_with_frac_ge_0.8": 11,
+      "fallback_used": false
+    },
+    "CdiA_toxin_named": {
+      "family_id": "P698_RS23625",
+      "frac_members_matching": 1.0,
+      "n_genomes": 1,
+      "n_candidate_families": 1,
+      "n_families_with_frac_ge_0.8": 1,
+      "fallback_used": false
+    },
+    "Hemagglutinin_TPS": {
+      "family_id": "SG72_RS04870",
+      "frac_members_matching": 0.966,
+      "n_genomes": 86,
+      "n_candidate_families": 9,
+      "n_families_with_frac_ge_0.8": 7,
+      "fallback_used": false
+    },
+    "SrfA_family": {
+      "family_id": "P698_RS0104865",
+      "frac_members_matching": 0.993,
+      "n_genomes": 146,
+      "n_candidate_families": 2,
+      "n_families_with_frac_ge_0.8": 2,
+      "fallback_used": false
+    },
+    "SrfB_Virulence": {
+      "family_id": "P698_RS0104860",
+      "frac_members_matching": 1.0,
+      "n_genomes": 143,
+      "n_candidate_families": 2,
+      "n_families_with_frac_ge_0.8": 2,
+      "fallback_used": false
+    },
+    "SrfC_Virulence": {
+      "family_id": "DR74_RS13555",
+      "frac_members_matching": 1.0,
+      "n_genomes": 146,
+      "n_candidate_families": 2,
+      "n_families_with_frac_ge_0.8": 2,
+      "fallback_used": false
+    }
+  },
+  "functional_definition_diagnostics": {
+    "Ribonuclease_E": {
+      "include_regex": "ribonuclease e\\b|rnase e\\b",
+      "exclude_regex": null,
+      "n_genes_annotated": 589,
+      "n_families_touched": 4,
+      "n_genomes_gene_level_C": 148,
+      "prevalence_pct_C": 100.0,
+      "n_genomes_family_closure_D": 148,
+      "prevalence_pct_D": 100.0,
+      "n_families_passing_purity": 4,
+      "n_genomes_family_closure_Dpure": 148,
+      "prevalence_pct_Dpure": 100.0,
+      "n_distinct_products": 4,
+      "top_products": {
+        "ribonuclease E inhibitor RraB": 148,
+        "ribonuclease E": 148,
+        "ribonuclease E activity regulator RraA": 148,
+        "RNase E specificity factor CsrD": 145
+      },
+      "families_top10": [
+        {
+          "family_id": "M8N56_RS04160",
+          "n_members_matching": 148,
+          "family_n_genes": 150,
+          "frac_members_matching": 0.987,
+          "family_n_genomes": 148
+        },
+        {
+          "family_id": "P698_RS0102270",
+          "n_members_matching": 148,
+          "family_n_genes": 148,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 148
+        },
+        {
+          "family_id": "P698_RS0116940",
+          "n_members_matching": 148,
+          "family_n_genes": 148,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 148
+        },
+        {
+          "family_id": "DR74_RS04365",
+          "n_members_matching": 145,
+          "family_n_genes": 145,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 145
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 100.0
+    },
+    "CTP_Synthase": {
+      "include_regex": "ctp synth(?:ase|etase)",
+      "exclude_regex": null,
+      "n_genes_annotated": 296,
+      "n_families_touched": 2,
+      "n_genomes_gene_level_C": 148,
+      "prevalence_pct_C": 100.0,
+      "n_genomes_family_closure_D": 148,
+      "prevalence_pct_D": 100.0,
+      "n_families_passing_purity": 2,
+      "n_genomes_family_closure_Dpure": 148,
+      "prevalence_pct_Dpure": 100.0,
+      "n_distinct_products": 3,
+      "top_products": {
+        "glutamine hydrolyzing CTP synthase": 148,
+        "CTP synthase C-terminal region-related (seleno)protein": 145,
+        "CTP synthase": 3
+      },
+      "families_top10": [
+        {
+          "family_id": "ADB56_RS10010",
+          "n_members_matching": 148,
+          "family_n_genes": 148,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 148
+        },
+        {
+          "family_id": "P698_RS0110775",
+          "n_members_matching": 148,
+          "family_n_genes": 148,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 148
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 100.0
+    },
+    "Beta_N_acetylhexosaminidase": {
+      "include_regex": "hexosaminidase",
+      "exclude_regex": null,
+      "n_genes_annotated": 292,
+      "n_families_touched": 2,
+      "n_genomes_gene_level_C": 148,
+      "prevalence_pct_C": 100.0,
+      "n_genomes_family_closure_D": 148,
+      "prevalence_pct_D": 100.0,
+      "n_families_passing_purity": 2,
+      "n_genomes_family_closure_Dpure": 148,
+      "prevalence_pct_Dpure": 100.0,
+      "n_distinct_products": 1,
+      "top_products": {
+        "beta-N-acetylhexosaminidase": 292
+      },
+      "families_top10": [
+        {
+          "family_id": "DR74_RS15405",
+          "n_members_matching": 147,
+          "family_n_genes": 147,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 147
+        },
+        {
+          "family_id": "P698_RS0102335",
+          "n_members_matching": 145,
+          "family_n_genes": 145,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 145
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 99.3
+    },
+    "TrmG_Methyltransferase": {
+      "include_regex": "\\btrmg\\b|\\btrm7\\b|\\brlmn\\b",
+      "exclude_regex": null,
+      "n_genes_annotated": 148,
+      "n_families_touched": 1,
+      "n_genomes_gene_level_C": 148,
+      "prevalence_pct_C": 100.0,
+      "n_genomes_family_closure_D": 148,
+      "prevalence_pct_D": 100.0,
+      "n_families_passing_purity": 1,
+      "n_genomes_family_closure_Dpure": 148,
+      "prevalence_pct_Dpure": 100.0,
+      "n_distinct_products": 2,
+      "top_products": {
+        "dual-specificity RNA methyltransferase RlmN": 92,
+        "bifunctional tRNA (adenosine(37)-C2)-methyltransferase TrmG/ribosomal RNA large subunit methyltransferase RlmN": 56
+      },
+      "families_top10": [
+        {
+          "family_id": "P698_RS0108095",
+          "n_members_matching": 148,
+          "family_n_genes": 148,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 148
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 100.0
+    },
+    "PFL_Activating_Protein": {
+      "include_regex": "pyruvate formate.?lyase.*activat|formate.?lyase.*activat",
+      "exclude_regex": null,
+      "n_genes_annotated": 147,
+      "n_families_touched": 1,
+      "n_genomes_gene_level_C": 147,
+      "prevalence_pct_C": 99.32,
+      "n_genomes_family_closure_D": 148,
+      "prevalence_pct_D": 100.0,
+      "n_families_passing_purity": 1,
+      "n_genomes_family_closure_Dpure": 148,
+      "prevalence_pct_Dpure": 100.0,
+      "n_distinct_products": 1,
+      "top_products": {
+        "pyruvate formate lyase 1-activating protein": 147
+      },
+      "families_top10": [
+        {
+          "family_id": "P698_RS0112320",
+          "n_members_matching": 147,
+          "family_n_genes": 148,
+          "frac_members_matching": 0.993,
+          "family_n_genomes": 148
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 100.0
+    },
+    "FlhC_Flagellar_Regulator": {
+      "include_regex": "\\bflhc\\b",
+      "exclude_regex": null,
+      "n_genes_annotated": 231,
+      "n_families_touched": 5,
+      "n_genomes_gene_level_C": 147,
+      "prevalence_pct_C": 99.32,
+      "n_genomes_family_closure_D": 147,
+      "prevalence_pct_D": 99.32,
+      "n_families_passing_purity": 5,
+      "n_genomes_family_closure_Dpure": 147,
+      "prevalence_pct_Dpure": 99.32,
+      "n_distinct_products": 2,
+      "top_products": {
+        "flagellar transcriptional regulator FlhC": 225,
+        "FlhC family transcriptional regulator": 6
+      },
+      "families_top10": [
+        {
+          "family_id": "P698_RS0103300",
+          "n_members_matching": 148,
+          "family_n_genes": 148,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 147
+        },
+        {
+          "family_id": "DR74_RS09505",
+          "n_members_matching": 77,
+          "family_n_genes": 77,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 77
+        },
+        {
+          "family_id": "LGR88_RS25985",
+          "n_members_matching": 3,
+          "family_n_genes": 3,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 3
+        },
+        {
+          "family_id": "DM877_RS15520",
+          "n_members_matching": 2,
+          "family_n_genes": 2,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 2
+        },
+        {
+          "family_id": "HWQ17_RS10845",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 100.0
+    },
+    "Fimbrial_FimA": {
+      "include_regex": "type 1 fimbrial major subunit|\\bfima\\b",
+      "exclude_regex": null,
+      "n_genes_annotated": 149,
+      "n_families_touched": 2,
+      "n_genomes_gene_level_C": 148,
+      "prevalence_pct_C": 100.0,
+      "n_genomes_family_closure_D": 148,
+      "prevalence_pct_D": 100.0,
+      "n_families_passing_purity": 1,
+      "n_genomes_family_closure_Dpure": 148,
+      "prevalence_pct_Dpure": 100.0,
+      "n_distinct_products": 2,
+      "top_products": {
+        "type 1 fimbrial major subunit FimA": 148,
+        "pilus assembly protein FimA": 1
+      },
+      "families_top10": [
+        {
+          "family_id": "DR74_RS19350",
+          "n_members_matching": 148,
+          "family_n_genes": 148,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 148
+        },
+        {
+          "family_id": "CS906_RS25560",
+          "n_members_matching": 1,
+          "family_n_genes": 64,
+          "frac_members_matching": 0.016,
+          "family_n_genomes": 62
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 100.0
+    },
+    "Enterobactin_EntC": {
+      "include_regex": "isochorismate synthase entc|\\bentc\\b",
+      "exclude_regex": null,
+      "n_genes_annotated": 147,
+      "n_families_touched": 1,
+      "n_genomes_gene_level_C": 147,
+      "prevalence_pct_C": 99.32,
+      "n_genomes_family_closure_D": 147,
+      "prevalence_pct_D": 99.32,
+      "n_families_passing_purity": 1,
+      "n_genomes_family_closure_Dpure": 147,
+      "prevalence_pct_Dpure": 99.32,
+      "n_distinct_products": 1,
+      "top_products": {
+        "isochorismate synthase EntC": 147
+      },
+      "families_top10": [
+        {
+          "family_id": "DR74_RS18600",
+          "n_members_matching": 147,
+          "family_n_genes": 147,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 147
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 100.0
+    },
+    "AmpC_chromosomal": {
+      "include_regex": "class c beta-lactamase|cephalosporin-hydrolyzing class c|\\bampc\\b",
+      "exclude_regex": "extended-spectrum class c|\\bdha-|\\bcmy-",
+      "n_genes_annotated": 150,
+      "n_families_touched": 2,
+      "n_genomes_gene_level_C": 148,
+      "prevalence_pct_C": 100.0,
+      "n_genomes_family_closure_D": 148,
+      "prevalence_pct_D": 100.0,
+      "n_families_passing_purity": 2,
+      "n_genomes_family_closure_Dpure": 148,
+      "prevalence_pct_Dpure": 100.0,
+      "n_distinct_products": 27,
+      "top_products": {
+        "CMH family class C beta-lactamase": 57,
+        "class C beta-lactamase CMH-4": 16,
+        "ACT family cephalosporin-hydrolyzing class C beta-lactamase": 11,
+        "class C beta-lactamase CMH-24": 10,
+        "inhibitor-resistant carbapenem-hydrolyzing class C beta-lactamase CMH-3": 6,
+        "class C beta-lactamase CMH-15": 5,
+        "class C beta-lactamase CMH-18": 5,
+        "class C beta-lactamase CMH-9": 5
+      },
+      "families_top10": [
+        {
+          "family_id": "L8P05_RS20430",
+          "n_members_matching": 149,
+          "family_n_genes": 149,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 148
+        },
+        {
+          "family_id": "DM877_RS25960",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 100.0
+    },
+    "AmpC_acquired": {
+      "include_regex": "extended-spectrum class c beta-lactamase",
+      "exclude_regex": null,
+      "n_genes_annotated": 6,
+      "n_families_touched": 2,
+      "n_genomes_gene_level_C": 6,
+      "prevalence_pct_C": 4.05,
+      "n_genomes_family_closure_D": 6,
+      "prevalence_pct_D": 4.05,
+      "n_families_passing_purity": 2,
+      "n_genomes_family_closure_Dpure": 6,
+      "prevalence_pct_Dpure": 4.05,
+      "n_distinct_products": 3,
+      "top_products": {
+        "extended-spectrum class C beta-lactamase DHA-1": 4,
+        "extended-spectrum class C beta-lactamase CMY-4": 1,
+        "extended-spectrum class C beta-lactamase CMY-6": 1
+      },
+      "families_top10": [
+        {
+          "family_id": "DD600_RS24445",
+          "n_members_matching": 4,
+          "family_n_genes": 4,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 4
+        },
+        {
+          "family_id": "LGR88_RS25590",
+          "n_members_matching": 2,
+          "family_n_genes": 2,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 2
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 66.7
+    },
+    "Flagellin_structural": {
+      "include_regex": "^flagellin$|flagellin flic|flic/fljb family flagellin|flagellin n-terminal helical domain",
+      "exclude_regex": "methylase|chaperone|hook|export|biosynthesis",
+      "n_genes_annotated": 250,
+      "n_families_touched": 37,
+      "n_genomes_gene_level_C": 148,
+      "prevalence_pct_C": 100.0,
+      "n_genomes_family_closure_D": 148,
+      "prevalence_pct_D": 100.0,
+      "n_families_passing_purity": 34,
+      "n_genomes_family_closure_Dpure": 148,
+      "prevalence_pct_Dpure": 100.0,
+      "n_distinct_products": 4,
+      "top_products": {
+        "flagellin N-terminal helical domain-containing protein": 129,
+        "flagellin FliC": 82,
+        "flagellin": 27,
+        "FliC/FljB family flagellin": 12
+      },
+      "families_top10": [
+        {
+          "family_id": "CGQ17_RS18255",
+          "n_members_matching": 102,
+          "family_n_genes": 102,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 102
+        },
+        {
+          "family_id": "YA49_RS21385",
+          "n_members_matching": 1,
+          "family_n_genes": 59,
+          "frac_members_matching": 0.017,
+          "family_n_genomes": 58
+        },
+        {
+          "family_id": "ABR35_RS24785",
+          "n_members_matching": 3,
+          "family_n_genes": 42,
+          "frac_members_matching": 0.071,
+          "family_n_genomes": 42
+        },
+        {
+          "family_id": "EC036_RS14540",
+          "n_members_matching": 23,
+          "family_n_genes": 23,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 23
+        },
+        {
+          "family_id": "DR74_RS09400",
+          "n_members_matching": 20,
+          "family_n_genes": 20,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 20
+        },
+        {
+          "family_id": "ABR35_RS21140",
+          "n_members_matching": 16,
+          "family_n_genes": 16,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 16
+        },
+        {
+          "family_id": "ASV16_RS05375",
+          "n_members_matching": 12,
+          "family_n_genes": 12,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 12
+        },
+        {
+          "family_id": "ADB56_RS18050",
+          "n_members_matching": 13,
+          "family_n_genes": 13,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 7
+        },
+        {
+          "family_id": "AKL24_RS11075",
+          "n_members_matching": 1,
+          "family_n_genes": 6,
+          "frac_members_matching": 0.167,
+          "family_n_genomes": 6
+        },
+        {
+          "family_id": "AKL24_RS11160",
+          "n_members_matching": 6,
+          "family_n_genes": 6,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 6
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 68.9
+    },
+    "T6SS_core": {
+      "include_regex": "type vi secretion system",
+      "exclude_regex": "effector|immunity|amidase|adaptor",
+      "n_genes_annotated": 3808,
+      "n_families_touched": 167,
+      "n_genomes_gene_level_C": 148,
+      "prevalence_pct_C": 100.0,
+      "n_genomes_family_closure_D": 148,
+      "prevalence_pct_D": 100.0,
+      "n_families_passing_purity": 158,
+      "n_genomes_family_closure_Dpure": 148,
+      "prevalence_pct_Dpure": 100.0,
+      "n_distinct_products": 29,
+      "top_products": {
+        "type VI secretion system Vgr family protein": 405,
+        "type VI secretion system contractile sheath small subunit": 317,
+        "type VI secretion system contractile sheath large subunit": 287,
+        "type VI secretion system baseplate subunit TssE": 278,
+        "type VI secretion system lipoprotein TssJ": 273,
+        "type VI secretion system baseplate subunit TssK": 272,
+        "type VI secretion system baseplate subunit TssG": 268,
+        "type VI secretion system protein TssA": 262
+      },
+      "families_top10": [
+        {
+          "family_id": "DR74_RS09860",
+          "n_members_matching": 141,
+          "family_n_genes": 141,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 140
+        },
+        {
+          "family_id": "DR74_RS09855",
+          "n_members_matching": 138,
+          "family_n_genes": 139,
+          "frac_members_matching": 0.993,
+          "family_n_genomes": 139
+        },
+        {
+          "family_id": "DR74_RS09875",
+          "n_members_matching": 139,
+          "family_n_genes": 139,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 139
+        },
+        {
+          "family_id": "P698_RS0103980",
+          "n_members_matching": 139,
+          "family_n_genes": 139,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 139
+        },
+        {
+          "family_id": "AWS52_RS01125",
+          "n_members_matching": 138,
+          "family_n_genes": 139,
+          "frac_members_matching": 0.993,
+          "family_n_genomes": 138
+        },
+        {
+          "family_id": "DR74_RS09865",
+          "n_members_matching": 138,
+          "family_n_genes": 138,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 138
+        },
+        {
+          "family_id": "DR74_RS09935",
+          "n_members_matching": 138,
+          "family_n_genes": 138,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 138
+        },
+        {
+          "family_id": "DR74_RS09940",
+          "n_members_matching": 138,
+          "family_n_genes": 138,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 138
+        },
+        {
+          "family_id": "JJQ17_RS21955",
+          "n_members_matching": 138,
+          "family_n_genes": 138,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 138
+        },
+        {
+          "family_id": "P698_RS0103890",
+          "n_members_matching": 138,
+          "family_n_genes": 138,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 138
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 94.6
+    },
+    "T6SS_TssG": {
+      "include_regex": "type vi secretion system baseplate subunit tssg",
+      "exclude_regex": null,
+      "n_genes_annotated": 268,
+      "n_families_touched": 12,
+      "n_genomes_gene_level_C": 142,
+      "prevalence_pct_C": 95.95,
+      "n_genomes_family_closure_D": 142,
+      "prevalence_pct_D": 95.95,
+      "n_families_passing_purity": 12,
+      "n_genomes_family_closure_Dpure": 142,
+      "prevalence_pct_Dpure": 95.95,
+      "n_distinct_products": 1,
+      "top_products": {
+        "type VI secretion system baseplate subunit TssG": 268
+      },
+      "families_top10": [
+        {
+          "family_id": "DR74_RS09860",
+          "n_members_matching": 141,
+          "family_n_genes": 141,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 140
+        },
+        {
+          "family_id": "DR74_RS13740",
+          "n_members_matching": 91,
+          "family_n_genes": 91,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 89
+        },
+        {
+          "family_id": "SD66_RS18440",
+          "n_members_matching": 11,
+          "family_n_genes": 11,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 11
+        },
+        {
+          "family_id": "ASV00_RS18980",
+          "n_members_matching": 10,
+          "family_n_genes": 10,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 10
+        },
+        {
+          "family_id": "L8P35_RS17960",
+          "n_members_matching": 4,
+          "family_n_genes": 4,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 4
+        },
+        {
+          "family_id": "CIW68_RS07680",
+          "n_members_matching": 3,
+          "family_n_genes": 3,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 3
+        },
+        {
+          "family_id": "HWQ14_RS02010",
+          "n_members_matching": 2,
+          "family_n_genes": 2,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 2
+        },
+        {
+          "family_id": "JW313_RS22805",
+          "n_members_matching": 2,
+          "family_n_genes": 2,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 2
+        },
+        {
+          "family_id": "DP202_RS07705",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        },
+        {
+          "family_id": "EWI30_RS15240",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 98.6
+    },
+    "CDI_effector": {
+      "include_regex": "contact-dependent inhibition toxin|contact-dependent inhibition effector|contact-dependent growth inhibition.{0,30}(toxin|effector)|\\bcdia\\b|\\bcdib\\b",
+      "exclude_regex": "immunity",
+      "n_genes_annotated": 31,
+      "n_families_touched": 2,
+      "n_genomes_gene_level_C": 31,
+      "prevalence_pct_C": 20.95,
+      "n_genomes_family_closure_D": 117,
+      "prevalence_pct_D": 79.05,
+      "n_families_passing_purity": 1,
+      "n_genomes_family_closure_Dpure": 1,
+      "prevalence_pct_Dpure": 0.68,
+      "n_distinct_products": 2,
+      "top_products": {
+        "contact-dependent inhibition effector 16S rRNA endonuclease": 30,
+        "contact-dependent inhibition toxin CdiA": 1
+      },
+      "families_top10": [
+        {
+          "family_id": "ABR32_RS12825",
+          "n_members_matching": 30,
+          "family_n_genes": 122,
+          "frac_members_matching": 0.246,
+          "family_n_genomes": 116
+        },
+        {
+          "family_id": "P698_RS23625",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 99.1
+    },
+    "CDI_immunity": {
+      "include_regex": "contact-dependent growth inhibition system immunity|cdi toxin immunity|\\bcdii\\b|toxin.?immunity protein system",
+      "exclude_regex": null,
+      "n_genes_annotated": 147,
+      "n_families_touched": 11,
+      "n_genomes_gene_level_C": 102,
+      "prevalence_pct_C": 68.92,
+      "n_genomes_family_closure_D": 104,
+      "prevalence_pct_D": 70.27,
+      "n_families_passing_purity": 10,
+      "n_genomes_family_closure_Dpure": 102,
+      "prevalence_pct_Dpure": 68.92,
+      "n_distinct_products": 4,
+      "top_products": {
+        "contact-dependent growth inhibition system immunity protein": 110,
+        "toxin-immunity protein system imunity protein CdiI": 32,
+        "ribonuclease toxin immunity protein CdiI": 3,
+        "CDI toxin immunity protein": 2
+      },
+      "families_top10": [
+        {
+          "family_id": "DR74_RS25060",
+          "n_members_matching": 76,
+          "family_n_genes": 76,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 75
+        },
+        {
+          "family_id": "DR74_RS03450",
+          "n_members_matching": 32,
+          "family_n_genes": 32,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 32
+        },
+        {
+          "family_id": "OA44_RS00735",
+          "n_members_matching": 12,
+          "family_n_genes": 12,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 12
+        },
+        {
+          "family_id": "ABR32_RS08685",
+          "n_members_matching": 10,
+          "family_n_genes": 10,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 10
+        },
+        {
+          "family_id": "ABR32_RS12835",
+          "n_members_matching": 9,
+          "family_n_genes": 9,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 9
+        },
+        {
+          "family_id": "G6Q29_RS20640",
+          "n_members_matching": 3,
+          "family_n_genes": 3,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 3
+        },
+        {
+          "family_id": "HV357_RS12330",
+          "n_members_matching": 1,
+          "family_n_genes": 3,
+          "frac_members_matching": 0.333,
+          "family_n_genomes": 3
+        },
+        {
+          "family_id": "B9Q28_RS03475",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        },
+        {
+          "family_id": "B9Q28_RS03485",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        },
+        {
+          "family_id": "L8P02_RS23990",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 72.1
+    },
+    "CDI_system_any": {
+      "include_regex": "contact-dependent|\\bcdia\\b|\\bcdib\\b|\\bcdii\\b|\\bcdi\\b",
+      "exclude_regex": null,
+      "n_genes_annotated": 178,
+      "n_families_touched": 13,
+      "n_genomes_gene_level_C": 106,
+      "prevalence_pct_C": 71.62,
+      "n_genomes_family_closure_D": 132,
+      "prevalence_pct_D": 89.19,
+      "n_families_passing_purity": 11,
+      "n_genomes_family_closure_Dpure": 103,
+      "prevalence_pct_Dpure": 69.59,
+      "n_distinct_products": 6,
+      "top_products": {
+        "contact-dependent growth inhibition system immunity protein": 110,
+        "toxin-immunity protein system imunity protein CdiI": 32,
+        "contact-dependent inhibition effector 16S rRNA endonuclease": 30,
+        "ribonuclease toxin immunity protein CdiI": 3,
+        "CDI toxin immunity protein": 2,
+        "contact-dependent inhibition toxin CdiA": 1
+      },
+      "families_top10": [
+        {
+          "family_id": "ABR32_RS12825",
+          "n_members_matching": 30,
+          "family_n_genes": 122,
+          "frac_members_matching": 0.246,
+          "family_n_genomes": 116
+        },
+        {
+          "family_id": "DR74_RS25060",
+          "n_members_matching": 76,
+          "family_n_genes": 76,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 75
+        },
+        {
+          "family_id": "DR74_RS03450",
+          "n_members_matching": 32,
+          "family_n_genes": 32,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 32
+        },
+        {
+          "family_id": "OA44_RS00735",
+          "n_members_matching": 12,
+          "family_n_genes": 12,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 12
+        },
+        {
+          "family_id": "ABR32_RS08685",
+          "n_members_matching": 10,
+          "family_n_genes": 10,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 10
+        },
+        {
+          "family_id": "ABR32_RS12835",
+          "n_members_matching": 9,
+          "family_n_genes": 9,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 9
+        },
+        {
+          "family_id": "G6Q29_RS20640",
+          "n_members_matching": 3,
+          "family_n_genes": 3,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 3
+        },
+        {
+          "family_id": "HV357_RS12330",
+          "n_members_matching": 1,
+          "family_n_genes": 3,
+          "frac_members_matching": 0.333,
+          "family_n_genomes": 3
+        },
+        {
+          "family_id": "B9Q28_RS03475",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        },
+        {
+          "family_id": "B9Q28_RS03485",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 87.9
+    },
+    "CdiA_toxin_named": {
+      "include_regex": "contact-dependent inhibition toxin cdia|\\bcdia\\b",
+      "exclude_regex": "immunity",
+      "n_genes_annotated": 1,
+      "n_families_touched": 1,
+      "n_genomes_gene_level_C": 1,
+      "prevalence_pct_C": 0.68,
+      "n_genomes_family_closure_D": 1,
+      "prevalence_pct_D": 0.68,
+      "n_families_passing_purity": 1,
+      "n_genomes_family_closure_Dpure": 1,
+      "prevalence_pct_Dpure": 0.68,
+      "n_distinct_products": 1,
+      "top_products": {
+        "contact-dependent inhibition toxin CdiA": 1
+      },
+      "families_top10": [
+        {
+          "family_id": "P698_RS23625",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 100.0
+    },
+    "Hemagglutinin_TPS": {
+      "include_regex": "hemagglutinin|haemagglutinin|two-partner secretion",
+      "exclude_regex": null,
+      "n_genes_annotated": 187,
+      "n_families_touched": 9,
+      "n_genomes_gene_level_C": 118,
+      "prevalence_pct_C": 79.73,
+      "n_genomes_family_closure_D": 126,
+      "prevalence_pct_D": 85.14,
+      "n_families_passing_purity": 9,
+      "n_genomes_family_closure_Dpure": 126,
+      "prevalence_pct_Dpure": 85.14,
+      "n_distinct_products": 3,
+      "top_products": {
+        "hemagglutinin repeat-containing protein": 97,
+        "two-partner secretion domain-containing protein": 89,
+        "filamentous hemagglutinin N-terminal domain-containing protein": 1
+      },
+      "families_top10": [
+        {
+          "family_id": "ABR32_RS12825",
+          "n_members_matching": 87,
+          "family_n_genes": 122,
+          "frac_members_matching": 0.713,
+          "family_n_genomes": 116
+        },
+        {
+          "family_id": "SG72_RS04870",
+          "n_members_matching": 86,
+          "family_n_genes": 89,
+          "frac_members_matching": 0.966,
+          "family_n_genomes": 86
+        },
+        {
+          "family_id": "YA49_RS24100",
+          "n_members_matching": 8,
+          "family_n_genes": 8,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 8
+        },
+        {
+          "family_id": "H9Q89_RS25290",
+          "n_members_matching": 1,
+          "family_n_genes": 2,
+          "frac_members_matching": 0.5,
+          "family_n_genomes": 2
+        },
+        {
+          "family_id": "DP202_RS05770",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        },
+        {
+          "family_id": "DP202_RS24475",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        },
+        {
+          "family_id": "LWU68_RS09455",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        },
+        {
+          "family_id": "LWU68_RS18245",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        },
+        {
+          "family_id": "YA49_RS07295",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 92.1
+    },
+    "SrfA_family": {
+      "include_regex": "srfa family|\\bsrfa\\b",
+      "exclude_regex": null,
+      "n_genes_annotated": 148,
+      "n_families_touched": 2,
+      "n_genomes_gene_level_C": 146,
+      "prevalence_pct_C": 98.65,
+      "n_genomes_family_closure_D": 146,
+      "prevalence_pct_D": 98.65,
+      "n_families_passing_purity": 2,
+      "n_genomes_family_closure_Dpure": 146,
+      "prevalence_pct_Dpure": 98.65,
+      "n_distinct_products": 1,
+      "top_products": {
+        "SrfA family protein": 148
+      },
+      "families_top10": [
+        {
+          "family_id": "P698_RS0104865",
+          "n_members_matching": 147,
+          "family_n_genes": 148,
+          "frac_members_matching": 0.993,
+          "family_n_genomes": 146
+        },
+        {
+          "family_id": "HWQ17_RS10935",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 100.0
+    },
+    "SrfB_Virulence": {
+      "include_regex": "virulence factor srfb|\\bsrfb\\b",
+      "exclude_regex": null,
+      "n_genes_annotated": 144,
+      "n_families_touched": 2,
+      "n_genomes_gene_level_C": 144,
+      "prevalence_pct_C": 97.3,
+      "n_genomes_family_closure_D": 144,
+      "prevalence_pct_D": 97.3,
+      "n_families_passing_purity": 2,
+      "n_genomes_family_closure_Dpure": 144,
+      "prevalence_pct_Dpure": 97.3,
+      "n_distinct_products": 1,
+      "top_products": {
+        "virulence factor SrfB": 144
+      },
+      "families_top10": [
+        {
+          "family_id": "P698_RS0104860",
+          "n_members_matching": 143,
+          "family_n_genes": 143,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 143
+        },
+        {
+          "family_id": "HWQ17_RS10940",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 99.3
+    },
+    "SrfC_Virulence": {
+      "include_regex": "srfc family|\\bsrfc\\b",
+      "exclude_regex": null,
+      "n_genes_annotated": 147,
+      "n_families_touched": 2,
+      "n_genomes_gene_level_C": 146,
+      "prevalence_pct_C": 98.65,
+      "n_genomes_family_closure_D": 146,
+      "prevalence_pct_D": 98.65,
+      "n_families_passing_purity": 2,
+      "n_genomes_family_closure_Dpure": 146,
+      "prevalence_pct_Dpure": 98.65,
+      "n_distinct_products": 1,
+      "top_products": {
+        "virulence factor SrfC family protein": 147
+      },
+      "families_top10": [
+        {
+          "family_id": "DR74_RS13555",
+          "n_members_matching": 146,
+          "family_n_genes": 146,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 146
+        },
+        {
+          "family_id": "HWQ17_RS10945",
+          "n_members_matching": 1,
+          "family_n_genes": 1,
+          "frac_members_matching": 1.0,
+          "family_n_genomes": 1
+        }
+      ],
+      "single_family_accounts_for_pct_of_carriers": 100.0
+    }
+  },
+  "candidate_screening": {
+    "scan1_categories_screened": 9,
+    "scan1_categories_carried_into_panel": 5,
+    "scan1_categories_screened_then_dropped": [
+      "Capsule_polysaccharide",
+      "Efflux_pump_AcrAB_TolC",
+      "Hemolysin",
+      "Urease"
+    ],
+    "scan2_families_listed": 27,
+    "scan2_families_selected": 7,
+    "selected_families_that_were_NOT_most_prevalent_in_category": [
+      {
+        "category": "Enterobactin_biosynthesis",
+        "top_family_id": "DR74_RS18600",
+        "prevalence_pct": 99.3,
+        "example_product": "isochorismate synthase EntC"
+      },
+      {
+        "category": "AmpC_beta_lactamase",
+        "top_family_id": "DD600_RS24445",
+        "prevalence_pct": 2.7,
+        "example_product": "extended-spectrum class C beta-lactamase DHA-1"
+      },
+      {
+        "category": "AmpC_beta_lactamase",
+        "top_family_id": "LGR88_RS25590",
+        "prevalence_pct": 1.4,
+        "example_product": "extended-spectrum class C beta-lactamase CMY-4"
+      },
+      {
+        "category": "Flagellin_FliC",
+        "top_family_id": "CGQ17_RS18255",
+        "prevalence_pct": 68.9,
+        "example_product": "flagellin"
+      }
+    ]
+  }
+}

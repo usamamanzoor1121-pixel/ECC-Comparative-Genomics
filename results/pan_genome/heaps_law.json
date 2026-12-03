@@ -1,0 +1,194 @@
+{
+  "method": {
+    "sampling": "random permutations of genome order, without replacement",
+    "permutations_per_sample_size": 500,
+    "sample_sizes": "1..148 (all)",
+    "seed": 42,
+    "model": "pan(n) = kappa * n^gamma (Heaps' Law / Tettelin power law)"
+  },
+  "observed_total_families": 23657,
+  "baseline_point_estimates": {
+    "kappa": 3445.1485,
+    "gamma": 0.3855
+  },
+  "fit_nls_all_replicates": {
+    "kappa": 3437.0739278864526,
+    "gamma": 0.3859651892414338,
+    "kappa_se": 3.260601124576679,
+    "gamma_se": 0.00021213198667951655,
+    "gamma_ci95": [
+      0.3855494113868122,
+      0.3863809670960554
+    ],
+    "kappa_ci95": [
+      3430.6831625823897,
+      3443.4646931905154
+    ],
+    "n_points": 74000,
+    "dof": 73998,
+    "r2": 0.9859416674414153,
+    "rmse": 579.1905715567203
+  },
+  "fit_nls_on_means": {
+    "kappa": 3437.0739281866854,
+    "gamma": 0.3859651892218197,
+    "kappa_se": 19.140020863437073,
+    "gamma_se": 0.0012452337762647633,
+    "gamma_ci95": [
+      0.3835041768591454,
+      0.38842620158449404
+    ],
+    "kappa_ci95": [
+      3399.2466311243966,
+      3474.9012252489742
+    ],
+    "n_points": 148,
+    "dof": 146,
+    "r2": 0.9990315345622112,
+    "rmse": 151.01936936862617
+  },
+  "fit_loglog_ols": {
+    "gamma": 0.3695569664847735,
+    "gamma_se": 0.00019380776520341053,
+    "gamma_ci95": [
+      0.36917710403174786,
+      0.3699368289377991
+    ],
+    "kappa": 3680.8587074700854,
+    "kappa_ci95": [
+      3675.089997089092,
+      3686.636472872721
+    ],
+    "r2_log_scale": 0.9800542820785746,
+    "p_value_slope": 0.0,
+    "note": "log-log OLS assumes multiplicative error and weights small n heavily; reported for comparability only"
+  },
+  "bootstrap_over_permutations": {
+    "n_successful": 1000,
+    "gamma_mean": 0.38597998188518207,
+    "gamma_sd": 0.0012093560459026647,
+    "gamma_ci95_percentile": [
+      0.38364854139413596,
+      0.38834100501296964
+    ],
+    "kappa_mean": 3436.8283846657105,
+    "kappa_ci95_percentile": [
+      3397.963173816369,
+      3474.87095869982
+    ],
+    "note": "resamples the 500 genome-order permutations; reflects sampling-order uncertainty, not uncertainty about the underlying genome collection"
+  },
+  "sensitivity_min_sample_size": {
+    "n>=2": {
+      "kappa": 3417.783871485318,
+      "gamma": 0.3872138044976712,
+      "kappa_se": 3.234643751683365,
+      "gamma_se": 0.00021157153383214106,
+      "gamma_ci95": [
+        0.3867991250822696,
+        0.38762848391307275
+      ],
+      "kappa_ci95": [
+        3411.443981823958,
+        3424.1237611466777
+      ],
+      "n_points": 73500,
+      "dof": 73498,
+      "r2": 0.9857275876800234,
+      "rmse": 572.3301617997703
+    },
+    "n>=5": {
+      "kappa": 3380.1688075368456,
+      "gamma": 0.38965701888657983,
+      "kappa_se": 3.279445155131899,
+      "gamma_se": 0.0002166510869018331,
+      "gamma_ci95": [
+        0.3892323834204587,
+        0.390081654352701
+      ],
+      "kappa_ci95": [
+        3373.7411050868727,
+        3386.5965099868185
+      ],
+      "n_points": 72000,
+      "dof": 71998,
+      "r2": 0.9844762383916933,
+      "rmse": 566.2593170443697
+    },
+    "n>=10": {
+      "kappa": 3353.3189398352547,
+      "gamma": 0.3914063513525344,
+      "kappa_se": 3.464533660228042,
+      "gamma_se": 0.00023015287132742762,
+      "gamma_ci95": [
+        0.3909552521575338,
+        0.39185745054753496
+      ],
+      "kappa_ci95": [
+        3346.5284603762434,
+        3360.109419294266
+      ],
+      "n_points": 69500,
+      "dof": 69498,
+      "r2": 0.9819473031146216,
+      "rmse": 563.8076538996896
+    },
+    "n>=20": {
+      "kappa": 3340.673178051959,
+      "gamma": 0.3922292858741466,
+      "kappa_se": 3.926127370919486,
+      "gamma_se": 0.0002601351694594925,
+      "gamma_ci95": [
+        0.39171942074280547,
+        0.3927391510054878
+      ],
+      "kappa_ci95": [
+        3332.9779653984933,
+        3348.3683907054246
+      ],
+      "n_points": 64500,
+      "dof": 64498,
+      "r2": 0.9767749085344807,
+      "rmse": 552.9618893231586
+    },
+    "n>=50": {
+      "kappa": 3385.996432240739,
+      "gamma": 0.3893623494143431,
+      "kappa_se": 5.959661503720612,
+      "gamma_se": 0.00038024658792172887,
+      "gamma_ci95": [
+        0.38861706157240516,
+        0.39010763725628106
+      ],
+      "kappa_ci95": [
+        3374.315424700172,
+        3397.677439781306
+      ],
+      "n_points": 49500,
+      "dof": 49498,
+      "r2": 0.9575013363187805,
+      "rmse": 494.77660347747377
+    }
+  },
+  "new_gene_decay_fit": {
+    "model": "new(n) = A * n^(-alpha)",
+    "A": 1004.9305787108194,
+    "alpha": 0.5399789728123351,
+    "alpha_se": 0.003389713488214729,
+    "alpha_ci95": [
+      0.5332793411739674,
+      0.5466786044507028
+    ],
+    "r2": 0.9917022599169221,
+    "mean_new_families_at_n148": 60.468,
+    "interpretation": "alpha < 1 implies the cumulative family count diverges, i.e. an open pan-genome"
+  },
+  "reproduction_of_baseline_fit": {
+    "baseline_gamma": 0.3855,
+    "recomputed_gamma_same_method": 0.386,
+    "abs_difference": 0.0005,
+    "baseline_kappa": 3445.1485,
+    "recomputed_kappa_same_method": 3437.07,
+    "note": "the initial fit used 100 permutations and seed 42; this run uses 500 permutations, so small differences are expected from Monte-Carlo error alone"
+  }
+}

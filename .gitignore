@@ -1,0 +1,174 @@
+# ---------------------------------------------------------------------------
+# Manuscript and submission material: never tracked in this repository.
+# This repository holds the data, the code and the results. Manuscripts,
+# drafts and submission documents are kept elsewhere.
+# ---------------------------------------------------------------------------
+*.doc
+*.docx
+*.odt
+*.rtf
+*.tex
+*.bib
+*.bbl
+*.aux
+*.pptx
+*.key
+Manuscript*
+manuscript*
+MANUSCRIPT*
+*Manuscript*
+Cover_Letter*
+cover_letter*
+CoverLetter*
+*_draft.*
+*_Draft.*
+Draft*
+draft*
+Revision*
+revision*
+Submission*
+submission*
+Response_to_Reviewers*
+Reviewer*
+reviewer*
+Rebuttal*
+Highlights.*
+Impact_Statement.*
+Author_Confirmation*
+Pre_Submission*
+*_Compliance_Report.*
+# PDFs are tracked only as figure files
+*.pdf
+!figures/**/*.pdf
+
+# ---------------------------------------------------------------------------
+# Credentials and secrets
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*_token
+*_token.*
+*token.txt
+*secret*
+*Secret*
+*SECRET*
+*credential*
+*Credential*
+.netrc
+_netrc
+.ncbi/
+.gitconfig
+id_rsa*
+id_ed25519*
+*.ppk
+
+# ---------------------------------------------------------------------------
+# Working data directory: retrieved genomes, the pan-genome, large
+# intermediates. See data/README.md.
+# ---------------------------------------------------------------------------
+work/
+data/raw/
+data/genomes/
+data/interim/
+*.h5
+*.hdf5
+*.fna
+*.fna.gz
+*.faa
+*.faa.gz
+*.fa
+*.fa.gz
+*.fasta
+*.fasta.gz
+*.gff
+*.gff3
+*.gff.gz
+*.gbk
+*.gbff
+*.gbff.gz
+*.pep
+*.sto
+*.hmm
+*.sketch
+*.sig
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.sqlite
+*.db
+
+# Large derived files that are regenerated rather than tracked
+gene_table.csv.gz
+family_annotation.csv.gz
+protein_domain_hits.csv.gz
+jaccard_pangenome.csv.gz
+ani_within_dataset.csv.gz
+core_supermatrix.faa
+core_variable_sites*.faa
+family_representatives.faa
+
+# ---------------------------------------------------------------------------
+# Logs and scratch output
+# ---------------------------------------------------------------------------
+logs/
+*.log
+*.out
+*.err
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*~
+scratch/
+tmp/
+temp/
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+.tox/
+
+# ---------------------------------------------------------------------------
+# Editors and operating systems
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/

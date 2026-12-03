@@ -1,0 +1,145 @@
+{
+  "denominators": {
+    "why_they_differ": "Each scheme corrects within its own set of columns, and the schemes do not have the same columns. The targeted panel has 17 targets, so 136 unordered pairs. The functional schemes resolve the single CDI target of the single-cluster panel into four distinct quantities (any CDI annotation, CDI immunity, CDI effector candidates, named CdiA toxin), rename the two AmpC targets and add a T6SS core target, giving 21 columns and 210 pairs. The protein-domain scheme has only the 10 targets for which a usable Pfam model exists, giving 45 pairs. Every pair within a scheme is tested, including pairs in which one target is invariant, and all of them are counted in that scheme's Bonferroni denominator; the denominator restricted to estimable pairs is also reported.",
+    "targets_only_in_A": [
+      "AmpC_acquired_ESBL",
+      "AmpC_intrinsic",
+      "CDI_Toxin",
+      "Hemagglutinin"
+    ],
+    "targets_only_in_B_C_D": [
+      "AmpC_acquired",
+      "AmpC_chromosomal",
+      "CDI_effector",
+      "CDI_immunity",
+      "CDI_system_any",
+      "CdiA_toxin_named",
+      "Hemagglutinin_TPS",
+      "T6SS_core"
+    ],
+    "targets_in_E": [
+      "Beta_lactamase_domain",
+      "CdiA_CT_domain",
+      "Fimbrial_domain",
+      "Flagellin_domain",
+      "Haemagglutinin_repeat_domain",
+      "SrfA_domain",
+      "SrfB_domain",
+      "TPS_domain",
+      "TPS_or_haemagglutinin_repeat",
+      "TssG_domain"
+    ],
+    "caveat": "Because every pair is counted, the denominators also include pairs whose definitions overlap or are nested by construction. Keeping them makes the correction conservative, but such pairs must not be read as findings; they are flagged in S10."
+  },
+  "mmseqs_family_membership": {
+    "genes_in_primary_run": 692602,
+    "genes_in_rerun": 692602,
+    "genes_shared": 692602,
+    "families_in_primary_run": 23657,
+    "families_rerun": 23652,
+    "families_with_identical_membership": 23539,
+    "pct_families_identical": 99.501,
+    "genes_in_an_identical_family": 687296,
+    "pct_genes_in_an_identical_family": 99.234,
+    "families_used_by_any_target": 1059,
+    "target_families_whose_membership_changed": 10,
+    "targets_affected": [
+      "HTH_Domain_Protein",
+      "T6SS_core",
+      "Tyrosine_Recombinase"
+    ],
+    "interpretation": "The family count and the persistent partition are reproduced to within five families, and 99.5% of families have identical membership, but membership is not identical. Of the families that any target definition uses, ten change, and they belong to three targets, none of which carries a reported prevalence or association. The unrecorded version is therefore not a material source of uncertainty for the conclusions drawn here; that is weaker than, and must not be stated as, exact reproduction."
+  },
+  "ampc_copy_number": {
+    "family_id": "L8P05_RS20430",
+    "n_gene_copies": 149,
+    "n_genomes": 148,
+    "genomes_with_more_than_one_copy": [
+      "GCF_014323445.1_ASM1432344v1"
+    ],
+    "duplicate_copies": [
+      {
+        "gene_id": "H9Q89_RS21305",
+        "contig": "NZ_JACSEN010000035.1",
+        "contig_len": 77799,
+        "start": 58865,
+        "stop": 60010,
+        "length_bp": 1145,
+        "protein_name": "WP_187170990.1",
+        "is_fragment": false
+      },
+      {
+        "gene_id": "H9Q89_RS24665",
+        "contig": "NZ_JACSEN010000058.1",
+        "contig_len": 78036,
+        "start": 17985,
+        "stop": 19130,
+        "length_bp": 1145,
+        "protein_name": "WP_187170990.1",
+        "is_fragment": false
+      }
+    ],
+    "same_protein_accession": true,
+    "contig_protein_sets_identical": true,
+    "contig_gene_counts": {
+      "NZ_JACSEN010000035.1": 78,
+      "NZ_JACSEN010000058.1": 78
+    },
+    "gene_order_is_reverse_complementary": true,
+    "genomes_with_a_redundant_contig_pair": 1,
+    "redundant_contig_pairs": [
+      {
+        "genome": "GCF_014323445.1_ASM1432344v1",
+        "redundant_contig_pairs": [
+          {
+            "n_proteins": 72,
+            "contigs": [
+              "NZ_JACSEN010000013.1",
+              "NZ_JACSEN010000034.1"
+            ]
+          },
+          {
+            "n_proteins": 78,
+            "contigs": [
+              "NZ_JACSEN010000035.1",
+              "NZ_JACSEN010000058.1"
+            ]
+          }
+        ]
+      }
+    ],
+    "interpretation": "The 149th copy is not a second chromosomal locus. The two copies encode the same protein accession and sit on two contigs that carry an identical protein set in reverse order, so the assembly of GCF_014323445.1 contains a redundant duplicated contig pair. The same assembly contains a second such pair, and no other assembly in the collection contains one. The collection therefore carries 148 distinct chromosomal class C loci, one per genome, and one assembly-redundant duplicate."
+  },
+  "ani_reconciliation": {
+    "n_genomes": 148,
+    "n_assigned_at_95pct_to_a_reference": 138,
+    "n_unassigned_at_95pct": 10,
+    "unassigned_nearest_reference_species": {
+      "Enterobacter asburiae": 8,
+      "Enterobacter quasihormaechei": 2
+    },
+    "unassigned_best_ani_range_pct": [
+      92.895,
+      94.745
+    ],
+    "n_within_dataset_clusters_95pct": 8,
+    "within_dataset_cluster_sizes": [
+      130,
+      6,
+      5,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "largest_cluster_size": 130,
+    "largest_cluster_assignment": {
+      "Enterobacter cloacae": 30,
+      "Enterobacter cloacae subsp. cloacae": 84,
+      "Enterobacter cloacae subsp. dissolvens": 16
+    },
+    "unassigned_genomes_span_n_clusters": 4,
+    "interpretation": "The two analyses agree. The 130 genomes assigned to E. cloacae, E. cloacae subsp. cloacae and E. cloacae subsp. dissolvens are exactly the single largest within-dataset cluster. The ten genomes that fall below 95% to every reference are not outside the complex: their closest references are E. asburiae (8) and E. quasihormaechei (2), both named ECC members, at 92.9-94.7% ANI. They are unassigned at the 95% threshold rather than non-ECC, and they fall into four separate within-dataset clusters, so they are several near-boundary lineages and not one."
+  }
+}

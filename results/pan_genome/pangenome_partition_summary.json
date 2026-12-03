@@ -1,0 +1,82 @@
+{
+  "rtab_shape": {
+    "families": 23657,
+    "genomes": 148
+  },
+  "partition_file_counts": {
+    "persistent": 3958,
+    "shell": 1738,
+    "cloud": 17961,
+    "exact_core": 1994,
+    "exact_accessory": 21663,
+    "soft_core": 3263,
+    "soft_accessory": 20394
+  },
+  "persistent_shell_cloud_total": 23657,
+  "baseline_values": {
+    "families": 23657,
+    "persistent": 3958,
+    "shell": 1738,
+    "cloud": 17961,
+    "genomes": 148
+  },
+  "reproduced_exactly": {
+    "families": true,
+    "persistent": true,
+    "shell": true,
+    "cloud": true,
+    "genomes": true
+  },
+  "partition_percentages": {
+    "persistent": 16.73,
+    "shell": 7.35,
+    "cloud": 75.92
+  },
+  "partition_frequency_profile": {
+    "cloud": {
+      "n_families": 17961,
+      "freq_min": 0.0068,
+      "freq_median": 0.0135,
+      "freq_mean": 0.0186,
+      "freq_max": 0.0946,
+      "n_at_100pct": 0,
+      "n_below_95pct": 17961,
+      "n_singletons": 8821
+    },
+    "persistent": {
+      "n_families": 3958,
+      "freq_min": 0.7162,
+      "freq_median": 1.0,
+      "freq_mean": 0.9737,
+      "freq_max": 1.0,
+      "n_at_100pct": 1994,
+      "n_below_95pct": 695,
+      "n_singletons": 0
+    },
+    "shell": {
+      "n_families": 1738,
+      "freq_min": 0.1014,
+      "freq_median": 0.1757,
+      "freq_mean": 0.2486,
+      "freq_max": 0.7095,
+      "n_at_100pct": 0,
+      "n_below_95pct": 1738,
+      "n_singletons": 0
+    }
+  },
+  "frequency_threshold_alternatives": {
+    "families_in_100pct_of_genomes": 1994,
+    "families_in_ge_99pct": 2610,
+    "families_in_ge_95pct": 3263,
+    "families_in_ge_97pct": 3048,
+    "families_in_ge_15pct": 5008,
+    "families_in_lt_15pct": 18649,
+    "singleton_families": 8821,
+    "families_in_1_or_2_genomes": 12294
+  },
+  "species_composition": {
+    "Enterobacter cloacae": 148
+  },
+  "n_distinct_taxids": 5,
+  "annotation_sources_distinct": 148
+}

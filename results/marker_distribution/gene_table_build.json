@@ -1,0 +1,29 @@
+{
+  "n_genes_total": 692602,
+  "n_cds": 692602,
+  "n_rna": 0,
+  "n_genomes": 148,
+  "n_contigs": 9180,
+  "n_families": 23657,
+  "n_fragmented_genes": 5797,
+  "genes_without_product": 0,
+  "n_hypothetical_protein_genes": 34244,
+  "families_with_multiple_distinct_products": 2152,
+  "families_with_ge5_distinct_products": 31,
+  "h5_partition_vs_flatfile_agreement": 23657,
+  "gff3_verification": {
+    "genomes_sampled": [
+      "GCF_002278195.1_ASM227819v1",
+      "GCF_001011715.1_ASM101171v1",
+      "GCF_014840875.1_ASM1484087v1",
+      "GCF_011078175.1_ASM1107817v1",
+      "GCF_009707405.1_ASM970740v1",
+      "GCF_002528975.1_ASM252897v1"
+    ],
+    "cds_checked": 1800,
+    "product_mismatches": 0,
+    "coordinate_mismatches": 1,
+    "not_found_in_gff3": 0,
+    "mismatch_examples": []
+  }
+}

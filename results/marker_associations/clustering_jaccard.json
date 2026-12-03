@@ -1,0 +1,639 @@
+{
+  "kmeans_reproduction": {
+    "n_shared_genomes": 148,
+    "baseline_sizes": {
+      "0": 78,
+      "1": 46,
+      "2": 24
+    },
+    "reproduced_sizes": {
+      "0": 78,
+      "1": 46,
+      "2": 24
+    },
+    "adjusted_rand_index": 1.0
+  },
+  "cluster_validation": [
+    {
+      "matrix": "schemeA_full_panel",
+      "k": 2,
+      "kmeans_sizes": "91;57",
+      "silhouette_euclidean_kmeans": 0.6026,
+      "silhouette_jaccard_kmeans": 0.6237,
+      "silhouette_jaccard_hclust": 0.6853,
+      "silhouette_hamming_hclust": 0.632,
+      "hclust_jaccard_sizes": "2;146",
+      "ari_kmeans_vs_hclust_jaccard": 0.0164,
+      "kmeans_seed_stability_mean_ari": 0.5574,
+      "kmeans_seed_stability_min_ari": -0.1015,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.998,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.6072,
+      "inertia": 47.7675
+    },
+    {
+      "matrix": "schemeA_full_panel",
+      "k": 3,
+      "kmeans_sizes": "78;46;24",
+      "silhouette_euclidean_kmeans": 0.7099,
+      "silhouette_jaccard_kmeans": 0.6838,
+      "silhouette_jaccard_hclust": 0.5795,
+      "silhouette_hamming_hclust": 0.5582,
+      "hclust_jaccard_sizes": "2;145;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.0192,
+      "kmeans_seed_stability_mean_ari": 0.787,
+      "kmeans_seed_stability_min_ari": 0.2958,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.9707,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.619,
+      "inertia": 31.2093
+    },
+    {
+      "matrix": "schemeA_full_panel",
+      "k": 4,
+      "kmeans_sizes": "78;13;24;33",
+      "silhouette_euclidean_kmeans": 0.7914,
+      "silhouette_jaccard_kmeans": 0.7859,
+      "silhouette_jaccard_hclust": 0.6532,
+      "silhouette_hamming_hclust": 0.5358,
+      "hclust_jaccard_sizes": "2;114;31;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.4551,
+      "kmeans_seed_stability_mean_ari": 0.9046,
+      "kmeans_seed_stability_min_ari": 0.4777,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.9986,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.7121,
+      "inertia": 21.7279
+    },
+    {
+      "matrix": "schemeA_full_panel",
+      "k": 5,
+      "kmeans_sizes": "78;27;24;6;13",
+      "silhouette_euclidean_kmeans": 0.8299,
+      "silhouette_jaccard_kmeans": 0.8314,
+      "silhouette_jaccard_hclust": 0.6478,
+      "silhouette_hamming_hclust": 0.5211,
+      "hclust_jaccard_sizes": "2;114;25;6;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.4569,
+      "kmeans_seed_stability_mean_ari": 0.9293,
+      "kmeans_seed_stability_min_ari": 0.5458,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.9223,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.7778,
+      "inertia": 16.6218
+    },
+    {
+      "matrix": "schemeA_full_panel",
+      "k": 6,
+      "kmeans_sizes": "78;25;24;13;6;2",
+      "silhouette_euclidean_kmeans": 0.8547,
+      "silhouette_jaccard_kmeans": 0.8664,
+      "silhouette_jaccard_hclust": 0.6822,
+      "silhouette_hamming_hclust": 0.6969,
+      "hclust_jaccard_sizes": "2;12;102;25;6;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.6471,
+      "kmeans_seed_stability_mean_ari": 0.9534,
+      "kmeans_seed_stability_min_ari": 0.6011,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.9224,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.7165,
+      "inertia": 12.8885
+    },
+    {
+      "matrix": "schemeA_drivers_removed",
+      "k": 2,
+      "kmeans_sizes": "142;6",
+      "silhouette_euclidean_kmeans": 0.9076,
+      "silhouette_jaccard_kmeans": 0.9035,
+      "silhouette_jaccard_hclust": 0.943,
+      "silhouette_hamming_hclust": 0.9358,
+      "hclust_jaccard_sizes": "2;146",
+      "ari_kmeans_vs_hclust_jaccard": -0.0198,
+      "kmeans_seed_stability_mean_ari": 0.321,
+      "kmeans_seed_stability_min_ari": -0.0316,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.9363,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.4835,
+      "inertia": 9.6573
+    },
+    {
+      "matrix": "schemeA_drivers_removed",
+      "k": 3,
+      "kmeans_sizes": "140;2;6",
+      "silhouette_euclidean_kmeans": 0.9352,
+      "silhouette_jaccard_kmeans": 0.9418,
+      "silhouette_jaccard_hclust": 0.9026,
+      "silhouette_hamming_hclust": 0.9465,
+      "hclust_jaccard_sizes": "2;145;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.3417,
+      "kmeans_seed_stability_mean_ari": 0.7214,
+      "kmeans_seed_stability_min_ari": 0.1199,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.9028,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.6549,
+      "inertia": 5.7119
+    },
+    {
+      "matrix": "schemeA_drivers_removed",
+      "k": 4,
+      "kmeans_sizes": "136;6;4;2",
+      "silhouette_euclidean_kmeans": 0.977,
+      "silhouette_jaccard_kmeans": 0.9773,
+      "silhouette_jaccard_hclust": 0.946,
+      "silhouette_hamming_hclust": 0.9798,
+      "hclust_jaccard_sizes": "2;139;6;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.7358,
+      "kmeans_seed_stability_mean_ari": 0.9627,
+      "kmeans_seed_stability_min_ari": 0.595,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.9973,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.7478,
+      "inertia": 1.826
+    },
+    {
+      "matrix": "schemeA_drivers_removed",
+      "k": 5,
+      "kmeans_sizes": "135;6;4;2;1",
+      "silhouette_euclidean_kmeans": 0.9817,
+      "silhouette_jaccard_kmeans": 0.9831,
+      "silhouette_jaccard_hclust": 0.9442,
+      "silhouette_hamming_hclust": 0.9831,
+      "hclust_jaccard_sizes": "2;139;5;1;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.7953,
+      "kmeans_seed_stability_mean_ari": 0.9856,
+      "kmeans_seed_stability_min_ari": 0.9523,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.9867,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.9167,
+      "inertia": 0.8333
+    },
+    {
+      "matrix": "schemeA_drivers_removed",
+      "k": 6,
+      "kmeans_sizes": "135;5;4;2;1;1",
+      "silhouette_euclidean_kmeans": 0.9865,
+      "silhouette_jaccard_kmeans": 0.9865,
+      "silhouette_jaccard_hclust": 0.9865,
+      "silhouette_hamming_hclust": 0.9865,
+      "hclust_jaccard_sizes": "2;135;4;5;1;1",
+      "ari_kmeans_vs_hclust_jaccard": 1.0,
+      "kmeans_seed_stability_mean_ari": 1.0,
+      "kmeans_seed_stability_min_ari": 1.0,
+      "kmeans_bootstrap_jaccard_recovery_mean": 1.0,
+      "kmeans_bootstrap_jaccard_recovery_min": 1.0,
+      "inertia": 0.0
+    },
+    {
+      "matrix": "schemeD_function_closure",
+      "k": 2,
+      "kmeans_sizes": "126;22",
+      "silhouette_euclidean_kmeans": 0.6732,
+      "silhouette_jaccard_kmeans": 0.7706,
+      "silhouette_jaccard_hclust": 0.7815,
+      "silhouette_hamming_hclust": 0.7323,
+      "hclust_jaccard_sizes": "147;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.0623,
+      "kmeans_seed_stability_mean_ari": 0.6463,
+      "kmeans_seed_stability_min_ari": 0.1961,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.9992,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.848,
+      "inertia": 56.0447
+    },
+    {
+      "matrix": "schemeD_function_closure",
+      "k": 3,
+      "kmeans_sizes": "97;22;29",
+      "silhouette_euclidean_kmeans": 0.7448,
+      "silhouette_jaccard_kmeans": 0.7522,
+      "silhouette_jaccard_hclust": 0.7734,
+      "silhouette_hamming_hclust": 0.7633,
+      "hclust_jaccard_sizes": "15;132;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.3213,
+      "kmeans_seed_stability_mean_ari": 0.7455,
+      "kmeans_seed_stability_min_ari": 0.1507,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.9866,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.8545,
+      "inertia": 33.4836
+    },
+    {
+      "matrix": "schemeD_function_closure",
+      "k": 4,
+      "kmeans_sizes": "96;15;29;8",
+      "silhouette_euclidean_kmeans": 0.7901,
+      "silhouette_jaccard_kmeans": 0.8044,
+      "silhouette_jaccard_hclust": 0.749,
+      "silhouette_hamming_hclust": 0.7544,
+      "hclust_jaccard_sizes": "15;131;1;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.3269,
+      "kmeans_seed_stability_mean_ari": 0.9635,
+      "kmeans_seed_stability_min_ari": 0.8725,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.9943,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.9467,
+      "inertia": 23.555
+    },
+    {
+      "matrix": "schemeD_function_closure",
+      "k": 5,
+      "kmeans_sizes": "92;15;28;8;5",
+      "silhouette_euclidean_kmeans": 0.8253,
+      "silhouette_jaccard_kmeans": 0.825,
+      "silhouette_jaccard_hclust": 0.7709,
+      "silhouette_hamming_hclust": 0.7699,
+      "hclust_jaccard_sizes": "15;124;7;1;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.4221,
+      "kmeans_seed_stability_mean_ari": 0.9303,
+      "kmeans_seed_stability_min_ari": 0.8108,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.8688,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.717,
+      "inertia": 19.5358
+    },
+    {
+      "matrix": "schemeD_function_closure",
+      "k": 6,
+      "kmeans_sizes": "90;15;28;7;3;5",
+      "silhouette_euclidean_kmeans": 0.8446,
+      "silhouette_jaccard_kmeans": 0.8443,
+      "silhouette_jaccard_hclust": 0.7576,
+      "silhouette_hamming_hclust": 0.7561,
+      "hclust_jaccard_sizes": "15;124;6;1;1;1",
+      "ari_kmeans_vs_hclust_jaccard": 0.43,
+      "kmeans_seed_stability_mean_ari": 0.9153,
+      "kmeans_seed_stability_min_ari": 0.8036,
+      "kmeans_bootstrap_jaccard_recovery_mean": 0.8624,
+      "kmeans_bootstrap_jaccard_recovery_min": 0.6297,
+      "inertia": 16.0659
+    }
+  ],
+  "circularity": {
+    "k3_cluster_by_driver_profile_crosstab": {
+      "000": {
+        "0": 0,
+        "1": 6,
+        "2": 0
+      },
+      "001": {
+        "0": 0,
+        "1": 27,
+        "2": 0
+      },
+      "011": {
+        "0": 0,
+        "1": 0,
+        "2": 24
+      },
+      "100": {
+        "0": 0,
+        "1": 2,
+        "2": 0
+      },
+      "101": {
+        "0": 0,
+        "1": 11,
+        "2": 0
+      },
+      "111": {
+        "0": 78,
+        "1": 0,
+        "2": 0
+      }
+    },
+    "each_driver_profile_maps_to_exactly_one_cluster": true,
+    "n_distinct_driver_profiles": 6,
+    "ari_k3_with_vs_without_driver_genes": 0.0199,
+    "interpretation": "the clusters are a re-encoding of the three variable genes; a chi-square test of those genes across the clusters cannot be independent confirmation of their pairwise associations"
+  },
+  "cluster_chisquare": [
+    {
+      "gene": "Ribonuclease_E",
+      "chi2": NaN,
+      "p_value": NaN,
+      "dof": NaN,
+      "note": "invariant gene; test not defined",
+      "n_hypotheses": NaN,
+      "p_bonferroni": NaN,
+      "p_bh_fdr": NaN
+    },
+    {
+      "gene": "CTP_Synthase",
+      "chi2": NaN,
+      "p_value": NaN,
+      "dof": NaN,
+      "note": "invariant gene; test not defined",
+      "n_hypotheses": NaN,
+      "p_bonferroni": NaN,
+      "p_bh_fdr": NaN
+    },
+    {
+      "gene": "Beta_N_acetylhexosaminidase",
+      "chi2": NaN,
+      "p_value": NaN,
+      "dof": NaN,
+      "note": "invariant gene; test not defined",
+      "n_hypotheses": NaN,
+      "p_bonferroni": NaN,
+      "p_bh_fdr": NaN
+    },
+    {
+      "gene": "TrmG_Methyltransferase",
+      "chi2": NaN,
+      "p_value": NaN,
+      "dof": NaN,
+      "note": "invariant gene; test not defined",
+      "n_hypotheses": NaN,
+      "p_bonferroni": NaN,
+      "p_bh_fdr": NaN
+    },
+    {
+      "gene": "PFL_Activating_Protein",
+      "chi2": NaN,
+      "p_value": NaN,
+      "dof": NaN,
+      "note": "invariant gene; test not defined",
+      "n_hypotheses": NaN,
+      "p_bonferroni": NaN,
+      "p_bh_fdr": NaN
+    },
+    {
+      "gene": "FlhC_Flagellar_Regulator",
+      "chi2": 0.9035,
+      "p_value": 0.6365002604649068,
+      "dof": 2.0,
+      "note": "",
+      "n_hypotheses": 9.0,
+      "p_bonferroni": 1.0,
+      "p_bh_fdr": 0.6365002604649068
+    },
+    {
+      "gene": "Hemagglutinin",
+      "chi2": 108.6172,
+      "p_value": 2.594631884699617e-24,
+      "dof": 2.0,
+      "note": "gene used to build the clusters",
+      "n_hypotheses": 9.0,
+      "p_bonferroni": 2.335168696229655e-23,
+      "p_bh_fdr": 1.1675843481148277e-23
+    },
+    {
+      "gene": "CDI_Toxin",
+      "chi2": 3.8166,
+      "p_value": 0.14832923035948417,
+      "dof": 2.0,
+      "note": "",
+      "n_hypotheses": 9.0,
+      "p_bonferroni": 1.0,
+      "p_bh_fdr": 0.19070901046219393
+    },
+    {
+      "gene": "SrfA_family",
+      "chi2": 4.4955,
+      "p_value": 0.10563489389338053,
+      "dof": 2.0,
+      "note": "",
+      "n_hypotheses": 9.0,
+      "p_bonferroni": 0.9507140450404248,
+      "p_bh_fdr": 0.15845234084007082
+    },
+    {
+      "gene": "SrfB_Virulence",
+      "chi2": NaN,
+      "p_value": NaN,
+      "dof": NaN,
+      "note": "invariant gene; test not defined",
+      "n_hypotheses": NaN,
+      "p_bonferroni": NaN,
+      "p_bh_fdr": NaN
+    },
+    {
+      "gene": "SrfC_Virulence",
+      "chi2": 4.4955,
+      "p_value": 0.10563489389338053,
+      "dof": 2.0,
+      "note": "",
+      "n_hypotheses": 9.0,
+      "p_bonferroni": 0.9507140450404248,
+      "p_bh_fdr": 0.15845234084007082
+    },
+    {
+      "gene": "T6SS_TssG",
+      "chi2": 18.7528,
+      "p_value": 8.469978323420042e-05,
+      "dof": 2.0,
+      "note": "gene used to build the clusters",
+      "n_hypotheses": 9.0,
+      "p_bonferroni": 0.0007622980491078038,
+      "p_bh_fdr": 0.0002540993497026013
+    },
+    {
+      "gene": "Enterobactin_EntC",
+      "chi2": 5.2018,
+      "p_value": 0.07420624043271595,
+      "dof": 2.0,
+      "note": "",
+      "n_hypotheses": 9.0,
+      "p_bonferroni": 0.6678561638944436,
+      "p_bh_fdr": 0.15845234084007082
+    },
+    {
+      "gene": "AmpC_intrinsic",
+      "chi2": NaN,
+      "p_value": NaN,
+      "dof": NaN,
+      "note": "invariant gene; test not defined",
+      "n_hypotheses": NaN,
+      "p_bonferroni": NaN,
+      "p_bh_fdr": NaN
+    },
+    {
+      "gene": "AmpC_acquired_ESBL",
+      "chi2": 1.1661,
+      "p_value": 0.5581943475615536,
+      "dof": 2.0,
+      "note": "",
+      "n_hypotheses": 9.0,
+      "p_bonferroni": 1.0,
+      "p_bh_fdr": 0.6279686410067479
+    },
+    {
+      "gene": "Flagellin_structural",
+      "chi2": 148.0,
+      "p_value": 7.281290178321771e-33,
+      "dof": 2.0,
+      "note": "gene used to build the clusters",
+      "n_hypotheses": 9.0,
+      "p_bonferroni": 6.553161160489594e-32,
+      "p_bh_fdr": 6.553161160489594e-32
+    },
+    {
+      "gene": "Fimbrial_FimA",
+      "chi2": NaN,
+      "p_value": NaN,
+      "dof": NaN,
+      "note": "invariant gene; test not defined",
+      "n_hypotheses": NaN,
+      "p_bonferroni": NaN,
+      "p_bh_fdr": NaN
+    }
+  ],
+  "jaccard": [
+    {
+      "set": "17-target panel, single-cluster calls",
+      "n_features": 17,
+      "n_pairs": 10878,
+      "mean": 0.9127,
+      "sd": 0.0748,
+      "min": 0.6429,
+      "q25": 0.8571,
+      "median": 0.9286,
+      "q75": 1.0,
+      "max": 1.0,
+      "pct_pairs_identical": 29.65
+    },
+    {
+      "set": "variable panel genes only (9)",
+      "n_features": 9,
+      "n_pairs": 10878,
+      "mean": 0.8248,
+      "sd": 0.1487,
+      "min": 0.2857,
+      "q25": 0.7143,
+      "median": 0.8571,
+      "q75": 1.0,
+      "max": 1.0,
+      "pct_pairs_identical": 29.65
+    },
+    {
+      "set": "three driver genes only",
+      "n_features": 3,
+      "n_pairs": 10878,
+      "mean": 0.6294,
+      "sd": 0.322,
+      "min": 0.0,
+      "q25": 0.3333,
+      "median": 0.6667,
+      "q75": 1.0,
+      "max": 1.0,
+      "pct_pairs_identical": 34.02
+    },
+    {
+      "set": "whole pan-genome (23,657 families)",
+      "n_features": 23657,
+      "n_pairs": 10878,
+      "mean": 0.7424,
+      "sd": 0.0796,
+      "min": 0.4973,
+      "q25": 0.6981,
+      "median": 0.7578,
+      "q75": 0.7973,
+      "max": 1.0,
+      "pct_pairs_identical": 0.01
+    },
+    {
+      "set": "persistent families (3958)",
+      "n_features": 3958,
+      "n_pairs": 10878,
+      "mean": 0.9534,
+      "sd": 0.0425,
+      "min": 0.8233,
+      "q25": 0.9398,
+      "median": 0.9722,
+      "q75": 0.9838,
+      "max": 1.0,
+      "pct_pairs_identical": 0.03
+    },
+    {
+      "set": "shell families (1738)",
+      "n_features": 1738,
+      "n_pairs": 10878,
+      "mean": 0.2128,
+      "sd": 0.1201,
+      "min": 0.0183,
+      "q25": 0.1276,
+      "median": 0.1898,
+      "q75": 0.2776,
+      "max": 1.0,
+      "pct_pairs_identical": 0.02
+    },
+    {
+      "set": "cloud families (17961)",
+      "n_features": 17961,
+      "n_pairs": 10878,
+      "mean": 0.0161,
+      "sd": 0.0455,
+      "min": 0.0,
+      "q25": 0.0017,
+      "median": 0.0063,
+      "q75": 0.0161,
+      "max": 1.0,
+      "pct_pairs_identical": 0.01
+    },
+    {
+      "set": "accessory = shell + cloud (19699)",
+      "n_features": 19699,
+      "n_pairs": 10878,
+      "mean": 0.1267,
+      "sd": 0.0853,
+      "min": 0.006,
+      "q25": 0.0688,
+      "median": 0.112,
+      "q75": 0.1667,
+      "max": 1.0,
+      "pct_pairs_identical": 0.01
+    }
+  ],
+  "most_similar_genome_pairs": [
+    {
+      "genome1": "GCF_020673785.1_ASM2067378v1",
+      "genome2": "GCF_020675995.1_ASM2067599v1",
+      "pangenome_jaccard": 1.0
+    },
+    {
+      "genome1": "GCF_003965415.1_ASM396541v1",
+      "genome2": "GCF_003985225.1_ASM398522v1",
+      "pangenome_jaccard": 0.9996
+    },
+    {
+      "genome1": "GCF_001055365.1_ASM105536v1",
+      "genome2": "GCF_001057315.1_ASM105731v1",
+      "pangenome_jaccard": 0.9984
+    },
+    {
+      "genome1": "GCF_001057255.1_ASM105725v1",
+      "genome2": "GCF_001057315.1_ASM105731v1",
+      "pangenome_jaccard": 0.9973
+    },
+    {
+      "genome1": "GCF_001055365.1_ASM105536v1",
+      "genome2": "GCF_001057255.1_ASM105725v1",
+      "pangenome_jaccard": 0.9967
+    },
+    {
+      "genome1": "GCF_001472135.1_SMART_313.v1",
+      "genome2": "GCF_002982195.1_ASM298219v1",
+      "pangenome_jaccard": 0.9965
+    },
+    {
+      "genome1": "GCF_019265065.1_ASM1926506v1",
+      "genome2": "GCF_019265105.1_ASM1926510v1",
+      "pangenome_jaccard": 0.9963
+    },
+    {
+      "genome1": "GCF_001057675.1_ASM105767v1",
+      "genome2": "GCF_001077015.1_ASM107701v1",
+      "pangenome_jaccard": 0.9948
+    },
+    {
+      "genome1": "GCF_023559065.1_ASM2355906v1",
+      "genome2": "GCF_023754265.1_ASM2375426v1",
+      "pangenome_jaccard": 0.9937
+    },
+    {
+      "genome1": "GCF_000755525.1_ASM75552v1",
+      "genome2": "GCF_001997105.1_ASM199710v1",
+      "pangenome_jaccard": 0.9926
+    }
+  ],
+  "baseline_values_for_comparison": {
+    "kmeans_k": 3,
+    "cluster_sizes": [
+      78,
+      46,
+      24
+    ],
+    "mean_panel_jaccard": 0.91,
+    "panel_jaccard_range": [
+      0.64,
+      1.0
+    ]
+  }
+}

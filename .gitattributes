@@ -1,0 +1,26 @@
+# Normalise line endings in text files; keep binary assets untouched.
+* text=auto eol=lf
+
+*.py    text eol=lf diff=python
+*.sh    text eol=lf
+*.md    text eol=lf
+*.yaml  text eol=lf
+*.yml   text eol=lf
+*.cff   text eol=lf
+*.csv   text eol=lf
+*.tsv   text eol=lf
+*.json  text eol=lf
+*.nwk   text eol=lf
+*.sha256.tsv text eol=lf
+
+*.png   binary
+*.pdf   binary
+*.svg   text eol=lf
+*.gz    binary
+*.h5    binary
+
+# Result tables and matrices are data, not prose: keep diffs terse.
+tables/**/*.csv        linguist-generated=true
+data/processed/*.csv   linguist-generated=true
+results/**             linguist-generated=true
+figures/**             linguist-generated=true

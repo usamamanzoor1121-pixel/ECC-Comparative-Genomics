@@ -1,0 +1,23 @@
+target,origin,n_families_matched,exceeds_broad_domain_threshold(>10),n_families_excluded_as_cross_target_ambiguous,families_excluded_as_ambiguous,n_families_used_in_single_cluster_matrix,in_quantitative_panel,panel_disposition
+Ribonuclease_E,initial 16-target keyword panel,4,False,0,,4,True,retained
+CTP_Synthase,initial 16-target keyword panel,2,False,0,,2,True,retained
+Beta_N_acetylhexosaminidase,initial 16-target keyword panel,2,False,0,,2,True,retained
+SrfA_family,initial 16-target keyword panel,2,False,0,,2,True,retained
+SrfC_Virulence,initial 16-target keyword panel,4,False,2,HWQ17_RS10940; P698_RS0104860,2,True,retained
+CDI_Toxin,initial 16-target keyword panel,4,False,1,ABR32_RS12825,3,True,retained
+TrmG_Methyltransferase,initial 16-target keyword panel,1,False,0,,1,True,retained
+Hemagglutinin,initial 16-target keyword panel,9,False,1,ABR32_RS12825,8,True,retained
+Tyrosine_Recombinase,initial 16-target keyword panel,157,True,1,AWS52_RS18640,0,False,excluded: broad domain category (>10 non-orthologous families)
+PFL_Activating_Protein,initial 16-target keyword panel,1,False,0,,1,True,retained
+AraC_Regulator,initial 16-target keyword panel,43,True,10,ADC09_RS18305; ADJ87_RS22665; DR74_RS01100; DR74_RS02940; EC036_RS05765; GRI03_RS03710; LPV50_RS11620; LPV54_RS23955; P698_RS0112020; P698_RS0116835,0,False,excluded: broad domain category (>10 non-orthologous families)
+HTH_Domain_Protein,initial 16-target keyword panel,581,True,10,ADC09_RS18305; ADJ87_RS22665; DR74_RS01100; DR74_RS02940; EC036_RS05765; GRI03_RS03710; LPV50_RS11620; LPV54_RS23955; P698_RS0112020; P698_RS0116835,0,False,excluded: broad domain category (>10 non-orthologous families)
+TonB_Siderophore_Receptor,initial 16-target keyword panel,28,True,0,,0,False,excluded: broad domain category (>10 non-orthologous families)
+Integrase_ARM_DNA_binding,initial 16-target keyword panel,8,False,1,AWS52_RS18640,0,False,DROPPED WITHOUT STATED REASON
+SrfB_Virulence,initial 16-target keyword panel,2,False,2,HWQ17_RS10940; P698_RS0104860,0,True,retained
+FlhC_Flagellar_Regulator,initial 16-target keyword panel,5,False,0,,5,True,retained
+T6SS_TssG,post-hoc addition from pan-genome annotation scan,1,False,0,,1,True,retained (single hand-picked family)
+Enterobactin_EntC,post-hoc addition from pan-genome annotation scan,1,False,0,,1,True,retained (single hand-picked family)
+AmpC_intrinsic,post-hoc addition from pan-genome annotation scan,1,False,0,,1,True,retained (single hand-picked family)
+AmpC_acquired_ESBL,post-hoc addition from pan-genome annotation scan,2,False,0,,2,True,retained (single hand-picked family)
+Flagellin_structural,post-hoc addition from pan-genome annotation scan,1,False,0,,1,True,retained (single hand-picked family)
+Fimbrial_FimA,post-hoc addition from pan-genome annotation scan,1,False,0,,1,True,retained (single hand-picked family)

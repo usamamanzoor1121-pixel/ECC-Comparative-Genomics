@@ -1,0 +1,37 @@
+candidate,n_families,n_genomes_present,prevalence_pct,partitions,rationale,carried_into_panel,panel_target,scan,category,top_family_id,n_genomes,partition,example_product,selected_for_panel,is_most_prevalent_in_its_category
+Type_VI_secretion_system,275.0,148.0,100.0,"cloud,persistent,shell","T6SS mediates contact-dependent inter-bacterial killing, directly comparable to CDI; well documented in Enterobacter/Enterobacteriaceae.",True,T6SS_TssG,scan1_category_level,,,,,,,
+Capsule_polysaccharide,23.0,148.0,100.0,"cloud,persistent",Capsule is a classic immune-evasion / anti-phagocytic virulence factor in Enterobacteriaceae.,False,,scan1_category_level,,,,,,,
+Enterobactin_biosynthesis,12.0,148.0,100.0,"cloud,persistent,shell",Enterobactin biosynthesis complements the TonB-dependent receptor already in the panel — receptor without biosynthesis genes is only half the iron-acquisition story.,True,Enterobactin_EntC,scan1_category_level,,,,,,,
+AmpC_beta_lactamase,4.0,148.0,100.0,"cloud,persistent",Intrinsic ampC is central to the AMR phenotype the Introduction explicitly frames as clinically important for ECC.,True,AmpC_intrinsic + AmpC_acquired_ESBL,scan1_category_level,,,,,,,
+Efflux_pump_AcrAB_TolC,31.0,148.0,100.0,"cloud,persistent,shell",AcrAB-TolC is the principal RND efflux system linking AMR and stress/virulence in Enterobacteriaceae.,False,,scan1_category_level,,,,,,,
+Fimbrial_adhesin,298.0,148.0,100.0,"cloud,persistent,shell",Fimbriae/pili are classic adhesins complementing the hemagglutinin already in the panel; seen directly in this GFF data.,True,Fimbrial_FimA,scan1_category_level,,,,,,,
+Flagellin_FliC,39.0,148.0,100.0,"cloud,persistent,shell",The structural flagellin complements the FlhC regulator already in the panel (regulator without the structural gene is incomplete).,True,Flagellin_structural,scan1_category_level,,,,,,,
+Urease,20.0,148.0,100.0,"cloud,persistent",Urease contributes to colonization/virulence in several Enterobacteriaceae and is readily annotated.,False,,scan1_category_level,,,,,,,
+Hemolysin,11.0,148.0,100.0,"cloud,persistent,shell",Direct cytotoxicity factor reported in some ECC lineages.,False,,scan1_category_level,,,,,,,
+,,,94.6,,,,,scan2_family_level,Type_VI_secretion_system,DR74_RS09860,140.0,persistent,type VI secretion system baseplate subunit TssG,True,True
+,,,93.9,,,,,scan2_family_level,Type_VI_secretion_system,DR74_RS09875,139.0,persistent,type VI secretion system accessory protein TagJ,False,False
+,,,93.9,,,,,scan2_family_level,Type_VI_secretion_system,P698_RS0103980,139.0,persistent,type VI secretion system baseplate subunit TssE,False,False
+,,,100.0,,,,,scan2_family_level,Capsule_polysaccharide,P698_RS0109760,148.0,persistent,tyrosine-protein kinase Wzc,False,True
+,,,100.0,,,,,scan2_family_level,Capsule_polysaccharide,P698_RS0109765,148.0,persistent,colanic acid biosynthesis glycosyltransferase WcaA,False,True
+,,,100.0,,,,,scan2_family_level,Capsule_polysaccharide,P698_RS0109770,148.0,persistent,colanic acid biosynthesis acetyltransferase WcaB,False,True
+,,,100.0,,,,,scan2_family_level,Enterobactin_biosynthesis,DR74_RS07660,148.0,persistent,isochorismate synthase MenF,False,True
+,,,100.0,,,,,scan2_family_level,Enterobactin_biosynthesis,HU174_RS03480,148.0,persistent,enterobactin non-ribosomal peptide synthetase EntF,False,True
+,,,99.3,,,,,scan2_family_level,Enterobactin_biosynthesis,DR74_RS18600,147.0,persistent,isochorismate synthase EntC,True,False
+,,,100.0,,,,,scan2_family_level,AmpC_beta_lactamase,L8P05_RS20430,148.0,persistent,ACT family cephalosporin-hydrolyzing class C beta-lactamase,True,True
+,,,2.7,,,,,scan2_family_level,AmpC_beta_lactamase,DD600_RS24445,4.0,cloud,extended-spectrum class C beta-lactamase DHA-1,True,False
+,,,1.4,,,,,scan2_family_level,AmpC_beta_lactamase,LGR88_RS25590,2.0,cloud,extended-spectrum class C beta-lactamase CMY-4,True,False
+,,,100.0,,,,,scan2_family_level,Efflux_pump_AcrAB_TolC,P698_RS0101920,148.0,persistent,multidrug efflux RND transporter periplasmic adaptor subunit AcrA,False,True
+,,,100.0,,,,,scan2_family_level,Efflux_pump_AcrAB_TolC,P698_RS0105735,148.0,persistent,MDR efflux pump AcrAB transcriptional activator MarA,False,True
+,,,100.0,,,,,scan2_family_level,Efflux_pump_AcrAB_TolC,DR74_RS06855,148.0,persistent,multidrug efflux RND transporter permease AcrD,False,True
+,,,100.0,,,,,scan2_family_level,Fimbrial_adhesin,DR74_RS19350,148.0,persistent,type 1 fimbrial major subunit FimA,True,True
+,,,100.0,,,,,scan2_family_level,Fimbrial_adhesin,DR74_RS19345,148.0,persistent,type 1 fimbrial protein subunit FimI,False,True
+,,,100.0,,,,,scan2_family_level,Fimbrial_adhesin,DR74_RS19335,148.0,persistent,fimbrial biogenesis usher protein,False,True
+,,,85.1,,,,,scan2_family_level,Flagellin_FliC,CGQ17_RS05890,126.0,persistent,flagellin lysine-N-methylase,False,True
+,,,68.9,,,,,scan2_family_level,Flagellin_FliC,CGQ17_RS18255,102.0,shell,flagellin,True,False
+,,,15.5,,,,,scan2_family_level,Flagellin_FliC,EC036_RS14540,23.0,shell,flagellin N-terminal helical domain-containing protein,False,False
+,,,100.0,,,,,scan2_family_level,Urease,P698_RS0105765,148.0,persistent,urea ABC transporter ATP-binding protein UrtD,False,True
+,,,100.0,,,,,scan2_family_level,Urease,P698_RS0105770,148.0,persistent,urea ABC transporter permease subunit UrtC,False,True
+,,,100.0,,,,,scan2_family_level,Urease,DR74_RS12775,148.0,persistent,urea ABC transporter permease subunit UrtB,False,True
+,,,95.9,,,,,scan2_family_level,Hemolysin,P698_RS0116210,142.0,persistent,putative hemolysin,False,True
+,,,94.6,,,,,scan2_family_level,Hemolysin,P698_RS0104785,140.0,persistent,putative hemolysin,False,False
+,,,86.5,,,,,scan2_family_level,Hemolysin,E7729_RS18325,128.0,persistent,ShlB/FhaC/HecB family hemolysin secretion/activation protein,False,False

@@ -1,0 +1,23 @@
+component	version	purpose	installation_source	location	used_by_this_repository
+python	3.14.7	analysis environment	system	system Python	n/a
+platform	Windows-11-10.0.26200-SP0		system		n/a
+numpy	2.5.3	numerical computing	PyPI	Python site-packages	yes
+pandas	3.1.1	tabular data	PyPI	Python site-packages	yes
+scipy	1.18.1	statistics	PyPI	Python site-packages	yes
+sklearn	1.9.1	clustering validity	PyPI	Python site-packages	yes
+statsmodels	0.15.0	statistics	PyPI	Python site-packages	yes
+matplotlib	3.11.2	figures	PyPI	Python site-packages	yes
+h5py	3.16.0	pan-genome HDF5 access	PyPI	Python site-packages	no (recorded environment only)
+tables	3.11.1	pan-genome HDF5 access	PyPI	Python site-packages	yes
+Bio	1.88	sequence handling	PyPI	Python site-packages	no (recorded environment only)
+dendropy	5.1.3	tree manipulation and Robinson-Foulds	PyPI	Python site-packages	yes
+pyfamsa	0.7.0	multiple sequence alignment	PyPI	Python site-packages	yes
+networkx	3.7	graph handling	PyPI	Python site-packages	no (recorded environment only)
+docx	1.2.0	report generation	PyPI	Python site-packages	no (recorded environment only)
+veryfasttree	4.0.4 (binary, as reported in results/phylogeny/phylogeny_build.json; the PyPI wrapper version was not recorded)	maximum-likelihood tree inference	PyPI	Python site-packages	yes (external tool)
+seaborn	0.13.2	figures	PyPI	Python site-packages	no (recorded environment only)
+pyhmmer	not recorded	profile-HMM search (HMMER3)	PyPI	Python site-packages	yes
+ppanggolin	ppanggolin 2.3.2	pan-genome construction	system	invoked under WSL by 20_clustering_threshold_sweep.sh	yes (external tool)
+mmseqs2	8cc5ce367b5638c4306c2d7cfc652dd099a4643f	protein clustering within PPanGGOLiN	system	bundled with ppanggolin; build hash recorded by 20_clustering_threshold_sweep.sh	yes (external tool)
+sourmash	4.9.4	FracMinHash average nucleotide identity	system	invoked by 21_ani_taxonomy.py	yes (external tool)
+NCBI Datasets API	v2alpha	reference genome retrieval	system	queried by 21_ani_taxonomy.py	yes (external tool)

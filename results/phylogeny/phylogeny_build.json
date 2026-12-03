@@ -1,0 +1,64 @@
+{
+  "locus_selection": {
+    "rule": "family present in all 148 genomes in exactly one copy, no gene flagged as a fragment",
+    "n_candidate_loci": 1619,
+    "n_loci_kept": 1595,
+    "n_loci_dropped": 24,
+    "drop_reasons": {
+      "too short after trimming": 15,
+      "only 0/148 translatable": 9
+    }
+  },
+  "alignment": {
+    "aligner": "FAMSA via pyfamsa (guide tree: UPGMA)",
+    "trimming": "columns with >20% gaps removed; loci <50 positions dropped",
+    "n_taxa": 148,
+    "supermatrix_length_aa": 488028,
+    "variable_sites": 65189,
+    "variable_site_fraction": 0.1336,
+    "alignment_used_for_tree": "variable columns only",
+    "tree_alignment_length_aa": 65189,
+    "missing_data_fraction_per_taxon": {
+      "min": 0.0,
+      "median": 5e-05,
+      "max": 0.00244
+    },
+    "median_locus_trimmed_len": 272.0
+  },
+  "tree": {
+    "software": "VeryFastTree 4.0.4 (FastTree-2 compatible)",
+    "model": "LG + CAT (20 rate categories)",
+    "support": "SH-like local support (FastTree default)",
+    "threads": 6,
+    "runtime_minutes": 6.5,
+    "n_tips": 148,
+    "n_internal_nodes_with_support": 139,
+    "support_median": 1.0,
+    "support_ge_0.95_pct": 73.4,
+    "support_ge_0.70_pct": 88.5,
+    "total_tree_length": 2.33012,
+    "max_root_to_tip": 0.46932,
+    "n_zero_length_internal_edges": 0,
+    "rooting": "unrooted ML tree; midpoint rooting applied downstream",
+    "branch_length_caveat": "branch lengths are substitutions per VARIABLE site; constant sites were excluded and no ascertainment correction was applied, so they are not comparable with substitutions per site over the whole core genome",
+    "full_supermatrix_attempt": "maximum-likelihood search on all 488,028 columns was attempted twice (with and without Gamma20 rescaling) and did not complete within 10 hours on 6 cores; it was abandoned in favour of the variable-site alignment"
+  },
+  "robustness": {
+    "half_loci_replicate_vs_full": {
+      "n_shared_taxa": 148,
+      "robinson_foulds": 78,
+      "n_internal_edges_tree1": 145,
+      "n_internal_edges_tree2": 145,
+      "normalised_rf": 0.269,
+      "max_possible_rf": 290
+    },
+    "representative_protein_tree_vs_supermatrix": {
+      "n_shared_taxa": 148,
+      "robinson_foulds": 171,
+      "n_internal_edges_tree1": 145,
+      "n_internal_edges_tree2": 26,
+      "normalised_rf": 1.0,
+      "max_possible_rf": 171
+    }
+  }
+}

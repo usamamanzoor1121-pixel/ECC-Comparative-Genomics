@@ -1,0 +1,137 @@
+gene1,gene2,baseline_both,recomputed_both,cells_match,baseline_p,recomputed_p,p_abs_diff,baseline_or,recomputed_or_conditional_mle,recomputed_or_ci
+Ribonuclease_E,CTP_Synthase,148,148,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,Beta_N_acetylhexosaminidase,148,148,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,TrmG_Methyltransferase,148,148,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,PFL_Activating_Protein,148,148,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,FlhC_Flagellar_Regulator,147,147,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,Hemagglutinin,91,91,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,CDI_Toxin,4,4,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,SrfA_family,146,146,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,SrfB_Virulence,0,0,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,SrfC_Virulence,146,146,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,T6SS_TssG,140,140,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,Enterobactin_EntC,147,147,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,AmpC_intrinsic,148,148,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,AmpC_acquired_ESBL,6,6,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,Flagellin_structural,102,102,True,1.0,1.0,0.0,,,not estimable
+Ribonuclease_E,Fimbrial_FimA,148,148,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,Beta_N_acetylhexosaminidase,148,148,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,TrmG_Methyltransferase,148,148,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,PFL_Activating_Protein,148,148,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,FlhC_Flagellar_Regulator,147,147,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,Hemagglutinin,91,91,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,CDI_Toxin,4,4,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,SrfA_family,146,146,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,SrfB_Virulence,0,0,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,SrfC_Virulence,146,146,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,T6SS_TssG,140,140,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,Enterobactin_EntC,147,147,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,AmpC_intrinsic,148,148,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,AmpC_acquired_ESBL,6,6,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,Flagellin_structural,102,102,True,1.0,1.0,0.0,,,not estimable
+CTP_Synthase,Fimbrial_FimA,148,148,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,TrmG_Methyltransferase,148,148,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,PFL_Activating_Protein,148,148,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,FlhC_Flagellar_Regulator,147,147,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,Hemagglutinin,91,91,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,CDI_Toxin,4,4,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,SrfA_family,146,146,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,SrfB_Virulence,0,0,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,SrfC_Virulence,146,146,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,T6SS_TssG,140,140,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,Enterobactin_EntC,147,147,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,AmpC_intrinsic,148,148,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,AmpC_acquired_ESBL,6,6,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,Flagellin_structural,102,102,True,1.0,1.0,0.0,,,not estimable
+Beta_N_acetylhexosaminidase,Fimbrial_FimA,148,148,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,PFL_Activating_Protein,148,148,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,FlhC_Flagellar_Regulator,147,147,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,Hemagglutinin,91,91,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,CDI_Toxin,4,4,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,SrfA_family,146,146,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,SrfB_Virulence,0,0,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,SrfC_Virulence,146,146,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,T6SS_TssG,140,140,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,Enterobactin_EntC,147,147,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,AmpC_intrinsic,148,148,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,AmpC_acquired_ESBL,6,6,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,Flagellin_structural,102,102,True,1.0,1.0,0.0,,,not estimable
+TrmG_Methyltransferase,Fimbrial_FimA,148,148,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,FlhC_Flagellar_Regulator,147,147,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,Hemagglutinin,91,91,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,CDI_Toxin,4,4,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,SrfA_family,146,146,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,SrfB_Virulence,0,0,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,SrfC_Virulence,146,146,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,T6SS_TssG,140,140,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,Enterobactin_EntC,147,147,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,AmpC_intrinsic,148,148,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,AmpC_acquired_ESBL,6,6,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,Flagellin_structural,102,102,True,1.0,1.0,0.0,,,not estimable
+PFL_Activating_Protein,Fimbrial_FimA,148,148,True,1.0,1.0,0.0,,,not estimable
+FlhC_Flagellar_Regulator,Hemagglutinin,90,90,True,1.0,1.0,0.0,0.0,0.0,0-62.3
+FlhC_Flagellar_Regulator,CDI_Toxin,4,4,True,1.0,1.0,0.0,inf,inf,0.000712-inf
+FlhC_Flagellar_Regulator,SrfA_family,145,145,True,1.0,1.0,0.0,0.0,0.0,0-2.85e+03
+FlhC_Flagellar_Regulator,SrfB_Virulence,0,0,True,1.0,1.0,0.0,,,not estimable
+FlhC_Flagellar_Regulator,SrfC_Virulence,145,145,True,1.0,1.0,0.0,0.0,0.0,0-2.85e+03
+FlhC_Flagellar_Regulator,T6SS_TssG,139,139,True,1.0,1.0,0.0,0.0,0.0,0-683
+FlhC_Flagellar_Regulator,Enterobactin_EntC,146,146,True,1.0,1.0,0.0,0.0,0.0,0-5.73e+03
+FlhC_Flagellar_Regulator,AmpC_intrinsic,147,147,True,1.0,1.0,0.0,,,not estimable
+FlhC_Flagellar_Regulator,AmpC_acquired_ESBL,6,6,True,1.0,1.0,0.0,inf,inf,0.00108-inf
+FlhC_Flagellar_Regulator,Flagellin_structural,101,101,True,1.0,1.0,0.0,0.0,0.0,0-86.5
+FlhC_Flagellar_Regulator,Fimbrial_FimA,147,147,True,1.0,1.0,0.0,,,not estimable
+Hemagglutinin,CDI_Toxin,1,1,True,0.159332,0.15933161,3.8955832812326285e-07,0.2,0.20218017089143636,0.00377-2.59
+Hemagglutinin,SrfA_family,91,91,True,0.146718,0.14671815,1.4671814674294126e-07,inf,inf,0.302-inf
+Hemagglutinin,SrfB_Virulence,0,0,True,1.0,1.0,0.0,,,not estimable
+Hemagglutinin,SrfC_Virulence,91,91,True,0.146718,0.14671815,1.4671814674294126e-07,inf,inf,0.302-inf
+Hemagglutinin,T6SS_TssG,89,89,True,0.055057,0.05505733,3.3105642455177886e-07,5.2353,5.176245876888127,0.884-54.3
+Hemagglutinin,Enterobactin_EntC,91,91,True,0.385135,0.38513514,1.3513513508200958e-07,inf,inf,0.0409-inf
+Hemagglutinin,AmpC_intrinsic,91,91,True,1.0,1.0,0.0,,,not estimable
+Hemagglutinin,AmpC_acquired_ESBL,3,3,True,0.676174,0.67617358,4.244405009679042e-07,0.6136,0.6157410670172475,0.0796-4.76
+Hemagglutinin,Flagellin_structural,78,78,True,0.0,5e-08,4.527795970051893e-08,8.25,8.107593139541116,3.52-19.7
+Hemagglutinin,Fimbrial_FimA,91,91,True,1.0,1.0,0.0,,,not estimable
+CDI_Toxin,SrfA_family,4,4,True,1.0,1.0,0.0,inf,inf,0.00465-inf
+CDI_Toxin,SrfB_Virulence,0,0,True,1.0,1.0,0.0,,,not estimable
+CDI_Toxin,SrfC_Virulence,4,4,True,1.0,1.0,0.0,inf,inf,0.00465-inf
+CDI_Toxin,T6SS_TssG,4,4,True,1.0,1.0,0.0,inf,inf,0.0339-inf
+CDI_Toxin,Enterobactin_EntC,4,4,True,1.0,1.0,0.0,inf,inf,0.000712-inf
+CDI_Toxin,AmpC_intrinsic,4,4,True,1.0,1.0,0.0,,,not estimable
+CDI_Toxin,AmpC_acquired_ESBL,0,0,True,1.0,1.0,0.0,0.0,0.0,0-41.8
+CDI_Toxin,Flagellin_structural,1,1,True,0.089187,0.08918661,3.90197964064698e-07,0.1419,0.1439947414254923,0.00268-1.85
+CDI_Toxin,Fimbrial_FimA,4,4,True,1.0,1.0,0.0,,,not estimable
+SrfA_family,SrfB_Virulence,0,0,True,1.0,1.0,0.0,,,not estimable
+SrfA_family,SrfC_Virulence,146,146,True,9.2e-05,9.193e-05,7.133664276521147e-08,inf,inf,20.6-inf
+SrfA_family,T6SS_TssG,138,138,True,1.0,1.0,0.0,0.0,0.0,0-98.1
+SrfA_family,Enterobactin_EntC,145,145,True,1.0,1.0,0.0,0.0,0.0,0-2.85e+03
+SrfA_family,AmpC_intrinsic,146,146,True,1.0,1.0,0.0,,,not estimable
+SrfA_family,AmpC_acquired_ESBL,6,6,True,1.0,1.0,0.0,inf,inf,0.00738-inf
+SrfA_family,Flagellin_structural,102,102,True,0.095146,0.09514617,1.6657473801695577e-07,inf,inf,0.42-inf
+SrfA_family,Fimbrial_FimA,146,146,True,1.0,1.0,0.0,,,not estimable
+SrfB_Virulence,SrfC_Virulence,0,0,True,1.0,1.0,0.0,,,not estimable
+SrfB_Virulence,T6SS_TssG,0,0,True,1.0,1.0,0.0,,,not estimable
+SrfB_Virulence,Enterobactin_EntC,0,0,True,1.0,1.0,0.0,,,not estimable
+SrfB_Virulence,AmpC_intrinsic,0,0,True,1.0,1.0,0.0,,,not estimable
+SrfB_Virulence,AmpC_acquired_ESBL,0,0,True,1.0,1.0,0.0,,,not estimable
+SrfB_Virulence,Flagellin_structural,0,0,True,1.0,1.0,0.0,,,not estimable
+SrfB_Virulence,Fimbrial_FimA,0,0,True,1.0,1.0,0.0,,,not estimable
+SrfC_Virulence,T6SS_TssG,138,138,True,1.0,1.0,0.0,0.0,0.0,0-98.1
+SrfC_Virulence,Enterobactin_EntC,145,145,True,1.0,1.0,0.0,0.0,0.0,0-2.85e+03
+SrfC_Virulence,AmpC_intrinsic,146,146,True,1.0,1.0,0.0,,,not estimable
+SrfC_Virulence,AmpC_acquired_ESBL,6,6,True,1.0,1.0,0.0,inf,inf,0.00738-inf
+SrfC_Virulence,Flagellin_structural,102,102,True,0.095146,0.09514617,1.6657473801695577e-07,inf,inf,0.42-inf
+SrfC_Virulence,Fimbrial_FimA,146,146,True,1.0,1.0,0.0,,,not estimable
+T6SS_TssG,Enterobactin_EntC,139,139,True,1.0,1.0,0.0,0.0,0.0,0-683
+T6SS_TssG,AmpC_intrinsic,140,140,True,1.0,1.0,0.0,,,not estimable
+T6SS_TssG,AmpC_acquired_ESBL,5,5,True,0.287776,0.2877758,2.041939726193931e-07,0.2593,0.2633729931919099,0.0239-14
+T6SS_TssG,Flagellin_structural,102,102,True,5.5e-05,5.54e-05,4.042816340307106e-07,inf,inf,4.27-inf
+T6SS_TssG,Fimbrial_FimA,140,140,True,1.0,1.0,0.0,,,not estimable
+Enterobactin_EntC,AmpC_intrinsic,147,147,True,1.0,1.0,0.0,,,not estimable
+Enterobactin_EntC,AmpC_acquired_ESBL,5,5,True,0.040541,0.04054054,4.5945945945785605e-07,0.0,0.0,0-1.65
+Enterobactin_EntC,Flagellin_structural,101,101,True,1.0,1.0,0.0,0.0,0.0,0-86.5
+Enterobactin_EntC,Fimbrial_FimA,147,147,True,1.0,1.0,0.0,,,not estimable
+AmpC_intrinsic,AmpC_acquired_ESBL,6,6,True,1.0,1.0,0.0,,,not estimable
+AmpC_intrinsic,Flagellin_structural,102,102,True,1.0,1.0,0.0,,,not estimable
+AmpC_intrinsic,Fimbrial_FimA,148,148,True,1.0,1.0,0.0,,,not estimable
+AmpC_acquired_ESBL,Flagellin_structural,3,3,True,0.375231,0.37523098,1.7583984712743472e-08,0.4343,0.4370728273771452,0.0562-3.4
+AmpC_acquired_ESBL,Fimbrial_FimA,6,6,True,1.0,1.0,0.0,,,not estimable
+Flagellin_structural,Fimbrial_FimA,102,102,True,1.0,1.0,0.0,,,not estimable

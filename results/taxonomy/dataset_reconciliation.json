@@ -1,0 +1,42 @@
+{
+  "candidate_assemblies_with_fasta": 219,
+  "qc_pass_recomputed": 215,
+  "qc_fail_recomputed": 4,
+  "qc_verdict_disagreements_vs_stored_table": 0,
+  "post_qc_list_size": 215,
+  "ncbi_status_counts": {
+    "latest": 148,
+    "suppressed": 67
+  },
+  "ncbi_anomaly_counts": {
+    "unverified source organism": 58
+  },
+  "suppressed_within_post_qc_215": 67,
+  "final_analysed": 148,
+  "final_with_gff3": 148,
+  "final_genome_size_mb": {
+    "min": 4.482,
+    "median": 5.0212,
+    "max": 5.5741,
+    "mean": 5.0498
+  },
+  "final_n_contigs": {
+    "min": 1,
+    "median": 52.0,
+    "max": 436
+  },
+  "final_contig_n50": {
+    "min": 27871,
+    "median": 279175.5,
+    "max": 5464191
+  },
+  "final_single_contig_assemblies": 10,
+  "final_assemblies_over_100_contigs": 39,
+  "duplicate_assembly_accessions_in_final": [],
+  "final_genes_per_genome": {
+    "min": 4044,
+    "median": 4653.5,
+    "max": 5360,
+    "total": 692602
+  }
+}

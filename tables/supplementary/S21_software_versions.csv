@@ -1,0 +1,22 @@
+component,version,location
+python,3.14.7,system Python
+platform,Windows-11-10.0.26200-SP0,
+numpy,2.5.3,Python site-packages
+pandas,3.1.1,Python site-packages
+scipy,1.18.1,Python site-packages
+sklearn,1.9.1,Python site-packages
+statsmodels,0.15.0,Python site-packages
+matplotlib,3.11.2,Python site-packages
+h5py,3.16.0,Python site-packages
+tables,3.11.1,Python site-packages
+Bio,1.88,Python site-packages
+dendropy,5.1.3,Python site-packages
+pyfamsa,0.7.0,Python site-packages
+networkx,3.7,Python site-packages
+docx,1.2.0,Python site-packages
+veryfasttree,unknown,Python site-packages
+seaborn,0.13.2,Python site-packages
+ppanggolin,ppanggolin 2.3.2,invoked under WSL by 20_clustering_threshold_sweep.sh
+mmseqs2,8cc5ce367b5638c4306c2d7cfc652dd099a4643f,bundled with ppanggolin; build hash recorded by 20_clustering_threshold_sweep.sh
+sourmash,4.9.4,invoked by 21_ani_taxonomy.py
+NCBI Datasets API,v2alpha,queried by 21_ani_taxonomy.py

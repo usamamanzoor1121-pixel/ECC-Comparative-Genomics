@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository, its code, or its derived results, please cite it
+  using the metadata below.
+title: >-
+  Comparative Pan-Genome Analysis and Targeted Marker Association of the
+  Enterobacter cloacae Complex
+abstract: >-
+  Reproducible comparative pan-genome, phylogenetic and targeted marker
+  association analysis of 148 Enterobacter cloacae complex genome assemblies.
+  The pan-genome is partitioned and its openness quantified; genomes are
+  assigned to species by average nucleotide identity; a single-copy core-gene
+  phylogeny is inferred; and a 17-target marker panel is examined under six
+  independent definitions of gene presence, so that the dependence of every
+  prevalence, association and comparative result on the definition is
+  measurable rather than assumed.
+type: software
+# ---------------------------------------------------------------------------
+# AUTHORSHIP IS NOT YET CONFIRMED.
+# Individual authors, their ORCID identifiers and their affiliations must be
+# supplied here, in README.md and in docs/research_overview.md before this
+# repository is cited, archived or assigned a DOI. No author has been
+# inferred or invented.
+# ---------------------------------------------------------------------------
+authors:
+  - name: "The ECC Comparative Genomics project authors"
+keywords:
+  - Enterobacter cloacae complex
+  - pan-genome
+  - comparative genomics
+  - average nucleotide identity
+  - core-genome phylogeny
+  - gene presence calling
+  - two-partner secretion
+  - contact-dependent growth inhibition
+  - AmpC beta-lactamase
+  - reproducibility
+license: MIT
+repository-code: "https://github.com/usamamanzoor1121-pixel/ECC-Comparative-Genomics"
+version: 1.0.0
+date-released: "2026-12-03"
+# No archived snapshot exists yet. When one is minted, add its DOI here:
+# doi: 10.5281/zenodo.XXXXXXX
+references:
+  - type: data
+    title: NCBI RefSeq genome assemblies of the Enterobacter cloacae complex
+    notes: >-
+      148 assemblies, retrieved by accession and not redistributed in this
+      repository. The accessions are listed in config/genome_accessions.tsv.
+    url: "https://www.ncbi.nlm.nih.gov/refseq/"

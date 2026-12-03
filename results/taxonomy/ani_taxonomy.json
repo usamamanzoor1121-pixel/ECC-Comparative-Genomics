@@ -1,0 +1,164 @@
+{
+  "method": {
+    "estimator": "FracMinHash average-containment ANI (sourmash 4.9.4), k = 31, scaled = 1000",
+    "species_threshold_pct": 95.0,
+    "caveat": "alignment-free ANI estimate, not alignment-based ANI; accurate near the species boundary but an estimate"
+  },
+  "references": {
+    "n_requested": 18,
+    "n_retrieved": 18,
+    "not_retrieved": [],
+    "retrieved": [
+      {
+        "species": "Enterobacter cloacae",
+        "accession": "GCF_905331265.2",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter cloacae subsp. cloacae",
+        "accession": "GCA_047119245.1",
+        "category": "",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter cloacae subsp. dissolvens",
+        "accession": "GCA_043972705.1",
+        "category": "",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter hormaechei",
+        "accession": "GCF_019048245.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter asburiae",
+        "accession": "GCF_007035805.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter kobei",
+        "accession": "GCF_023023125.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter ludwigii",
+        "accession": "GCF_001750725.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter mori",
+        "accession": "GCF_022014715.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter roggenkampii",
+        "accession": "GCF_001729805.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter bugandensis",
+        "accession": "GCF_900324475.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter cancerogenus",
+        "accession": "GCF_019047785.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter quasiroggenkampii",
+        "accession": "GCF_043972695.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter quasihormaechei",
+        "accession": "GCF_004331385.1",
+        "category": "reference genome",
+        "level": "Contig"
+      },
+      {
+        "species": "Enterobacter sichuanensis",
+        "accession": "GCF_009036245.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter chuandaensis",
+        "accession": "GCF_039718975.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Enterobacter huaxiensis",
+        "accession": "GCF_003594935.2",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Klebsiella pneumoniae subsp. pneumoniae HS11286",
+        "accession": "GCF_000240185.1",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      },
+      {
+        "species": "Escherichia coli str. K-12 substr. MG1655",
+        "accession": "GCF_000005845.2",
+        "category": "reference genome",
+        "level": "Complete Genome"
+      }
+    ]
+  },
+  "assignment": {
+    "n_genomes": 148,
+    "n_above_95pct": 138,
+    "n_unassigned": 10,
+    "species_composition": {
+      "Enterobacter cloacae subsp. cloacae": 84,
+      "Enterobacter cloacae": 30,
+      "Enterobacter cloacae subsp. dissolvens": 16,
+      "unassigned (<95% to every reference)": 10,
+      "Enterobacter hormaechei": 5,
+      "Enterobacter sichuanensis": 1,
+      "Enterobacter quasihormaechei": 1,
+      "Enterobacter bugandensis": 1
+    },
+    "best_ani_pct": {
+      "min": 92.895,
+      "median": 98.7245,
+      "max": 99.988
+    },
+    "median_margin_to_second_species_pct": 0.0695,
+    "n_with_margin_below_1pct": 112
+  },
+  "within_dataset": {
+    "pairwise_ani_pct": {
+      "min": 90.6120954644141,
+      "median": 98.62166714761244,
+      "max": 100.0
+    },
+    "n_pairs_above_95pct": 8410,
+    "n_pairs": 10878,
+    "n_species_level_clusters_single_linkage_95pct": 8,
+    "cluster_sizes": [
+      130,
+      6,
+      5,
+      2,
+      2,
+      1,
+      1,
+      1
+    ]
+  }
+}

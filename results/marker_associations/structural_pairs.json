@@ -1,0 +1,104 @@
+{
+  "n_rows": 1021,
+  "n_bonferroni_significant_estimable": 33,
+  "n_significant_but_dependent_by_construction": 12,
+  "dependent_significant_rows": [
+    {
+      "scheme": "B_curated_family",
+      "gene1": "T6SS_core",
+      "gene2": "T6SS_TssG",
+      "or_conditional_mle": Infinity,
+      "p_bonferroni_estimable": 2.2294817811907734e-11,
+      "structural_dependence": "nested_or_overlapping_definitions"
+    },
+    {
+      "scheme": "B_curated_family",
+      "gene1": "CDI_immunity",
+      "gene2": "CDI_system_any",
+      "or_conditional_mle": Infinity,
+      "p_bonferroni_estimable": 4.5551625641069605e-42,
+      "structural_dependence": "nested_or_overlapping_definitions"
+    },
+    {
+      "scheme": "C_gene_annotation",
+      "gene1": "CDI_effector",
+      "gene2": "CDI_system_any",
+      "or_conditional_mle": Infinity,
+      "p_bonferroni_estimable": 0.0007208517849415045,
+      "structural_dependence": "nested_or_overlapping_definitions"
+    },
+    {
+      "scheme": "C_gene_annotation",
+      "gene1": "CDI_immunity",
+      "gene2": "CDI_system_any",
+      "or_conditional_mle": Infinity,
+      "p_bonferroni_estimable": 8.01914560147191e-31,
+      "structural_dependence": "nested_or_overlapping_definitions"
+    },
+    {
+      "scheme": "D_function_closure",
+      "gene1": "CDI_effector",
+      "gene2": "CDI_system_any",
+      "or_conditional_mle": Infinity,
+      "p_bonferroni_estimable": 1.8154679766843254e-11,
+      "structural_dependence": "nested_or_overlapping_definitions"
+    },
+    {
+      "scheme": "D_function_closure",
+      "gene1": "CDI_effector",
+      "gene2": "Hemagglutinin_TPS",
+      "or_conditional_mle": 224.00623679809624,
+      "p_bonferroni_estimable": 3.586127285012025e-15,
+      "structural_dependence": "shares_a_family_under_closure"
+    },
+    {
+      "scheme": "D_function_closure",
+      "gene1": "CDI_immunity",
+      "gene2": "CDI_system_any",
+      "or_conditional_mle": Infinity,
+      "p_bonferroni_estimable": 2.5172419467788355e-08,
+      "structural_dependence": "nested_or_overlapping_definitions"
+    },
+    {
+      "scheme": "D_function_closure",
+      "gene1": "CDI_system_any",
+      "gene2": "Hemagglutinin_TPS",
+      "or_conditional_mle": 99.48407615517732,
+      "p_bonferroni_estimable": 1.5341835576706956e-10,
+      "structural_dependence": "shares_a_family_under_closure"
+    },
+    {
+      "scheme": "Dpure_function_closure",
+      "gene1": "CDI_immunity",
+      "gene2": "CDI_system_any",
+      "or_conditional_mle": Infinity,
+      "p_bonferroni_estimable": 1.4068900878194386e-35,
+      "structural_dependence": "nested_or_overlapping_definitions"
+    },
+    {
+      "scheme": "Dpure_function_closure",
+      "gene1": "CDI_system_any",
+      "gene2": "Hemagglutinin_TPS",
+      "or_conditional_mle": 6.748022675934644,
+      "p_bonferroni_estimable": 0.005412342558288975,
+      "structural_dependence": "shares_a_family_under_closure"
+    },
+    {
+      "scheme": "E_protein_domain",
+      "gene1": "TPS_domain",
+      "gene2": "TPS_or_haemagglutinin_repeat",
+      "or_conditional_mle": Infinity,
+      "p_bonferroni_estimable": 2.3137518764195626e-28,
+      "structural_dependence": "nested_or_overlapping_definitions"
+    },
+    {
+      "scheme": "E_protein_domain",
+      "gene1": "Haemagglutinin_repeat_domain",
+      "gene2": "TPS_or_haemagglutinin_repeat",
+      "or_conditional_mle": Infinity,
+      "p_bonferroni_estimable": 1.3372337299273616e-20,
+      "structural_dependence": "nested_or_overlapping_definitions"
+    }
+  ],
+  "note": "These rows remain in the table and in the Bonferroni denominators, which is the conservative choice, but they are not independent tests and none of them is reported as a finding. The function-level hemagglutinin/TPS x CDI-effector row is one of them: the two targets share gene families under closure, so the row is retained for completeness only."
+}

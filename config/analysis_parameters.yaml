@@ -1,0 +1,258 @@
+# ===========================================================================
+# Every parameter, threshold and random seed the analysis depends on.
+#
+# These values are transcribed from the scripts and from the parameters
+# recorded inside the pan-genome itself
+# (results/pan_genome/ppanggolin_parameters.json). The scripts remain
+# authoritative: this file documents them in one place, it does not
+# configure them. Where a value was not recorded it is marked
+# `not_recorded` rather than guessed.
+# ===========================================================================
+
+dataset:
+  genomes_analysed: 148
+  candidate_pool: 219
+  passed_quality_control: 215
+  coding_sequences: 692602
+  source_database: NCBI RefSeq
+  selection: >-
+    assemblies carrying the species label Enterobacter cloacae, screened on
+    recomputed assembly statistics and then on NCBI assembly status; only
+    current (non-suppressed) records were kept
+  accession_list: config/genome_accessions.tsv
+
+quality_control:
+  # recomputed from the nucleotide FASTA, not read from a stored summary
+  min_contig_n50_bp: 10000
+  max_contigs: 500
+  min_genome_size_mb: 4.0
+  max_genome_size_mb: 7.0
+
+pangenome:
+  software: PPanGGOLiN
+  version: 2.3.2
+  annotation:
+    source: RefSeq GFF3, read from file
+    translation_table: 11
+    use_pseudogenes: false
+  clustering:
+    tool: MMseqs2
+    build: not_recorded      # see docs/reproducibility.md
+    identity: 0.80
+    coverage: 0.80
+    mode: 1
+    defragmentation: true
+    translation_table: 11
+  partitioning:
+    model: Bernoulli mixture on the pan-genome graph
+    n_partitions: 3
+    beta: 0.0
+    free_dispersion: false
+    max_degree_smoothing: 10
+    icl_margin: 0.05
+    k_range: [3, 20]
+    seed: 42
+  outcome:
+    gene_families: 23657
+    persistent: 3958
+    shell: 1738
+    cloud: 17961
+    graph_edges: 35279
+
+partition_sensitivity:
+  # 02b_partition_sensitivity.sh; re-partitions copies of the pan-genome
+  settings:
+    - K 2, beta 0
+    - K 3, beta 0
+    - K 4, beta 0
+    - K 5, beta 0
+    - K 6, beta 0
+    - K 3, beta 2.5
+    - automatic K (Kmm 2 20), beta 0
+    - automatic K (Kmm 2 20), beta 2.5
+
+openness:
+  rarefaction:
+    sampling: without replacement
+    sample_sizes: 1 to 148
+    permutations_per_sample_size: 500
+    seed: 42
+  heaps_law:
+    model: pan(n) = kappa * n^gamma
+    fits:
+      - non-linear least squares on the per-permutation observations
+      - ordinary least squares on the log-log transform
+      - non-linear least squares on the per-sample-size means
+    interval: analytic 95% plus non-parametric bootstrap over permutations
+  new_gene_decay:
+    model: new(n) = A * n^(-alpha)
+
+clustering_threshold_sweep:
+  # 20_clustering_threshold_sweep.sh; one dimension varied at a time
+  mmseqs2_build: 8cc5ce367b5638c4306c2d7cfc652dd099a4643f
+  identity_sweep: [0.50, 0.60, 0.70, 0.80, 0.90, 0.95]
+  identity_sweep_coverage: 0.80
+  coverage_sweep: [0.50, 0.60, 0.70, 0.80, 0.90]
+  coverage_sweep_identity: 0.80
+  held_constant: mode 1, defragmentation on, translation table 11, K 3, beta 0, seed 42
+
+presence_calling:
+  # six independent definitions of gene presence; data/processed holds one
+  # presence/absence matrix per definition
+  A_single_cluster:
+    rule: >-
+      present if the genome carries a member of any keyword-matched gene
+      family, with cross-target-ambiguous families removed
+    broad_domain_rule: a target matching more than 10 families is treated as a broad domain and excluded
+  B_curated_family:
+    rule: >-
+      present if the genome carries a member of the single family whose
+      members predominantly carry the target annotation
+    min_fraction_of_family_members: 0.80
+  C_gene_annotation:
+    rule: present if some gene in this genome is itself annotated with the target product
+  D_function_closure:
+    rule: >-
+      present if the genome carries a member of any family in which at least
+      one gene anywhere in the pan-genome carries the target annotation
+  D_pure_function_closure:
+    rule: the same closure, restricted to families whose members carry the annotation
+    min_fraction_of_family_members: 0.50
+  E_protein_domain:
+    rule: present if any protein of the genome carries the target Pfam domain
+    annotation_independent: true
+
+protein_domains:
+  source: InterPro / Pfam profile hidden Markov models
+  search: pyhmmer (HMMER3)
+  full_sequence_evalue: 1.0e-5
+  best_domain_evalue: 1.0e-5
+  scope:
+    - the representative protein of all 23657 gene families
+    - every member protein of the families the panel uses
+    - every protein of all 148 genomes (scheme E)
+  cdia_landmark: >-
+    VENN / (Q/E)LYN-type motif marking the CdiA-CT boundary, reported as
+    supporting evidence only
+  pfam_accessions_not_redistributed: true
+  profiles_that_matched_nothing:
+    - SrfA
+    - PF18451 (CdiA C-terminal domain)
+  no_profile_available:
+    - SrfC
+
+taxonomy:
+  method: FracMinHash average nucleotide identity
+  software: sourmash
+  version: 4.9.4
+  ksize: 31
+  scaled: 1000
+  estimator: ANI from average containment
+  species_threshold_pct: 95.0
+  reference_panel: >-
+    16 Enterobacter reference and type-strain genomes plus Klebsiella
+    pneumoniae and Escherichia coli as outgroups (18 in total)
+  reference_accessions: tables/supplementary/S28_ani_reference_genomes.csv
+  within_dataset_ani: all 148 x 148 pairs
+
+phylogeny:
+  locus_selection: >-
+    every gene family present in all 148 genomes in exactly one copy, with no
+    gene flagged as a fragment
+  loci_candidate: 1619
+  loci_used: 1595
+  sequences: coding DNA from the pan-genome, translated with table 11
+  aligner: FAMSA via pyfamsa
+  guide_tree: UPGMA
+  trimming:
+    max_gap_fraction_per_column: 0.20
+    min_locus_length_after_trimming: 50
+  supermatrix_positions: 488028
+  variable_positions: 65189
+  tree:
+    software: VeryFastTree
+    version: 4.0.4
+    model: LG + CAT, 20 rate categories
+    support: SH-like local support
+    threads: 6
+    alignment_used: variable columns only
+    rooting: unrooted search, midpoint rooting applied downstream
+    branch_length_units: substitutions per variable site
+  robustness:
+    half_loci_replicate: a second tree from a random half of the loci
+    comparison: Robinson-Foulds distance (DendroPy)
+
+statistics:
+  alpha: 0.05
+  seed: 42
+  association_test: Fisher exact test, two-sided
+  odds_ratio: conditional maximum likelihood
+  odds_ratio_interval: exact Cornfield 95%
+  unbounded_estimates: >-
+    reported as unbounded with a one-sided bound; a Haldane-Anscombe value is
+    given as a clearly labelled sensitivity estimate only
+  prevalence_interval: Wilson score 95%
+  multiple_testing:
+    confirmatory: Bonferroni over all unordered pairs within one calling scheme
+    also_reported: Bonferroni restricted to estimable pairs
+    exploratory: Benjamini-Hochberg within the same family
+    families_are_corrected_separately: true
+  cdi_sensitivity_simulation:
+    replicates: 20000
+    true_odds_ratios: [0.01, 0.05, 0.1, 0.2, 0.3, 0.5, 1.0, 2, 5, 10, 20, 50]
+
+accessory_structure:
+  kmeans:
+    k_range: [2, 6]
+    n_init: 20
+    seed: 42
+  stability:
+    random_initialisations: 50
+    bootstrap_replicates: 200
+    agreement_statistic: adjusted Rand index
+  distances_compared: [Euclidean, Jaccard, Hamming]
+  circularity_check: >-
+    clusters cross-tabulated against the hemagglutinin / flagellin / TssG
+    profile, and re-clustered with those genes removed
+  driver_genes: [Hemagglutinin, Flagellin_structural, T6SS_TssG]
+
+phylogenetic_comparative:
+  phylogenetic_signal:
+    fitch_parsimony_permutations: 1000
+    d_statistic: Fritz and Purvis (2010)
+    d_statistic_simulations: 500
+  pagel_1994:
+    states: [00, 01, 10, 11]
+    independent_model_rates: 4
+    dependent_model_rates: 8
+    likelihood: Felsenstein pruning
+    parametric_bootstrap_replicates: 100
+    min_branch_length: 1.0e-6
+    identifiability_check: >-
+      unobserved joint states and fitted rates on the optimiser boundary are
+      reported, and the likelihood ratio is then not interpreted
+  contrast_test:
+    method: Brynildsrud et al. (2016) pairwise comparisons
+    statistic: maximum number of non-overlapping contrasting tip pairs
+    test: exact binomial
+    sidedness: two-sided (the implemented one-sided values are retained for comparison)
+
+genomic_neighbourhood:
+  clustered_threshold_bp: 20000
+  contig_edge_bp: 5000
+  unresolved_rule: >-
+    a pair on different contigs is reported as UNRESOLVED, not unlinked, when
+    either gene lies within the contig-edge distance of a contig end
+  cdi_locus_bp: 10000
+  flanking_cds_screened: 10
+  mobile_element_patterns: >-
+    transposase, insertion sequence, IS<number>, integrase and related
+    annotation keywords
+
+figures:
+  raster_dpi: 300
+  vector_formats: [svg, pdf]
+  colour: >-
+    single-hue ordinal ramp for magnitude; a fixed, colour-vision-deficiency
+    checked categorical order, never cycled; identity never carried by colour
+    alone

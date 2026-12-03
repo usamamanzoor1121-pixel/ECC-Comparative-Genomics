@@ -1,0 +1,1620 @@
+family_id,status,reason,aligned_len,trimmed_len,variable_sites,product
+ABR32_RS03555,kept,,330.0,327,68.0,thiamine ABC transporter substrate binding subunit
+ABR32_RS10375,kept,,465.0,463,104.0,colanic acid biosynthesis protein WcaM
+ABR35_RS06290,kept,,249.0,246,39.0,oxidative stress defense protein
+ABR35_RS21495,kept,,204.0,204,12.0,Holliday junction branch migration protein RuvA
+ADB56_RS03725,kept,,403.0,400,33.0,glycine betaine/L-proline ABC transporter ATP-binding protein ProV
+ADB56_RS04460,kept,,551.0,547,135.0,alpha%2Calpha-phosphotrehalase
+ADB56_RS10010,kept,,236.0,235,55.0,CTP synthase
+ADB56_RS11380,kept,,190.0,182,23.0,colanic acid biosynthesis acetyltransferase WcaF
+ADB56_RS12310,kept,,377.0,361,38.0,tRNA/rRNA methyltransferase
+ADB56_RS14500,kept,,392.0,390,19.0,Obg family GTPase CgtA
+ADB56_RS14585,kept,,896.0,896,45.0,translation initiation factor IF-2
+ADB56_RS15050,kept,,427.0,419,42.0,murein hydrolase activator EnvC
+ADB56_RS18385,kept,,422.0,421,24.0,ATP-dependent RNA helicase RhlB
+ADB56_RS19035,kept,,226.0,222,28.0,deoxyribonuclease V
+ADB56_RS19210,kept,,407.0,406,57.0,bifunctional acetylornithine/succinyldiaminopimelate transaminase
+ADB56_RS22035,kept,,311.0,309,48.0,formate/nitrite transporter family protein
+ADB56_RS22100,kept,,93.0,92,20.0,YfcL family protein
+ADB56_RS22105,kept,,666.0,665,203.0,bifunctional tRNA (5-methylaminomethyl-2-thiouridine)(34)-methyltransferase MnmD/FAD-dependent 5-carboxymethylaminomethyl-2-thiouridine(34) oxidoreductase MnmC
+ADC09_RS07140,kept,,313.0,311,63.0,LysR family transcriptional regulator
+ADC09_RS09560,kept,,307.0,303,35.0,DNA-binding transcriptional activator PunR
+ADC09_RS14610,kept,,855.0,853,89.0,DNA mismatch repair protein MutS
+ADC09_RS15230,kept,,303.0,284,41.0,co-chaperone YbbN
+ADC09_RS20110,kept,,208.0,205,52.0,flavin reductase family protein
+ADJ87_RS03990,kept,,446.0,433,118.0,cell division protein DamX
+AKL24_RS12515,kept,,398.0,397,64.0,lysophospholipid transporter LplT
+AKL24_RS20100,kept,,123.0,118,31.0,DUF2502 domain-containing protein
+ASU78_RS10950,kept,,162.0,159,15.0,arginine repressor
+ASU78_RS19165,kept,,429.0,427,61.0,3-phosphoshikimate 1-carboxyvinyltransferase
+ASV00_RS07510,kept,,426.0,424,58.0,histidine--tRNA ligase
+ASV14_RS13450,kept,,156.0,155,34.0,YlaC family protein
+ASV14_RS18195,kept,,350.0,345,45.0,AI-2E family transporter
+AWS33_RS18105,kept,,126.0,122,39.0,MmcQ/YjbR family DNA-binding protein
+AWS52_RS14270,kept,,602.0,588,33.0,peptidoglycan glycosyltransferase FtsI
+B1H42_RS09560,kept,,444.0,441,33.0,30S ribosomal protein S12 methylthiotransferase RimO
+CGQ17_RS06235,kept,,308.0,303,36.0,cysteine synthase CysM
+CGQ17_RS10250,kept,,431.0,428,29.0,dicarboxylate/amino acid:cation symporter
+CIW63_RS22600,kept,,413.0,413,80.0,LVIVD repeat-containing protein
+CIW70_RS18975,kept,,314.0,297,65.0,DMT family transporter
+CK475_RS13425,kept,,494.0,491,20.0,ribosome biogenesis GTPase Der
+CKO00_RS13295,kept,,512.0,509,51.0,Re/Si-specific NAD(P)(+) transhydrogenase subunit alpha
+CKO00_RS19225,kept,,399.0,398,61.0,Bcr/CflA family multidrug efflux MFS transporter
+CP904_RS15480,kept,,1328.0,1320,146.0,trifunctional transcriptional regulator/proline dehydrogenase/L-glutamate gamma-semialdehyde dehydrogenase
+CS906_RS04525,kept,,592.0,579,91.0,bifunctional isocitrate dehydrogenase kinase/phosphatase
+CS906_RS04725,kept,,340.0,338,40.0,HTH-type transcriptional regulator GalR
+CS906_RS05245,kept,,345.0,337,70.0,LacI family DNA-binding transcriptional regulator
+CS906_RS07460,kept,,601.0,599,21.0,translation elongation factor 4
+CS906_RS07535,kept,,477.0,475,63.0,two component system sensor histidine kinase QseE/GlrK
+CS906_RS08175,kept,,449.0,445,141.0,quorum sensing histidine kinase QseC
+CS906_RS09125,kept,,188.0,184,17.0,NUDIX hydrolase YfcD
+CS906_RS09695,kept,,312.0,310,71.0,tRNA dihydrouridine(16) synthase DusC
+CS906_RS09735,kept,,585.0,582,69.0,D-lactate dehydrogenase
+CS906_RS11515,kept,,691.0,686,92.0,oligopeptidase B
+CS906_RS11570,kept,,487.0,480,125.0,16S rRNA (cytosine(1407)-C(5))-methyltransferase RsmF
+CS906_RS11640,kept,,581.0,568,118.0,peptidoglycan glycosyltransferase FtsI
+CS906_RS11695,kept,,444.0,442,128.0,aminodeoxychorismate synthase component 1
+CS906_RS12210,kept,,154.0,152,45.0,YchJ family protein
+CS906_RS13440,kept,,462.0,462,146.0,succinate-semialdehyde dehydrogenase
+CS906_RS17070,kept,,185.0,183,40.0,TetR/AcrR family transcriptional regulator
+CS906_RS17585,kept,,230.0,229,27.0,molybdate ABC transporter permease subunit
+CS906_RS17595,dropped,too short after trimming,,49,,
+CS906_RS17645,kept,,312.0,310,72.0,CDF family zinc transporter ZitB
+CS906_RS17765,kept,,410.0,406,18.0,2-oxoglutarate dehydrogenase complex dihydrolipoyllysine-residue succinyltransferase
+CS906_RS17885,kept,,182.0,182,27.0,replication initiation negative regulator SeqA
+CS906_RS19530,kept,,211.0,207,23.0,multifunctional acyl-CoA thioesterase I/protease I/lysophospholipase L1
+CS906_RS19535,kept,,269.0,256,51.0,SDR family oxidoreductase
+CS906_RS19860,kept,,1145.0,1115,164.0,mechanosensitive channel MscK
+CS906_RS20165,kept,,315.0,303,95.0,2-dehydropantoate 2-reductase
+CS906_RS20495,kept,,386.0,369,48.0,AI-2E family transporter
+CS906_RS20870,kept,,192.0,155,13.0,ribonuclease HI
+CS906_RS23340,kept,,213.0,211,57.0,thiamine phosphate synthase
+CS906_RS28355,dropped,too short after trimming,,34,,
+DD600_RS01050,kept,,280.0,280,16.0,formyltetrahydrofolate deformylase
+DD600_RS07895,kept,,330.0,330,30.0,ribose operon transcriptional repressor RbsR
+DD600_RS08510,kept,,273.0,273,30.0,Sir2 family NAD+-dependent deacetylase
+DD600_RS12070,kept,,680.0,680,44.0,oligopeptidase A
+DD600_RS18935,kept,,1124.0,1124,266.0,exodeoxyribonuclease V subunit gamma
+DK925_RS08730,kept,,337.0,334,65.0,ADP-ribosylglycohydrolase family protein
+DM877_RS05360,kept,,574.0,566,97.0,lysophospholipid acyltransferase family protein
+DM877_RS05580,kept,,295.0,292,79.0,nucleoside-specific channel-forming protein Tsx
+DM877_RS17185,kept,,92.0,90,13.0,PTS sugar transporter subunit IIB
+DN595_RS01200,kept,,608.0,607,125.0,L%2CD-transpeptidase
+DN595_RS02835,kept,,271.0,270,34.0,sugar-phosphatase
+DN595_RS03815,kept,,310.0,301,64.0,LysR family transcriptional regulator
+DN595_RS05920,kept,,344.0,337,80.0,cytoskeleton protein RodZ
+DN595_RS05955,kept,,285.0,281,65.0,3-mercaptopyruvate sulfurtransferase
+DN595_RS14825,kept,,277.0,275,23.0,glyoxylate bypass operon transcriptional repressor IclR
+DN595_RS15955,kept,,222.0,221,29.0,DUF1190 family protein
+DN595_RS19480,kept,,225.0,224,16.0,glutamate/aspartate ABC transporter permease GltK
+DN595_RS23575,kept,,288.0,286,80.0,pirin family protein
+DP202_RS01445,kept,,358.0,328,72.0,cell division protein ZipA
+DP202_RS02560,kept,,294.0,292,14.0,Hsp33 family molecular chaperone HslO
+DP202_RS07545,kept,,631.0,631,38.0,DEAD/DEAH family ATP-dependent RNA helicase
+DP202_RS08900,kept,,139.0,134,49.0,DUF2946 domain-containing protein
+DPX44_RS13000,kept,,128.0,116,40.0,ArsC family reductase
+DR74_RS00370,kept,,73.0,73,28.0,zinc ribbon domain-containing protein
+DR74_RS00575,kept,,256.0,245,75.0,two-component system QseEF-associated lipoprotein QseG
+DR74_RS00585,kept,,1295.0,1295,126.0,phosphoribosylformylglycinamidine synthase
+DR74_RS00665,kept,,317.0,317,23.0,sigma-E factor regulatory protein RseB
+DR74_RS00840,kept,,457.0,456,179.0,PepSY-associated TM helix domain-containing protein
+DR74_RS00860,kept,,179.0,179,11.0,ribosome maturation factor RimM
+DR74_RS01375,kept,,165.0,165,19.0,nicotinamide-nucleotide amidase
+DR74_RS01460,kept,,181.0,181,23.0,electron transport protein HydN
+DR74_RS01525,kept,,116.0,116,21.0,hydrogenase maturation nickel metallochaperone HypA
+DR74_RS01580,kept,,87.0,81,33.0,SymE family type I addiction module toxin
+DR74_RS01665,kept,,236.0,236,47.0,2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase
+DR74_RS01680,kept,,201.0,201,27.0,adenylyl-sulfate kinase
+DR74_RS01690,kept,,302.0,302,7.0,sulfate adenylyltransferase subunit CysD
+DR74_RS01715,kept,,601.0,601,93.0,NADPH-dependent assimilatory sulfite reductase flavoprotein subunit
+DR74_RS01750,kept,,432.0,432,6.0,phosphopyruvate hydratase
+DR74_RS01760,kept,,263.0,263,41.0,nucleoside triphosphate pyrophosphohydrolase
+DR74_RS01785,kept,,445.0,445,66.0,glucarate dehydratase
+DR74_RS01805,kept,,261.0,261,49.0,tRNA pseudouridine(65) synthase TruC
+DR74_RS01815,kept,,181.0,181,60.0,SecY-interacting protein
+DR74_RS01830,kept,,431.0,429,33.0,HAAAP family serine/threonine permease
+DR74_RS01845,kept,,366.0,366,36.0,23S rRNA (cytidine(2498)-2'-O)-methyltransferase RlmM
+DR74_RS01870,kept,,148.0,148,40.0,cysteine desulfurase sulfur acceptor subunit CsdE
+DR74_RS02015,kept,,345.0,345,46.0,LacI family DNA-binding transcriptional regulator
+DR74_RS02020,kept,,420.0,420,62.0,diaminopimelate decarboxylase
+DR74_RS02290,kept,,577.0,577,81.0,single-stranded-DNA-specific exonuclease RecJ
+DR74_RS02310,kept,,137.0,137,27.0,protein YgfX
+DR74_RS02360,kept,,364.0,364,35.0,glycine cleavage system aminomethyltransferase GcvT
+DR74_RS02595,kept,,233.0,233,44.0,YggS family pyridoxal phosphate-dependent enzyme
+DR74_RS02630,kept,,239.0,239,23.0,tRNA (guanosine(46)-N7)-methyltransferase TrmB
+DR74_RS02715,kept,,239.0,237,37.0,DUF554 domain-containing protein
+DR74_RS02865,kept,,275.0,275,37.0,2%2C5-didehydrogluconate reductase DkgA
+DR74_RS02885,kept,,245.0,245,27.0,1-acylglycerol-3-phosphate O-acyltransferase
+DR74_RS02985,kept,,275.0,275,35.0,3'%2C5'-cyclic-AMP phosphodiesterase
+DR74_RS03010,kept,,386.0,386,41.0,glutathionylspermidine synthase family protein
+DR74_RS03080,kept,,952.0,952,139.0,bifunctional [glutamate--ammonia ligase]-adenylyl-L-tyrosine phosphorylase/[glutamate--ammonia-ligase] adenylyltransferase
+DR74_RS03095,kept,,413.0,413,54.0,multifunctional CCA addition/repair protein
+DR74_RS03140,kept,,179.0,179,53.0,HupE/UreJ family protein
+DR74_RS03600,kept,,343.0,343,68.0,autoinducer 2 ABC transporter permease LsrC
+DR74_RS03645,kept,,413.0,413,78.0,serine/threonine transporter SstT
+DR74_RS03650,kept,,495.0,495,83.0,UxaA family hydrolase
+DR74_RS03675,kept,,127.0,127,51.0,EnvZ/OmpR regulon moderator MzrA
+DR74_RS03855,kept,,214.0,214,55.0,NAD(P)H-binding protein
+DR74_RS04020,kept,,324.0,321,37.0,DMT family transporter
+DR74_RS04055,kept,,97.0,97,31.0,lipid asymmetry maintenance protein MlaB
+DR74_RS04170,kept,,951.0,951,70.0,valine--tRNA ligase
+DR74_RS04285,kept,,156.0,156,14.0,transcriptional regulator ArgR
+DR74_RS04370,kept,,324.0,324,75.0,MDR family oxidoreductase
+DR74_RS04755,kept,,273.0,273,17.0,FKBP-type peptidyl-prolyl cis-trans isomerase
+DR74_RS04995,kept,,712.0,712,139.0,intracellular growth attenuator family protein
+DR74_RS05060,kept,,79.0,79,21.0,[Fe-S]-dependent transcriptional repressor FeoC
+DR74_RS05210,kept,,248.0,248,67.0,glycerophosphodiester phosphodiesterase
+DR74_RS05220,kept,,281.0,281,27.0,sn-glycerol-3-phosphate ABC transporter permease UgpE
+DR74_RS05270,kept,,129.0,127,21.0,aspartate 1-decarboxylase autocleavage activator PanM
+DR74_RS05300,kept,,223.0,223,8.0,cell division ATP-binding protein FtsE
+DR74_RS05330,kept,,728.0,724,197.0,Zn(II)/Cd(II)/Pb(II) translocating P-type ATPase ZntA
+DR74_RS05510,kept,,220.0,220,21.0,HAD family hydrolase
+DR74_RS06785,kept,,118.0,118,40.0,arsenate reductase (glutaredoxin)
+DR74_RS06810,kept,,292.0,292,24.0,4-hydroxy-tetrahydrodipicolinate synthase
+DR74_RS06830,kept,,657.0,657,272.0,tRNA(Met) cytidine acetyltransferase TmcA
+DR74_RS06915,kept,,191.0,191,69.0,RpoE-regulated lipoprotein
+DR74_RS06985,kept,,671.0,671,75.0,NAD-dependent DNA ligase LigA
+DR74_RS07360,kept,,181.0,181,33.0,elongation factor P hydroxylase
+DR74_RS07390,kept,,378.0,378,79.0,4-phosphoerythronate dehydrogenase PdxB
+DR74_RS07470,kept,,297.0,297,69.0,TIGR01777 family oxidoreductase
+DR74_RS07520,kept,,276.0,276,59.0,transketolase
+DR74_RS07600,kept,,907.0,907,72.0,NADH-quinone oxidoreductase subunit NuoG
+DR74_RS07615,kept,,184.0,184,11.0,NADH-quinone oxidoreductase subunit J
+DR74_RS07660,kept,,432.0,431,151.0,isochorismate synthase MenF
+DR74_RS07665,kept,,556.0,556,123.0,2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylic-acid synthase
+DR74_RS07685,kept,,453.0,453,192.0,o-succinylbenzoate--CoA ligase
+DR74_RS07820,kept,,488.0,488,144.0,mannitol dehydrogenase family protein
+DR74_RS07925,kept,,169.0,169,41.0,serine protease inhibitor ecotin
+DR74_RS07945,kept,,547.0,547,80.0,multidrug ABC transporter permease/ATP-binding protein
+DR74_RS07950,kept,,218.0,218,74.0,DNA oxidative demethylase AlkB
+DR74_RS08045,kept,,396.0,396,88.0,anaerobic glycerol-3-phosphate dehydrogenase subunit GlpC
+DR74_RS08490,kept,,278.0,278,73.0,S-formylglutathione hydrolase
+DR74_RS08540,kept,,294.0,294,60.0,cytidine deaminase
+DR74_RS08550,kept,,134.0,132,26.0,CidA/LrgA family protein
+DR74_RS08605,kept,,385.0,385,105.0,ABC transporter permease
+DR74_RS08610,kept,,316.0,316,74.0,ABC transporter ATP-binding protein
+DR74_RS08735,kept,,266.0,266,53.0,bifunctional hydroxymethylpyrimidine kinase/phosphomethylpyrimidine kinase
+DR74_RS08885,kept,,527.0,527,75.0,TerC family protein
+DR74_RS08915,kept,,405.0,405,69.0,colanic acid biosynthesis glycosyltransferase WcaC
+DR74_RS09140,kept,,478.0,478,105.0,exodeoxyribonuclease I
+DR74_RS09190,kept,,484.0,484,41.0,AMP nucleosidase
+DR74_RS09195,kept,,438.0,437,71.0,shikimate transporter
+DR74_RS09610,kept,,167.0,167,60.0,very short patch repair endonuclease
+DR74_RS09620,kept,,306.0,305,62.0,DUF808 domain-containing protein
+DR74_RS10185,kept,,271.0,271,101.0,23S rRNA (guanine(745)-N(1))-methyltransferase
+DR74_RS10420,kept,,188.0,188,45.0,hydrolase
+DR74_RS10435,kept,,247.0,247,36.0,carboxy-S-adenosyl-L-methionine synthase CmoA
+DR74_RS10470,kept,,131.0,130,57.0,flagellar protein FlhE
+DR74_RS10645,kept,,403.0,403,84.0,tyrosine transporter TyrP
+DR74_RS10825,kept,,137.0,137,43.0,lipoprotein YedD
+DR74_RS11290,kept,,300.0,300,55.0,patatin-like phospholipase RssA
+DR74_RS11350,kept,,598.0,598,102.0,nitrate/nitrite two-component system sensor histidine kinase NarX
+DR74_RS11490,kept,,364.0,363,35.0,redox-regulated ATPase YchF
+DR74_RS12755,kept,,335.0,333,112.0,transcriptional regulator FtrA
+DR74_RS12775,kept,,524.0,524,154.0,urea ABC transporter permease subunit UrtB
+DR74_RS13840,kept,,464.0,464,76.0,class II fumarate hydratase
+DR74_RS14040,kept,,495.0,495,90.0,carboxypeptidase M32
+DR74_RS14505,kept,,870.0,870,85.0,aminopeptidase N
+DR74_RS14545,kept,,369.0,369,100.0,YcbX family protein
+DR74_RS14580,kept,,172.0,172,5.0,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabA
+DR74_RS14625,kept,,152.0,152,17.0,methylglyoxal synthase
+DR74_RS14635,kept,,138.0,138,22.0,CoA-binding protein
+DR74_RS14990,kept,,263.0,263,11.0,phosphate starvation-inducible protein PhoH
+DR74_RS15025,kept,,312.0,312,90.0,glyoxylate/hydroxypyruvate reductase GhrA
+DR74_RS15110,kept,,129.0,124,18.0,MysB family protein
+DR74_RS15160,dropped,too short after trimming,,37,,
+DR74_RS15445,kept,,357.0,357,107.0,acyltransferase family protein
+DR74_RS15545,kept,,370.0,370,35.0,tRNA 2-thiouridine(34) synthase MnmA
+DR74_RS15615,kept,,115.0,114,52.0,DUF488 domain-containing protein
+DR74_RS15735,kept,,183.0,183,37.0,NAD(P)H nitroreductase
+DR74_RS15805,kept,,406.0,406,60.0,aspartate aminotransferase family protein
+DR74_RS15815,kept,,495.0,495,111.0,succinylglutamate-semialdehyde dehydrogenase
+DR74_RS16405,kept,,298.0,298,46.0,aldo/keto reductase
+DR74_RS16430,kept,,147.0,147,13.0,transcriptional regulator SlyA
+DR74_RS16485,kept,,228.0,228,28.0,electron transport complex subunit E
+DR74_RS16535,kept,,346.0,346,66.0,oxidoreductase
+DR74_RS16610,kept,,318.0,318,122.0,VirK/YbjX family protein
+DR74_RS16615,kept,,371.0,371,47.0,macrolide transporter subunit MacA
+DR74_RS16650,kept,,573.0,573,126.0,heme ABC transporter ATP-binding protein/permease CydC
+DR74_RS16735,kept,,230.0,230,44.0,DUF421 domain-containing protein
+DR74_RS17135,kept,,370.0,370,24.0,spermidine/putrescine ABC transporter substrate-binding protein PotF
+DR74_RS17405,kept,,410.0,410,46.0,MFS transporter
+DR74_RS17425,kept,,401.0,401,38.0,serine-type D-Ala-D-Ala carboxypeptidase
+DR74_RS17435,kept,,372.0,372,105.0,PQQ-dependent sugar dehydrogenase
+DR74_RS17460,kept,,512.0,512,81.0,glutathione ABC transporter substrate-binding protein GsiB
+DR74_RS17465,kept,,623.0,623,114.0,glutathione ABC transporter ATP-binding protein GsiA
+DR74_RS17475,kept,,410.0,410,104.0,molybdopterin molybdotransferase MoeA
+DR74_RS17480,kept,,250.0,250,64.0,molybdopterin-synthase adenylyltransferase MoeB
+DR74_RS17500,kept,,271.0,271,65.0,Cof-type HAD-IIB family hydrolase
+DR74_RS17505,kept,,418.0,418,71.0,DUF1479 domain-containing protein
+DR74_RS17570,kept,,369.0,369,76.0,anion transporter
+DR74_RS17595,kept,,295.0,295,55.0,threonine/homoserine exporter RhtA
+DR74_RS17620,kept,,737.0,737,161.0,mechanosensitive channel protein
+DR74_RS17635,kept,,88.0,88,31.0,multiple stress resistance protein BhsA
+DR74_RS17650,kept,,320.0,320,100.0,DNA-binding protein YbiB
+DR74_RS17800,kept,,233.0,233,71.0,dethiobiotin synthase
+DR74_RS17855,kept,,427.0,427,75.0,putative acyl-CoA thioester hydrolase
+DR74_RS17880,kept,,258.0,258,68.0,molybdate ABC transporter substrate-binding protein
+DR74_RS17895,kept,,490.0,490,120.0,molybdate ABC transporter ATP-binding protein ModF
+DR74_RS17915,kept,,347.0,347,97.0,galactose-1-epimerase
+DR74_RS18140,kept,,191.0,191,55.0,potassium-transporting ATPase subunit KdpC
+DR74_RS18175,kept,,257.0,257,63.0,esterase
+DR74_RS18220,kept,,382.0,382,52.0,N-acetylglucosamine-6-phosphate deacetylase
+DR74_RS18235,kept,,554.0,554,21.0,asparagine synthase B
+DR74_RS18300,kept,,512.0,512,100.0,apolipoprotein N-acyltransferase
+DR74_RS18345,kept,,343.0,343,60.0,DNA polymerase III subunit delta
+DR74_RS18350,kept,,221.0,221,57.0,nicotinate-nucleotide adenylyltransferase
+DR74_RS18435,kept,,269.0,269,72.0,ribonuclease I
+DR74_RS18485,kept,,386.0,386,94.0,pyridoxal phosphate-dependent aminotransferase
+DR74_RS18490,kept,,204.0,204,49.0,methylthioribulose 1-phosphate dehydratase
+DR74_RS18500,kept,,188.0,180,49.0,1%2C2-dihydroxy-3-keto-5-methylthiopentene dioxygenase
+DR74_RS18515,kept,,399.0,399,101.0,S-methyl-5-thioribose kinase
+DR74_RS18595,kept,,536.0,536,123.0,(2%2C3-dihydroxybenzoyl)adenylate synthase EntE
+DR74_RS18615,kept,,335.0,335,77.0,Fe(3+)-siderophore ABC transporter permease
+DR74_RS18620,kept,,330.0,330,74.0,iron-enterobactin ABC transporter permease
+DR74_RS18665,kept,,195.0,195,23.0,transcriptional regulator BetI
+DR74_RS19325,kept,,174.0,174,58.0,fimbria assembly protein
+DR74_RS19335,kept,,854.0,854,178.0,fimbrial biogenesis usher protein
+DR74_RS19345,kept,,181.0,181,42.0,type 1 fimbrial protein subunit FimI
+DR74_RS19350,kept,,187.0,187,35.0,type 1 fimbrial major subunit FimA
+DR74_RS19410,kept,,355.0,355,57.0,5-(carboxyamino)imidazole ribonucleotide synthase
+DR74_RS19415,kept,,356.0,356,89.0,tRNA 2-selenouridine(34) synthase MnmH
+DR74_RS19470,kept,,136.0,136,17.0,Cu(I)-responsive transcriptional regulator
+DR74_RS19510,kept,,320.0,320,30.0,ferrochelatase
+DR74_RS19550,kept,,175.0,175,76.0,primosomal replication protein N''
+DR74_RS19635,kept,,1057.0,1030,426.0,beta-galactosidase
+DR74_RS19640,kept,,356.0,356,127.0,LacI family DNA-binding transcriptional regulator
+DR74_RS19800,kept,,318.0,315,18.0,cytochrome o ubiquinol oxidase subunit II
+DR74_RS19975,kept,,401.0,401,109.0,exonuclease subunit SbcD
+DR74_RS20015,kept,,153.0,152,20.0,YaiI/YqxD family protein
+DR74_RS20050,kept,,366.0,366,69.0,D-alanine--D-alanine ligase
+DR74_RS20060,kept,,100.0,100,23.0,DUF2755 family protein
+DR74_RS20065,kept,,365.0,365,90.0,DUF1615 domain-containing protein
+DR74_RS20080,kept,,388.0,388,46.0,D-alanyl-D-alanine-carboxypeptidase/endopeptidase AmpH
+DR74_RS20225,kept,,466.0,466,43.0,S-methylmethionine permease
+DR74_RS20675,kept,,257.0,257,76.0,class I SAM-dependent methyltransferase
+DR74_RS21040,kept,,273.0,273,54.0,4-hydroxy-tetrahydrodipicolinate reductase
+DR74_RS21100,kept,,428.0,428,39.0,peptidylprolyl isomerase SurA
+DR74_RS21155,kept,,240.0,233,72.0,thiamine ABC transporter ATP-binding protein ThiQ
+DR74_RS21160,kept,,536.0,536,135.0,thiamine/thiamine pyrophosphate ABC transporter permease ThiP
+DR74_RS21265,kept,,438.0,438,64.0,UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase
+DR74_RS21340,kept,,347.0,347,26.0,GMP reductase
+DR74_RS21480,kept,,796.0,796,68.0,glucose/quinate/shikimate family membrane-bound PQQ-dependent dehydrogenase
+DR74_RS21880,kept,,181.0,181,60.0,primosomal protein DnaT
+DR74_RS21890,kept,,160.0,160,54.0,DUF2501 domain-containing protein
+DR74_RS21990,kept,,452.0,452,135.0,esterase-like activity of phytase family protein
+DR74_RS22295,kept,,243.0,240,86.0,hypothetical protein
+DR74_RS22350,kept,,303.0,303,61.0,carbamate kinase
+DR74_RS22400,kept,,315.0,315,54.0,trehalose operon repressor TreR
+DR74_RS22535,kept,,500.0,500,53.0,galactofuranose ABC transporter%2C ATP-binding protein YtfR
+DR74_RS22640,kept,,647.0,647,146.0,bifunctional 2'%2C3'-cyclic-nucleotide 2'-phosphodiesterase/3'-nucleotidase
+DR74_RS23910,kept,,212.0,212,46.0,YjbF family lipoprotein
+DR74_RS23995,kept,,806.0,806,57.0,glycerol-3-phosphate 1-O-acyltransferase PlsB
+DR74_RS24515,kept,,221.0,221,38.0,6-phosphogluconate phosphatase
+DR74_RS24695,kept,,277.0,277,64.0,EamA family transporter
+DR74_RS24700,kept,,148.0,148,21.0,GNAT family N-acetyltransferase
+DR74_RS25255,kept,,342.0,341,17.0,L-threonine 3-dehydrogenase
+DR74_RS25405,kept,,462.0,461,155.0,L-seryl-tRNA(Sec) selenium transferase
+DR74_RS25410,kept,,615.0,615,154.0,selenocysteine-specific translation elongation factor
+DR74_RS25500,kept,,418.0,418,50.0,valine--pyruvate transaminase
+DR74_RS25785,kept,,256.0,256,38.0,thiazole synthase
+DR74_RS25865,kept,,366.0,366,43.0,tRNA (uridine(54)-C5)-methyltransferase TrmA
+DR74_RS25870,kept,,119.0,119,10.0,YijD family membrane protein
+DR74_RS25900,kept,,334.0,334,46.0,N-acetyl-gamma-glutamyl-phosphate reductase
+DR74_RS25930,kept,,726.0,726,98.0,catalase/peroxidase HPI
+DR74_RS25945,kept,,386.0,386,30.0,cystathionine gamma-synthase
+DR74_RS25970,kept,,336.0,333,53.0,cell division protein FtsN
+DR74_RS25980,kept,,444.0,443,20.0,HslU--HslV peptidase ATPase subunit
+DR74_RS26150,kept,,219.0,219,29.0,AzlC family ABC transporter permease
+DR74_RS26195,kept,,1016.0,1016,57.0,formate dehydrogenase-N subunit alpha
+DR74_RS26235,kept,,145.0,145,17.0,D-aminoacyl-tRNA deacylase
+DR74_RS26320,kept,,457.0,457,85.0,oxygen-independent coproporphyrinogen III oxidase
+DR74_RS26325,kept,,173.0,171,24.0,Der GTPase-activating protein YihI
+DR74_RS26335,kept,,932.0,930,118.0,DNA polymerase I
+DR74_RS26360,kept,,194.0,194,96.0,molybdenum cofactor guanylyltransferase MobA
+DR74_RS26420,kept,,260.0,260,90.0,3'-5' ssDNA/RNA exonuclease TatD
+DR74_RS26530,kept,,720.0,720,31.0,DNA helicase II
+DR74_RS26570,kept,,313.0,313,44.0,hydroxymethylbilane synthase
+DR74_RS26575,kept,,246.0,246,57.0,uroporphyrinogen-III synthase
+DR74_RS26645,kept,,420.0,420,78.0,UDP-N-acetyl-D-mannosamine dehydrogenase
+DR74_RS26705,kept,,514.0,514,36.0,threonine ammonia-lyase%2C biosynthetic
+DR74_RS26840,kept,,410.0,398,55.0,NAD(P)/FAD-dependent oxidoreductase
+DR74_RS29845,dropped,too short after trimming,,36,,
+EC036_RS05830,kept,,573.0,559,55.0,acetolactate synthase AlsS
+EC036_RS13920,kept,,253.0,253,104.0,molecular chaperone
+EC036_RS22165,kept,,293.0,283,36.0,glutamate racemase
+EWI30_RS02570,kept,,244.0,241,66.0,monofunctional biosynthetic peptidoglycan transglycosylase
+EWI30_RS13455,kept,,243.0,242,46.0,MerR family transcriptional regulator
+EWI30_RS14495,kept,,385.0,379,72.0,glucans biosynthesis protein MdoC
+EWI30_RS19100,kept,,243.0,238,43.0,class I SAM-dependent methyltransferase
+G6Q69_RS01700,kept,,247.0,245,53.0,orotidine-5'-phosphate decarboxylase
+G6Q69_RS07850,kept,,164.0,163,14.0,acetolactate synthase small subunit
+G6Q69_RS07980,kept,,329.0,328,50.0,4-hydroxythreonine-4-phosphate dehydrogenase PdxA
+G6Q69_RS16330,kept,,316.0,310,73.0,divergent polysaccharide deacetylase family protein
+G6Q69_RS17660,kept,,496.0,485,77.0,signal recognition particle-docking protein FtsY
+G6Q69_RS18860,kept,,266.0,224,61.0,6-hydroxyaminopurine reductase
+GJ694_RS14285,kept,,95.0,79,10.0,YebV family protein
+GRI03_RS01430,kept,,582.0,564,156.0,AsmA family protein
+HV357_RS02615,dropped,only 0/148 translatable,,0,,
+HWQ14_RS07320,kept,,380.0,379,108.0,efflux RND transporter periplasmic adaptor subunit
+HWQ14_RS09160,kept,,199.0,198,43.0,5-formyltetrahydrofolate cyclo-ligase
+HWQ14_RS10060,kept,,175.0,151,41.0,hydrogenase maturation peptidase HycI
+HWQ14_RS15100,kept,,292.0,291,13.0,23S rRNA pseudouridine(2605) synthase RluB
+HWQ14_RS17770,kept,,109.0,107,22.0,C-type lysozyme inhibitor
+HWQ14_RS17960,kept,,75.0,69,6.0,fumarate hydratase FumD
+HWQ17_RS06395,kept,,555.0,555,39.0,glutamine--tRNA ligase
+HWQ17_RS06845,kept,,454.0,399,144.0,enterochelin esterase
+HWQ17_RS15605,kept,,60.0,54,11.0,DUF2556 family protein
+HWQ17_RS18505,kept,,323.0,321,44.0,arabinose-5-phosphate isomerase GutQ
+HWQ17_RS24205,dropped,only 0/148 translatable,,0,,
+IOR24_RS16680,kept,,346.0,331,54.0,tRNA dihydrouridine(20/20a) synthase DusA
+ISU95_RS12220,kept,,525.0,521,66.0,alkyl hydroperoxide reductase subunit F
+ISU95_RS14865,kept,,271.0,269,111.0,aminodeoxychorismate lyase
+JJQ17_RS00125,kept,,292.0,289,31.0,23S rRNA pseudouridine(2604) synthase RluF
+JJQ17_RS09030,kept,,326.0,313,133.0,VirK/YbjX family protein
+JJQ17_RS14075,kept,,714.0,713,28.0,phosphate acetyltransferase
+JJQ17_RS26230,dropped,too short after trimming,,32,,
+JTA00_RS01320,kept,,253.0,245,93.0,capsule biosynthesis GfcC D2 domain-containing protein
+JTA10_RS08470,kept,,431.0,407,46.0,peptidase T
+JTA20_RS05720,kept,,173.0,160,13.0,zinc ribbon-containing protein
+JW319_RS06000,kept,,434.0,432,75.0,two-component system sensor histidine kinase RstB
+KDU74_RS03190,kept,,252.0,239,57.0,TonB system transport protein TonB
+KDU74_RS04370,kept,,272.0,270,19.0,MetQ/NlpA family ABC transporter substrate-binding protein
+KDU74_RS14235,kept,,308.0,295,36.0,LysR family transcriptional regulator
+KDU74_RS14635,kept,,82.0,69,8.0,CsbD family protein
+KJX88_RS20795,kept,,352.0,350,62.0,phosphoporin PhoE
+KKQ43_RS11645,kept,,215.0,214,52.0,glutathione transferase
+KKQ43_RS17105,kept,,276.0,276,43.0,rhomboid family intramembrane serine protease GlpG
+L6H42_RS16565,kept,,67.0,67,8.0,LPS translocon maturation chaperone LptM
+L8P05_RS23515,kept,,177.0,176,11.0,flavodoxin FldA
+L8P35_RS03505,kept,,235.0,234,11.0,chromosome partition protein MukE
+L8Q93_RS21850,kept,,328.0,328,49.0,D-cysteine desulfhydrase
+L8S63_RS21860,kept,,404.0,398,75.0,uroporphyrinogen-III C-methyltransferase
+L8T04_RS08170,kept,,190.0,188,43.0,membrane integrity-associated transporter subunit PqiC
+LGR88_RS13815,kept,,310.0,304,90.0,muramoyltetrapeptide carboxypeptidase
+LGR88_RS18415,kept,,330.0,330,5.0,RNA polymerase sigma factor RpoS
+LH408_RS15810,kept,,563.0,561,59.0,PTS fructose transporter subunit IIBC
+LWU68_RS12720,kept,,262.0,261,29.0,zinc ABC transporter permease subunit ZnuB
+M8N56_RS01040,kept,,152.0,150,37.0,NfeD family protein
+M8N56_RS15300,kept,,206.0,204,13.0,glycerol-3-phosphate 1-O-acyltransferase PlsY
+OA44_RS01610,kept,,120.0,118,37.0,DUF4186 domain-containing protein
+OA44_RS01945,kept,,564.0,563,117.0,methyl-accepting chemotaxis protein
+OA44_RS05475,kept,,208.0,206,50.0,electron transport complex subunit RsxG
+OA44_RS07980,kept,,351.0,351,25.0,porin OmpA
+OA44_RS10305,kept,,390.0,388,65.0,serine-type D-Ala-D-Ala carboxypeptidase DacD
+OA44_RS13760,kept,,303.0,302,80.0,23S rRNA (adenine(1618)-N(6))-methyltransferase RlmF
+OA44_RS20365,kept,,501.0,500,38.0,4-hydroxy-3-polyprenylbenzoate decarboxylase
+OA44_RS21245,kept,,254.0,250,31.0,16S rRNA (guanine(1516)-N(2))-methyltransferase RsmJ
+OA44_RS21310,kept,,215.0,212,7.0,HTH-type transcriptional repressor FabR
+P698_RS0100045,kept,,178.0,178,10.0,hypoxanthine phosphoribosyltransferase
+P698_RS0100060,kept,,115.0,115,7.0,YacC family pilotin-like protein
+P698_RS0100065,kept,,289.0,289,35.0,polyamine aminopropyltransferase
+P698_RS0100070,kept,,264.0,264,15.0,adenosylmethionine decarboxylase
+P698_RS0100075,kept,,120.0,120,21.0,protein YacL
+P698_RS0100080,kept,,896.0,865,51.0,bifunctional aconitate hydratase 2/2-methylisocitrate dehydratase
+P698_RS0100105,kept,,474.0,474,6.0,dihydrolipoyl dehydrogenase
+P698_RS0100115,kept,,887.0,887,20.0,pyruvate dehydrogenase (acetyl-transferring)%2C homodimeric type
+P698_RS0100120,kept,,254.0,254,3.0,pyruvate dehydrogenase complex transcriptional repressor PdhR
+P698_RS0100130,kept,,456.0,456,33.0,aromatic amino acid transporter AroP
+P698_RS0100180,kept,,206.0,206,55.0,dephospho-CoA kinase
+P698_RS0100185,kept,,247.0,247,34.0,cell division protein ZapD
+P698_RS0100190,kept,,64.0,64,14.0,DNA gyrase inhibitor YacG
+P698_RS0100195,kept,,130.0,130,26.0,8-oxo-dGTP diphosphatase MutT
+P698_RS0100205,kept,,167.0,167,46.0,secA translation cis-regulator SecM
+P698_RS0100215,kept,,305.0,305,8.0,UDP-3-O-acyl-N-acetylglucosamine deacetylase
+P698_RS0100220,kept,,383.0,383,5.0,cell division protein FtsZ
+P698_RS0100225,kept,,418.0,418,6.0,cell division protein FtsA
+P698_RS0100240,kept,,491.0,491,35.0,UDP-N-acetylmuramate--L-alanine ligase
+P698_RS0100250,kept,,414.0,414,32.0,cell division protein FtsW
+P698_RS0100270,kept,,495.0,495,75.0,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2%2C6-diaminopimelate ligase
+P698_RS0100280,kept,,121.0,121,9.0,cell division protein FtsL
+P698_RS0100285,kept,,313.0,313,19.0,16S rRNA (cytosine(1402)-N(4))-methyltransferase RsmH
+P698_RS0100290,kept,,152.0,152,9.0,division/cell wall cluster transcriptional repressor MraZ
+P698_RS0100295,kept,,335.0,334,8.0,catabolite repressor/activator
+P698_RS0100320,kept,,363.0,363,30.0,3-isopropylmalate dehydrogenase
+P698_RS0100325,kept,,466.0,466,33.0,3-isopropylmalate dehydratase large subunit
+P698_RS0100330,kept,,201.0,201,32.0,3-isopropylmalate dehydratase small subunit
+P698_RS0100375,kept,,255.0,255,43.0,DedA family protein
+P698_RS0100380,kept,,281.0,281,22.0,arabinose operon transcriptional regulator AraC
+P698_RS0100385,kept,,569.0,569,92.0,ribulokinase
+P698_RS0100400,kept,,795.0,785,158.0,DNA polymerase II
+P698_RS0100405,kept,,968.0,968,89.0,RNA polymerase-associated protein RapA
+P698_RS0100410,kept,,219.0,219,33.0,bifunctional tRNA pseudouridine(32) synthase/23S rRNA pseudouridine(746) synthase RluA
+P698_RS0100415,kept,,272.0,272,26.0,co-chaperone DjlA
+P698_RS0100435,kept,,273.0,273,22.0,16S rRNA (adenine(1518)-N(6)/adenine(1519)-N(6))-dimethyltransferase RsmA
+P698_RS0100440,kept,,125.0,125,14.0,Co2+/Mg2+ efflux protein ApaG
+P698_RS0100445,kept,,282.0,282,45.0,bis(5'-nucleosyl)-tetraphosphatase (symmetrical) ApaH
+P698_RS0100465,kept,,77.0,77,17.0,YgdI/YgdR family lipoprotein
+P698_RS0100475,kept,,384.0,382,27.0,glutamine-hydrolyzing carbamoyl-phosphate synthase small subunit
+P698_RS0100530,kept,,149.0,149,13.0,FKBP-type peptidyl-prolyl cis-trans isomerase
+P698_RS0100825,kept,,449.0,448,40.0,PTS sugar transporter subunit IIC
+P698_RS0100830,kept,,152.0,152,26.0,YbaK/EbsC family protein
+P698_RS0100850,kept,,157.0,157,17.0,threonine/serine exporter
+P698_RS0100860,kept,,150.0,150,32.0,MarR family winged helix-turn-helix transcriptional regulator
+P698_RS0100865,kept,,142.0,142,11.0,organic hydroperoxide resistance protein
+P698_RS0100945,kept,,147.0,146,16.0,homoprotocatechuate degradation operon regulator HpaR
+P698_RS0100955,kept,,488.0,488,38.0,5-carboxymethyl-2-hydroxymuconate semialdehyde dehydrogenase
+P698_RS0100965,kept,,126.0,126,26.0,5-carboxymethyl-2-hydroxymuconate Delta-isomerase
+P698_RS0101005,kept,,717.0,717,38.0,carbon starvation CstA family protein
+P698_RS0101010,kept,,67.0,67,5.0,YbdD/YjiX family protein
+P698_RS0101075,kept,,156.0,156,30.0,MarR family winged helix-turn-helix transcriptional regulator
+P698_RS0101100,kept,,266.0,265,13.0,endonuclease/exonuclease/phosphatase family protein
+P698_RS0101110,kept,,454.0,454,44.0,murein transglycosylase D
+P698_RS0101115,kept,,252.0,252,82.0,hydroxyacylglutathione hydrolase
+P698_RS0101130,kept,,243.0,243,28.0,DNA polymerase III subunit epsilon
+P698_RS0101180,kept,,814.0,814,73.0,acyl-CoA dehydrogenase FadE
+P698_RS0101185,kept,,192.0,192,13.0,D-sedoheptulose 7-phosphate isomerase
+P698_RS0101190,kept,,255.0,255,17.0,class II glutamine amidotransferase
+P698_RS0101195,kept,,246.0,246,23.0,peptidoglycan meso-diaminopimelic acid protein amidase
+P698_RS0101200,kept,,447.0,447,126.0,Na(+)-translocating NADH-quinone reductase subunit A
+P698_RS0101205,kept,,411.0,411,49.0,NADH:ubiquinone reductase (Na(+)-transporting) subunit B
+P698_RS0101210,kept,,264.0,264,52.0,Na(+)-translocating NADH-quinone reductase subunit C
+P698_RS0101215,kept,,212.0,212,15.0,NADH:ubiquinone reductase (Na(+)-transporting) subunit D
+P698_RS0101220,kept,,198.0,198,9.0,NADH:ubiquinone reductase (Na(+)-transporting) subunit E
+P698_RS0101240,kept,,485.0,485,50.0,cytosol nonspecific dipeptidase
+P698_RS0101245,kept,,152.0,152,4.0,xanthine phosphoribosyltransferase
+P698_RS0101265,kept,,367.0,367,19.0,glutamate 5-kinase
+P698_RS0101270,kept,,417.0,417,70.0,glutamate-5-semialdehyde dehydrogenase
+P698_RS0101370,kept,,310.0,310,80.0,homocysteine S-methyltransferase
+P698_RS0101380,kept,,255.0,255,55.0,taurine ABC transporter ATP-binding subunit
+P698_RS0101385,kept,,275.0,275,57.0,taurine ABC transporter permease TauC
+P698_RS0101400,kept,,324.0,324,19.0,porphobilinogen synthase
+P698_RS0101415,kept,,406.0,406,98.0,peptide antibiotic transporter SbmA
+P698_RS0101430,kept,,78.0,78,19.0,DUF2754 family protein
+P698_RS0101455,kept,,106.0,106,29.0,phosphate starvation-inducible protein PsiF
+P698_RS0101465,kept,,269.0,269,24.0,pyrroline-5-carboxylate reductase
+P698_RS0101475,kept,,174.0,174,52.0,shikimate kinase AroL
+P698_RS0101480,kept,,63.0,63,13.0,protein YaiA
+P698_RS0101490,kept,,95.0,95,12.0,pyrimidine/purine nucleoside phosphorylase
+P698_RS0101495,kept,,304.0,304,17.0,recombination-associated protein RdgC
+P698_RS0101505,kept,,1043.0,1043,386.0,exonuclease subunit SbcC
+P698_RS0101520,kept,,229.0,229,6.0,phosphate response regulator transcription factor PhoB
+P698_RS0101525,kept,,431.0,431,57.0,phosphate regulon sensor histidine kinase PhoR
+P698_RS0101530,kept,,439.0,439,29.0,branched-chain amino acid transporter carrier protein BrnQ
+P698_RS0101560,kept,,200.0,200,5.0,peroxiredoxin
+P698_RS0101565,kept,,193.0,193,43.0,ACP phosphodiesterase
+P698_RS0101570,kept,,356.0,356,24.0,tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA
+P698_RS0101580,kept,,110.0,110,5.0,preprotein translocase subunit YajC
+P698_RS0101590,kept,,323.0,323,24.0,protein translocase subunit SecF
+P698_RS0101595,kept,,121.0,121,40.0,VOC family protein
+P698_RS0101600,kept,,226.0,226,45.0,helix-turn-helix transcriptional regulator
+P698_RS0101610,kept,,179.0,179,42.0,DUF3251 domain-containing protein
+P698_RS0101615,kept,,149.0,149,3.0,transcriptional regulator NrdR
+P698_RS0101620,kept,,367.0,367,80.0,bifunctional diaminohydroxyphosphoribosylaminopyrimidine deaminase/5-amino-6-(5-phosphoribosylamino)uracil reductase RibD
+P698_RS0101625,kept,,156.0,156,2.0,6%2C7-dimethyl-8-ribityllumazine synthase
+P698_RS0101630,kept,,139.0,139,2.0,transcription antitermination factor NusB
+P698_RS0101670,kept,,197.0,197,43.0,protein deglycase YajL
+P698_RS0101680,kept,,163.0,163,17.0,YajQ family cyclic di-GMP-binding protein
+P698_RS0101690,kept,,295.0,295,10.0,heme o synthase
+P698_RS0101695,kept,,108.0,108,10.0,cytochrome o ubiquinol oxidase subunit IV
+P698_RS0101720,kept,,491.0,491,80.0,muropeptide MFS transporter AmpG
+P698_RS0101725,kept,,192.0,192,13.0,lipoprotein
+P698_RS0101730,kept,,105.0,105,7.0,transcriptional regulator BolA
+P698_RS0101735,kept,,432.0,432,18.0,trigger factor
+P698_RS0101740,kept,,207.0,207,5.0,ATP-dependent Clp endopeptidase proteolytic subunit ClpP
+P698_RS0101745,kept,,424.0,424,13.0,ATP-dependent protease ATP-binding subunit ClpX
+P698_RS0101750,kept,,784.0,784,19.0,endopeptidase La
+P698_RS0101755,kept,,90.0,90,2.0,nucleoid-associated protein HU-beta
+P698_RS0101770,kept,,132.0,132,21.0,YbgC/FadM family acyl-CoA thioesterase
+P698_RS0101775,kept,,231.0,231,33.0,7-cyano-7-deazaguanine synthase QueC
+P698_RS0101800,kept,,590.0,590,98.0,SmdA family multidrug ABC transporter permease/ATP-binding protein
+P698_RS0101805,kept,,593.0,593,79.0,SmdB family multidrug efflux ABC transporter permease/ATP-binding protein
+P698_RS0101810,kept,,112.0,112,1.0,P-II family nitrogen regulator
+P698_RS0101815,kept,,429.0,428,32.0,ammonium transporter AmtB
+P698_RS0101820,kept,,286.0,286,29.0,acyl-CoA thioesterase II
+P698_RS0101835,kept,,83.0,83,15.0,hypothetical protein
+P698_RS0101840,kept,,71.0,71,10.0,hypothetical protein
+P698_RS0101845,kept,,473.0,473,138.0,PLP-dependent aminotransferase family protein
+P698_RS0101850,kept,,203.0,203,68.0,YczE/YyaS/YitT family protein
+P698_RS0101905,kept,,72.0,72,3.0,HHA domain-containing protein
+P698_RS0101910,kept,,124.0,124,7.0,Hha toxicity modulator TomB
+P698_RS0101920,kept,,397.0,397,42.0,multidrug efflux RND transporter periplasmic adaptor subunit AcrA
+P698_RS0101945,kept,,125.0,125,13.0,DUF454 family protein
+P698_RS0101955,kept,,646.0,641,75.0,DNA polymerase III subunit gamma/tau
+P698_RS0101960,kept,,110.0,110,0.0,YbaB/EbfC family nucleoid-associated protein
+P698_RS0101965,kept,,201.0,201,7.0,recombination mediator RecR
+P698_RS0101970,kept,,624.0,624,51.0,molecular chaperone HtpG
+P698_RS0101975,kept,,214.0,214,3.0,adenylate kinase
+P698_RS0101995,kept,,406.0,406,41.0,MFS transporter
+P698_RS0102000,kept,,550.0,550,69.0,bifunctional UDP-sugar hydrolase/5'-nucleotidase UshA
+P698_RS0102005,kept,,159.0,159,20.0,Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+P698_RS0102010,kept,,264.0,264,70.0,TraB/GumN family protein
+P698_RS0102030,kept,,304.0,304,14.0,SPFH domain-containing protein
+P698_RS0102085,kept,,169.0,169,13.0,5-(carboxyamino)imidazole ribonucleotide mutase
+P698_RS0102100,kept,,164.0,164,7.0,peptidylprolyl isomerase B
+P698_RS0102145,kept,,159.0,159,18.0,carboxymuconolactone decarboxylase family protein
+P698_RS0102150,kept,,465.0,462,116.0,PLP-dependent aminotransferase family protein
+P698_RS0102270,kept,,146.0,141,8.0,ribonuclease E inhibitor RraB
+P698_RS0102330,kept,,128.0,128,9.0,2-iminobutanoate/2-iminopropanoate deaminase
+P698_RS0102370,kept,,712.0,712,53.0,anaerobic ribonucleoside-triphosphate reductase
+P698_RS0102405,kept,,372.0,372,49.0,DgaE family pyridoxal phosphate-dependent ammonia lyase
+P698_RS0102410,kept,,377.0,377,61.0,amidohydrolase/deacetylase family metallohydrolase
+P698_RS0102415,kept,,220.0,213,14.0,DUF4310 family protein
+P698_RS0102420,kept,,258.0,258,6.0,DUF4311 domain-containing protein
+P698_RS0102425,kept,,99.0,99,10.0,DUF4312 family protein
+P698_RS0102430,kept,,120.0,120,6.0,SFCGS family glycine-rich protein
+P698_RS0102435,kept,,112.0,112,15.0,glycine dehydrogenase
+P698_RS0102440,kept,,128.0,128,24.0,cytochrome b562
+P698_RS0102445,kept,,450.0,450,23.0,metalloprotease PmbA
+P698_RS0102450,kept,,183.0,183,10.0,ribosome biogenesis factor YjgA
+P698_RS0102460,kept,,332.0,332,14.0,class 1 fructose-bisphosphatase
+P698_RS0102470,kept,,523.0,523,110.0,methyl-accepting chemotaxis protein
+P698_RS0102475,kept,,333.0,333,33.0,galactofuranose ABC transporter%2C permease protein YjfF
+P698_RS0102495,kept,,176.0,176,9.0,inorganic diphosphatase
+P698_RS0102505,kept,,114.0,114,11.0,gamma-glutamylcyclotransferase
+P698_RS0102515,kept,,577.0,577,77.0,autotransporter assembly complex protein TamA
+P698_RS0102520,kept,,213.0,213,25.0,peptide-methionine (S)-S-oxide reductase MsrA
+P698_RS0102530,kept,,68.0,68,2.0,DUF1107 domain-containing protein
+P698_RS0102535,kept,,185.0,185,35.0,YtfJ family protein
+P698_RS0102540,kept,,246.0,246,28.0,3'(2')%2C5'-bisphosphate nucleotidase CysQ
+P698_RS0103230,kept,,222.0,222,53.0,YecA family protein
+P698_RS0103245,kept,,112.0,112,42.0,YecR family lipoprotein
+P698_RS0103250,kept,,83.0,83,11.0,DUF2766 family protein
+P698_RS0103255,kept,,447.0,447,66.0,anaerobic C4-dicarboxylate transporter
+P698_RS0103260,kept,,167.0,167,69.0,non-heme ferritin-like protein
+P698_RS0103265,kept,,329.0,329,15.0,arabinose ABC transporter substrate-binding protein AraF
+P698_RS0103280,kept,,267.0,267,79.0,trehalose-phosphatase
+P698_RS0103285,kept,,474.0,474,72.0,alpha%2Calpha-trehalose-phosphate synthase
+P698_RS0103305,kept,,305.0,295,9.0,flagellar motor stator protein MotA
+P698_RS0103310,kept,,309.0,309,27.0,flagellar motor protein MotB
+P698_RS0103320,kept,,167.0,167,7.0,chemotaxis protein CheW
+P698_RS0103330,kept,,190.0,190,50.0,spore coat U domain-containing protein
+P698_RS0103335,kept,,182.0,182,73.0,spore coat U domain-containing protein
+P698_RS0103370,kept,,349.0,349,12.0,protein-glutamate methylesterase/protein-glutamine glutaminase
+P698_RS0103380,kept,,214.0,214,17.0,protein phosphatase CheZ
+P698_RS0103405,kept,,186.0,186,44.0,VOC family protein
+P698_RS0103415,kept,,323.0,323,41.0,tRNA 5-methoxyuridine(34)/uridine 5-oxyacetic acid(34) synthase CmoB
+P698_RS0103425,kept,,131.0,131,21.0,MAPEG family protein
+P698_RS0103440,kept,,590.0,590,32.0,aspartate--tRNA ligase
+P698_RS0103445,kept,,147.0,147,17.0,dihydroneopterin triphosphate diphosphatase
+P698_RS0103450,kept,,246.0,246,13.0,YebC/PmpR family DNA-binding transcriptional regulator
+P698_RS0103455,kept,,173.0,173,8.0,crossover junction endodeoxyribonuclease RuvC
+P698_RS0103465,kept,,336.0,336,10.0,Holliday junction branch migration DNA helicase RuvB
+P698_RS0103475,kept,,251.0,251,26.0,zinc ABC transporter ATP-binding protein ZnuC
+P698_RS0103480,kept,,314.0,314,57.0,zinc ABC transporter substrate-binding protein ZnuA
+P698_RS0103490,kept,,323.0,323,47.0,lauroyl-Kdo(2)-lipid IV(A) myristoyltransferase
+P698_RS0103500,kept,,289.0,289,27.0,MurR/RpiR family transcriptional regulator
+P698_RS0103505,kept,,491.0,491,20.0,glucose-6-phosphate dehydrogenase
+P698_RS0103515,kept,,213.0,213,25.0,bifunctional 4-hydroxy-2-oxoglutarate aldolase/2-dehydro-3-deoxy-phosphogluconate aldolase
+P698_RS0103525,kept,,216.0,215,57.0,tellurite resistance TerB family protein
+P698_RS0103545,kept,,76.0,76,8.0,DNA polymerase III subunit theta
+P698_RS0103560,kept,,112.0,112,30.0,YebY family protein
+P698_RS0103585,kept,,877.0,877,94.0,PqiB family protein
+P698_RS0103590,kept,,427.0,427,63.0,membrane integrity lipid transport subunit YebS
+P698_RS0103595,kept,,165.0,165,32.0,GAF domain-containing protein
+P698_RS0103600,kept,,228.0,228,21.0,RNA chaperone ProQ
+P698_RS0103610,kept,,293.0,293,17.0,protease HtpX
+P698_RS0103620,kept,,263.0,263,19.0,DNA-binding transcriptional regulator KdgR
+P698_RS0103625,kept,,79.0,79,25.0,YobH family protein
+P698_RS0103660,kept,,188.0,188,19.0,manganese efflux pump MntP
+P698_RS0103665,kept,,152.0,152,35.0,DUF986 family protein
+P698_RS0103670,kept,,283.0,283,4.0,PTS mannose transporter subunit IID
+P698_RS0103675,kept,,266.0,266,6.0,PTS mannose/fructose/sorbose transporter subunit IIC
+P698_RS0103695,kept,,454.0,454,23.0,L-serine ammonia-lyase
+P698_RS0103710,kept,,61.0,60,13.0,YoaH family protein
+P698_RS0103715,kept,,114.0,114,11.0,RidA family protein
+P698_RS0103720,kept,,636.0,636,52.0,ATP-dependent DNA helicase
+P698_RS0103725,kept,,231.0,231,49.0,tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex dimerization subunit type 1 TsaB
+P698_RS0103735,kept,,561.0,561,45.0,long-chain-fatty-acid--CoA ligase FadD
+P698_RS0103740,kept,,375.0,375,53.0,ribonuclease D
+P698_RS0103745,kept,,89.0,89,2.0,cell division topological specificity factor MinE
+P698_RS0103750,kept,,270.0,270,11.0,septum site-determining protein MinD
+P698_RS0103755,kept,,235.0,235,30.0,septum site-determining protein MinC
+P698_RS0103760,kept,,91.0,91,15.0,YcgL domain-containing protein
+P698_RS0103765,kept,,219.0,219,41.0,fumarylacetoacetate hydrolase family protein
+P698_RS0103770,kept,,146.0,146,20.0,YcgN family cysteine cluster protein
+P698_RS0103800,kept,,432.0,432,44.0,D-amino acid dehydrogenase
+P698_RS0103820,kept,,203.0,203,23.0,membrane-bound lytic murein transglycosylase EmtA
+P698_RS0103825,kept,,243.0,243,61.0,flagellar brake protein YcgR
+P698_RS0104120,kept,,560.0,559,70.0,C4-dicarboxylic acid transporter DauA
+P698_RS0104125,kept,,315.0,315,1.0,ribose-phosphate diphosphokinase
+P698_RS0104130,kept,,289.0,289,61.0,4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase
+P698_RS0104165,kept,,284.0,284,20.0,3-deoxy-8-phosphooctulonate synthase
+P698_RS0104180,kept,,231.0,231,30.0,gamma-glutamylcyclotransferase
+P698_RS0104195,kept,,117.0,117,26.0,DsrE/DsrF/TusD sulfur relay family protein
+P698_RS0104230,kept,,236.0,236,32.0,nitrate reductase molybdenum cofactor assembly chaperone
+P698_RS0104285,kept,,137.0,137,2.0,histone-like nucleoid-structuring protein H-NS
+P698_RS0104355,kept,,98.0,98,19.0,YciI family protein
+P698_RS0104365,kept,,131.0,131,12.0,acyl-CoA thioester hydrolase YciA
+P698_RS0104395,kept,,77.0,77,9.0,sulfurtransferase-like selenium metabolism protein YedF
+P698_RS0104400,kept,,403.0,403,79.0,selenium metabolism membrane protein YedE/FdhT
+P698_RS0104420,kept,,397.0,397,29.0,tryptophan synthase subunit beta
+P698_RS0104425,kept,,452.0,452,92.0,bifunctional indole-3-glycerol-phosphate synthase TrpC/phosphoribosylanthranilate isomerase TrpF
+P698_RS0104430,kept,,531.0,531,40.0,bifunctional anthranilate synthase glutamate amidotransferase component TrpG/anthranilate phosphoribosyltransferase TrpD
+P698_RS0104455,kept,,196.0,196,36.0,cob(I)yrinic acid a%2Cc-diamide adenosyltransferase
+P698_RS0104460,kept,,253.0,253,51.0,YciK family oxidoreductase
+P698_RS0104470,kept,,83.0,83,13.0,YciN family protein
+P698_RS0104475,kept,,865.0,865,56.0,type I DNA topoisomerase
+P698_RS0104480,kept,,324.0,324,9.0,HTH-type transcriptional regulator CysB
+P698_RS0104495,kept,,891.0,891,97.0,aconitate hydratase AcnA
+P698_RS0104505,kept,,255.0,255,70.0,phosphatidylglycerophosphatase B
+P698_RS0104525,kept,,108.0,108,27.0,stress response translation initiation inhibitor YciH
+P698_RS0104530,kept,,72.0,72,9.0,osmotically-inducible lipoprotein OsmB
+P698_RS0104535,kept,,250.0,250,44.0,DNA-binding transcriptional regulator YciT
+P698_RS0104565,kept,,262.0,262,9.0,enoyl-ACP reductase FabI
+P698_RS0104600,kept,,268.0,268,24.0,putrescine export ABC transporter ATP-binding protein SapF
+P698_RS0104605,kept,,330.0,330,20.0,putrescine export ABC transporter ATP-binding protein SapD
+P698_RS0104610,kept,,296.0,296,27.0,putrescine export ABC transporter permease SapC
+P698_RS0105610,kept,,304.0,304,52.0,bestrophin family protein
+P698_RS0105615,kept,,483.0,483,163.0,tagaturonate reductase
+P698_RS0105625,kept,,321.0,321,113.0,sensor domain-containing diguanylate cyclase
+P698_RS0105640,kept,,308.0,308,45.0,glutaminase B
+P698_RS0105725,kept,,221.0,221,32.0,MarC family NAAT transporter
+P698_RS0105730,kept,,144.0,144,17.0,multiple antibiotic resistance transcriptional regulator MarR
+P698_RS0105735,kept,,126.0,126,2.0,MDR efflux pump AcrAB transcriptional activator MarA
+P698_RS0105765,kept,,265.0,265,51.0,urea ABC transporter ATP-binding protein UrtD
+P698_RS0105770,kept,,357.0,357,74.0,urea ABC transporter permease subunit UrtC
+P698_RS0105780,kept,,423.0,423,52.0,urea ABC transporter substrate-binding protein
+P698_RS0105855,kept,,197.0,197,58.0,tellurite resistance methyltransferase TehB
+P698_RS0105880,kept,,392.0,389,92.0,pyridoxal phosphate-dependent aminotransferase
+P698_RS0105890,kept,,501.0,501,155.0,carboxylesterase/lipase family protein
+P698_RS0105925,kept,,307.0,307,49.0,LysR substrate-binding domain-containing protein
+P698_RS0105945,kept,,91.0,91,15.0,metal/formaldehyde-sensitive transcriptional repressor
+P698_RS0106660,kept,,231.0,231,37.0,dethiobiotin synthase
+P698_RS0106665,kept,,406.0,406,35.0,sugar metabolism global transcriptional regulator Mlc
+P698_RS0106675,kept,,417.0,417,56.0,MFS transporter
+P698_RS0106695,kept,,273.0,272,48.0,trypsin-like serine peptidase
+P698_RS0106730,kept,,115.0,115,4.0,HNH nuclease YajD
+P698_RS0106830,kept,,250.0,250,4.0,fumarate/nitrate reduction transcriptional regulator Fnr
+P698_RS0106855,kept,,314.0,314,50.0,DUF1471 family protein YdgH
+P698_RS0106865,kept,,240.0,240,45.0,dihydromonapterin reductase
+P698_RS0106905,kept,,510.0,510,128.0,YdgA family protein
+P698_RS0106910,kept,,342.0,342,39.0,Mal regulon transcriptional regulator MalI
+P698_RS0106925,kept,,333.0,333,51.0,adenosine deaminase
+P698_RS0106940,kept,,146.0,146,19.0,DUF2569 domain-containing protein
+P698_RS0106945,kept,,193.0,193,10.0,electron transport complex subunit RsxA
+P698_RS0106950,kept,,192.0,192,20.0,electron transport complex subunit RsxB
+P698_RS0106960,kept,,350.0,350,67.0,electron transport complex subunit RsxD
+P698_RS0106975,kept,,211.0,211,20.0,endonuclease III
+P698_RS0106980,kept,,502.0,502,43.0,dipeptide/tripeptide permease DtpA
+P698_RS0106985,kept,,201.0,201,44.0,glutathione transferase GstA
+P698_RS0107000,kept,,218.0,218,20.0,pyridoxamine 5'-phosphate oxidase
+P698_RS0107015,kept,,155.0,155,16.0,outer membrane lipoprotein SlyB
+P698_RS0107030,kept,,78.0,78,20.0,DUF1656 domain-containing protein
+P698_RS0107065,kept,,199.0,199,42.0,TetR/AcrR family transcriptional regulator
+P698_RS0107070,kept,,365.0,365,46.0,alkene reductase
+P698_RS0107075,kept,,135.0,135,9.0,lactoylglutathione lyase
+P698_RS0107120,kept,,399.0,399,72.0,purine nucleoside transporter PunC
+P698_RS0107125,kept,,382.0,382,55.0,cyclopropane fatty acyl phospholipid synthase
+P698_RS0107130,kept,,213.0,213,25.0,riboflavin synthase
+P698_RS0107155,kept,,211.0,211,14.0,carbonic anhydrase
+P698_RS0107210,kept,,222.0,222,21.0,methionine ABC transporter permease
+P698_RS0107215,kept,,340.0,340,50.0,methionine ABC transporter ATP-binding protein
+P698_RS0107235,kept,,78.0,78,1.0,murein lipoprotein Lpp
+P698_RS0107240,kept,,337.0,337,85.0,L%2CD-transpeptidase LdtE
+P698_RS0107245,kept,,138.0,138,31.0,cysteine desulfuration protein SufE
+P698_RS0107255,kept,,423.0,423,103.0,Fe-S cluster assembly protein SufD
+P698_RS0107260,kept,,248.0,248,23.0,Fe-S cluster assembly ATPase SufC
+P698_RS0107265,kept,,496.0,496,27.0,Fe-S cluster assembly protein SufB
+P698_RS0107270,kept,,122.0,122,14.0,Fe-S cluster assembly scaffold SufA
+P698_RS0107300,kept,,92.0,92,14.0,biofilm/acid-resistance regulator YmgB/AriR
+P698_RS0107315,kept,,64.0,64,5.0,YdiH family protein
+P698_RS0107320,kept,,136.0,136,26.0,1%2C4-dihydroxy-2-naphthoyl-CoA hydrolase
+P698_RS0107360,kept,,792.0,792,42.0,phosphoenolpyruvate synthase
+P698_RS0107365,kept,,277.0,277,11.0,posphoenolpyruvate synthetase regulatory kinase/phosphorylase PpsR
+P698_RS0107370,kept,,348.0,348,54.0,3-deoxy-7-phosphoheptulonate synthase AroH
+P698_RS0107435,kept,,480.0,480,134.0,protein adenylyltransferase SelO
+P698_RS0107445,kept,,154.0,154,13.0,NlpC/P60 family protein
+P698_RS0107450,kept,,251.0,251,98.0,vitamin B12 ABC transporter ATP-binding protein BtuD
+P698_RS0107465,kept,,99.0,99,2.0,integration host factor subunit alpha
+P698_RS0107475,kept,,327.0,327,13.0,phenylalanine--tRNA ligase subunit alpha
+P698_RS0107480,kept,,118.0,118,1.0,50S ribosomal protein L20
+P698_RS0107485,kept,,65.0,65,5.0,50S ribosomal protein L35
+P698_RS0107490,kept,,180.0,180,3.0,translation initiation factor IF-3
+P698_RS0107495,kept,,642.0,642,21.0,threonine--tRNA ligase
+P698_RS0107510,kept,,252.0,252,40.0,YdiY family protein
+P698_RS0107515,kept,,310.0,310,68.0,6-phosphofructokinase II
+P698_RS0107525,kept,,286.0,286,39.0,fructosamine kinase family protein
+P698_RS0107530,kept,,178.0,178,37.0,YniB family protein
+P698_RS0107540,kept,,196.0,196,19.0,metal-dependent hydrolase
+P698_RS0107640,kept,,268.0,268,32.0,exodeoxyribonuclease III
+P698_RS0107645,kept,,227.0,227,104.0,TVP38/TMEM64 family protein
+P698_RS0107685,kept,,92.0,90,27.0,YnjH family protein
+P698_RS0107700,kept,,347.0,347,37.0,selenide%2C water dikinase SelD
+P698_RS0107710,kept,,618.0,618,82.0,signal peptide peptidase SppA
+P698_RS0107715,kept,,338.0,338,11.0,asparaginase
+P698_RS0107730,kept,,92.0,92,19.0,YeaC family protein
+P698_RS0107735,kept,,137.0,137,19.0,peptide-methionine (R)-S-oxide reductase MsrB
+P698_RS0107740,kept,,331.0,331,5.0,glyceraldehyde-3-phosphate dehydrogenase
+P698_RS0107745,kept,,296.0,294,64.0,D-hexose-6-phosphate mutarotase
+P698_RS0107750,kept,,248.0,248,41.0,MipA/OmpV family protein
+P698_RS0107795,kept,,107.0,107,30.0,YfiM family lipoprotein
+P698_RS0107800,kept,,451.0,451,43.0,CDP-diacylglycerol--serine O-phosphatidyltransferase
+P698_RS0107805,kept,,887.0,887,124.0,bifunctional acetate--CoA ligase family protein/GNAT family N-acetyltransferase
+P698_RS0107815,kept,,139.0,139,18.0,thioredoxin TrxC
+P698_RS0107825,kept,,229.0,229,27.0,uracil-DNA glycosylase
+P698_RS0107830,kept,,127.0,127,10.0,autonomous glycyl radical cofactor GrcA
+P698_RS0107835,kept,,442.0,442,39.0,ATP-dependent RNA helicase SrmB
+P698_RS0107845,kept,,539.0,539,75.0,L-aspartate oxidase
+P698_RS0107855,kept,,216.0,216,22.0,anti-sigma-E factor RseA
+P698_RS0107865,kept,,158.0,158,39.0,SoxR-reducing system protein RseC
+P698_RS0107875,kept,,324.0,324,35.0,signal peptidase I
+P698_RS0107880,kept,,226.0,226,2.0,ribonuclease III
+P698_RS0107895,kept,,243.0,243,31.0,pyridoxine 5'-phosphate synthase
+P698_RS0107905,kept,,86.0,86,11.0,YfhL family 4Fe-4S dicluster ferredoxin
+P698_RS0107910,kept,,288.0,282,32.0,MurR/RpiR family transcriptional regulator
+P698_RS0107925,kept,,211.0,211,36.0,phosphatidylglycerophosphatase C
+P698_RS0107950,kept,,445.0,445,27.0,two-component system response regulator GlrR
+P698_RS0107955,kept,,112.0,112,0.0,nitrogen regulatory protein P-II
+P698_RS0107980,kept,,396.0,396,84.0,NO-inducible flavohemoprotein
+P698_RS0107985,kept,,417.0,417,17.0,serine hydroxymethyltransferase
+P698_RS0107990,kept,,140.0,140,37.0,DoxX family protein
+P698_RS0108015,kept,,267.0,267,12.0,inositol-1-monophosphatase
+P698_RS0108035,kept,,128.0,128,2.0,Fe-S cluster assembly scaffold IscU
+P698_RS0108040,kept,,107.0,107,2.0,iron-sulfur cluster assembly protein IscA
+P698_RS0108045,kept,,171.0,171,20.0,co-chaperone HscB
+P698_RS0108055,kept,,111.0,111,6.0,ISC system 2Fe-2S type ferredoxin
+P698_RS0108060,kept,,66.0,66,0.0,Fe-S cluster assembly protein IscX
+P698_RS0108065,kept,,428.0,428,53.0,aminopeptidase PepB
+P698_RS0108090,kept,,143.0,143,3.0,nucleoside-diphosphate kinase
+P698_RS0108095,kept,,388.0,388,21.0,bifunctional tRNA (adenosine(37)-C2)-methyltransferase TrmG/ribosomal RNA large subunit methyltransferase RlmN
+P698_RS0108105,kept,,372.0,372,15.0,flavodoxin-dependent (E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase
+P698_RS0108115,kept,,206.0,206,32.0,YfgM family protein
+P698_RS0108145,kept,,116.0,116,29.0,protealysin inhibitor emfourin
+P698_RS0108155,kept,,457.0,457,85.0,exodeoxyribonuclease VII large subunit
+P698_RS0108160,kept,,488.0,488,13.0,IMP dehydrogenase
+P698_RS0108165,kept,,525.0,525,20.0,glutamine-hydrolyzing GMP synthase
+P698_RS0108295,kept,,345.0,345,21.0,phosphoribosylformylglycinamidine cyclo-ligase
+P698_RS0108305,kept,,208.0,208,4.0,uracil phosphoribosyltransferase
+P698_RS0108310,kept,,429.0,429,23.0,uracil permease
+P698_RS0108335,kept,,274.0,274,134.0,hypothetical protein
+P698_RS0108345,kept,,487.0,487,48.0,beta-barrel assembly-enhancing protease
+P698_RS0108350,kept,,354.0,354,25.0,AI-2E family transporter
+P698_RS0108355,kept,,156.0,156,14.0,thioredoxin-dependent thiol peroxidase
+P698_RS0108370,kept,,344.0,344,40.0,outer membrane protein assembly factor BamC
+P698_RS0108375,kept,,237.0,237,15.0,phosphoribosylaminoimidazolesuccinocarboxamide synthase
+P698_RS0108380,kept,,289.0,289,44.0,neutral zinc metallopeptidase
+P698_RS0108395,kept,,65.0,65,5.0,YpfN family protein
+P698_RS0108400,kept,,375.0,375,21.0,succinyl-diaminopimelate desuccinylase
+P698_RS0108425,kept,,197.0,197,49.0,GDP-mannose pyrophosphatase NudK
+P698_RS0108475,kept,,316.0,316,38.0,transaldolase
+P698_RS0108480,kept,,759.0,759,41.0,NADP-dependent oxaloacetate-decarboxylating malate dehydrogenase
+P698_RS0108490,kept,,291.0,291,27.0,N-acetylmuramoyl-L-alanine amidase AmiA
+P698_RS0108495,kept,,141.0,141,9.0,GNAT family acetyltransferase
+P698_RS0108500,kept,,149.0,149,50.0,DUF2919 domain-containing protein
+P698_RS0108510,kept,,299.0,299,48.0,Dyp-type peroxidase
+P698_RS0108515,kept,,337.0,337,46.0,sulfate ABC transporter substrate-binding protein
+P698_RS0108525,kept,,291.0,291,33.0,sulfate/thiosulfate ABC transporter permease CysW
+P698_RS0108530,kept,,364.0,364,33.0,sulfate/thiosulfate ABC transporter ATP-binding protein CysA
+P698_RS0108540,kept,,278.0,278,57.0,pyridoxine/pyridoxal/pyridoxamine kinase
+P698_RS0108545,kept,,169.0,169,10.0,PTS glucose transporter subunit IIA
+P698_RS0108550,kept,,575.0,575,17.0,phosphoenolpyruvate-protein phosphotransferase PtsI
+P698_RS0108555,kept,,85.0,85,2.0,phosphocarrier protein Hpr
+P698_RS0108560,kept,,323.0,323,14.0,cysteine synthase A
+P698_RS0108565,kept,,253.0,253,38.0,sulfate transporter CysZ
+P698_RS0108580,kept,,71.0,71,10.0,DUF3820 family protein
+P698_RS0108585,kept,,331.0,331,38.0,bile acid:sodium symporter family protein
+P698_RS0108630,kept,,471.0,471,45.0,glutamate--tRNA ligase
+P698_RS0108640,kept,,122.0,120,28.0,YfeC-like transcriptional regulator
+P698_RS0108660,kept,,395.0,395,25.0,nucleoside permease NupC
+P698_RS0108685,kept,,411.0,411,97.0,ion channel protein
+P698_RS0108690,kept,,321.0,321,33.0,glucokinase
+P698_RS0108735,kept,,250.0,250,26.0,phospholipid-binding lipoprotein MlaA
+P698_RS0108745,kept,,94.0,94,16.0,YfcZ/YiiS family protein
+P698_RS0108760,kept,,161.0,161,15.0,phosphohistidine phosphatase SixA
+P698_RS0108765,kept,,183.0,183,19.0,endonuclease SmrB
+P698_RS0108770,kept,,310.0,310,15.0,50S ribosomal protein L3 N(5)-glutamine methyltransferase
+P698_RS0108805,kept,,405.0,405,18.0,beta-ketoacyl-ACP synthase I
+P698_RS0108810,kept,,392.0,392,68.0,MFS transporter
+P698_RS0108815,kept,,334.0,334,84.0,flagella biosynthesis regulator Flk
+P698_RS0108825,kept,,337.0,337,50.0,aspartate-semialdehyde dehydrogenase
+P698_RS0108830,kept,,270.0,270,26.0,tRNA pseudouridine(38-40) synthase TruA
+P698_RS0108835,kept,,219.0,219,17.0,DedA family protein
+P698_RS0108840,kept,,301.0,301,12.0,acetyl-CoA carboxylase%2C carboxyltransferase subunit beta
+P698_RS0108845,kept,,422.0,422,79.0,bifunctional tetrahydrofolate synthase/dihydrofolate synthase
+P698_RS0108860,kept,,505.0,505,26.0,amidophosphoribosyltransferase
+P698_RS0108865,kept,,189.0,189,25.0,UbiX family flavin prenyltransferase
+P698_RS0108870,kept,,260.0,260,20.0,lysine/arginine/ornithine ABC transporter substrate-binding protein ArgT
+P698_RS0108920,kept,,122.0,122,19.0,dihydroneopterin triphosphate 2'-epimerase
+P698_RS0108935,kept,,183.0,183,43.0,phosphodiesterase
+P698_RS0108945,kept,,339.0,339,23.0,LacI family DNA-binding transcriptional regulator
+P698_RS0108950,kept,,147.0,147,46.0,PTS sugar transporter subunit IIA
+P698_RS0108960,kept,,463.0,463,34.0,PTS ascorbate transporter subunit IIC
+P698_RS0108970,kept,,317.0,317,42.0,transketolase family protein
+P698_RS0108980,kept,,400.0,400,31.0,acetate kinase
+P698_RS0108985,kept,,151.0,151,15.0,terminus macrodomain insulation protein YfbV
+P698_RS0108990,kept,,164.0,164,16.0,YfbU family protein
+P698_RS0108995,kept,,219.0,219,45.0,sugar phosphatase
+P698_RS0109000,kept,,610.0,610,83.0,SLC13 family permease
+P698_RS0109005,kept,,199.0,199,15.0,5'-deoxynucleotidase
+P698_RS0109020,kept,,146.0,146,4.0,NADH-quinone oxidoreductase subunit NuoA
+P698_RS0109025,kept,,224.0,224,1.0,NADH-quinone oxidoreductase subunit NuoB
+P698_RS0109030,kept,,600.0,600,15.0,NADH-quinone oxidoreductase subunit C/D
+P698_RS0109035,kept,,166.0,166,6.0,NADH-quinone oxidoreductase subunit NuoE
+P698_RS0109040,kept,,445.0,445,10.0,NADH-quinone oxidoreductase subunit NuoF
+P698_RS0109050,kept,,325.0,325,8.0,NADH-quinone oxidoreductase subunit NuoH
+P698_RS0109055,kept,,180.0,180,3.0,NADH-quinone oxidoreductase subunit NuoI
+P698_RS0109065,kept,,100.0,100,5.0,NADH-quinone oxidoreductase subunit NuoK
+P698_RS0109070,kept,,613.0,613,42.0,NADH-quinone oxidoreductase subunit L
+P698_RS0109075,kept,,509.0,509,21.0,NADH-quinone oxidoreductase subunit M
+P698_RS0109090,kept,,305.0,305,94.0,ribonuclease BN
+P698_RS0109120,kept,,285.0,285,18.0,1%2C4-dihydroxy-2-naphthoyl-CoA synthase
+P698_RS0109125,kept,,321.0,321,95.0,o-succinylbenzoate synthase
+P698_RS0109140,kept,,399.0,399,76.0,nicotinamide mononucleotide deamidase-related protein YfaY
+P698_RS0109150,kept,,405.0,405,138.0,glycerol-3-phosphate dehydrogenase subunit GlpB
+P698_RS0109155,kept,,542.0,542,98.0,anaerobic glycerol-3-phosphate dehydrogenase subunit A
+P698_RS0109170,kept,,84.0,84,14.0,class I ribonucleotide reductase maintenance protein YfaE
+P698_RS0109175,kept,,376.0,376,21.0,class Ia ribonucleoside-diphosphate reductase subunit beta
+P698_RS0109185,kept,,242.0,242,25.0,bifunctional 2-polyprenyl-6-hydroxyphenol methylase/3-demethylubiquinol 3-O-methyltransferase UbiG
+P698_RS0109190,kept,,878.0,878,37.0,DNA topoisomerase (ATP-hydrolyzing) subunit A
+P698_RS0109200,kept,,216.0,216,3.0,response regulator transcription factor RcsB
+P698_RS0109205,kept,,890.0,890,108.0,phosphotransferase RcsD
+P698_RS0109220,kept,,352.0,352,140.0,bifunctional DNA-binding transcriptional regulator/O6-methylguanine-DNA methyltransferase Ada
+P698_RS0109235,kept,,478.0,478,32.0,magnesium transporter
+P698_RS0109240,kept,,550.0,549,46.0,malate dehydrogenase (quinone)
+P698_RS0109250,kept,,86.0,86,13.0,DUF2534 family protein
+P698_RS0109265,kept,,586.0,586,100.0,LPS biosynthesis-modulating metalloenzyme YejM
+P698_RS0109270,kept,,75.0,75,8.0,YejL family protein
+P698_RS0109275,kept,,335.0,335,18.0,nucleoid-associated protein YejK
+P698_RS0109280,kept,,94.0,94,8.0,50S ribosomal protein L25
+P698_RS0109290,kept,,235.0,235,26.0,16S rRNA pseudouridine(516) synthase RsuA
+P698_RS0109310,kept,,341.0,341,44.0,ABC transporter permease
+P698_RS0109315,kept,,364.0,364,40.0,microcin C ABC transporter permease YejB
+P698_RS0109320,kept,,601.0,601,150.0,extracellular solute-binding protein
+P698_RS0109325,kept,,518.0,518,159.0,cyclic di-GMP phosphodiesterase
+P698_RS0109330,kept,,189.0,189,15.0,bifunctional murein DD-endopeptidase/murein LD-carboxypeptidase
+P698_RS0109335,kept,,237.0,237,72.0,phosphatase PAP2 family protein
+P698_RS0109340,kept,,328.0,328,76.0,CobW family GTP-binding protein
+P698_RS0109355,kept,,190.0,190,7.0,elongation factor P-like protein YeiP
+P698_RS0109365,kept,,376.0,376,62.0,fused PTS fructose transporter subunit IIA/HPr protein
+P698_RS0109370,kept,,312.0,312,9.0,1-phosphofructokinase
+P698_RS0109380,kept,,285.0,285,34.0,deoxyribonuclease IV
+P698_RS0109410,kept,,382.0,382,66.0,YbfB/YjiJ family MFS transporter
+P698_RS0109415,kept,,222.0,222,17.0,GTP cyclohydrolase I FolE
+P698_RS0109420,kept,,385.0,385,92.0,DUF418 domain-containing protein YeiB
+P698_RS0109425,kept,,340.0,340,46.0,HTH-type transcriptional regulator GalS
+P698_RS0109430,kept,,332.0,332,14.0,galactose/glucose ABC transporter substrate-binding protein MglB
+P698_RS0109440,kept,,336.0,336,4.0,galactose/methyl galactoside ABC transporter permease MglC
+P698_RS0109450,kept,,239.0,237,13.0,outer membrane permeability protein SanA
+P698_RS0109460,kept,,231.0,231,21.0,CidB/LrgB family autolysis modulator
+P698_RS0109480,kept,,190.0,190,39.0,DedA family protein
+P698_RS0109505,kept,,765.0,765,78.0,beta-glucosidase BglX
+P698_RS0109525,kept,,245.0,245,69.0,ABC transporter permease
+P698_RS0109535,kept,,246.0,246,53.0,HTH-type transcriptional regulator MlrA
+P698_RS0109550,kept,,156.0,156,30.0,DUF1456 family protein
+P698_RS0109560,kept,,369.0,369,34.0,iron-sulfur cluster carrier protein ApbC
+P698_RS0109570,kept,,110.0,110,26.0,RcnB family protein
+P698_RS0109640,kept,,317.0,317,103.0,PfkB family carbohydrate kinase
+P698_RS0109660,kept,,299.0,299,59.0,lipid kinase YegS
+P698_RS0109675,kept,,453.0,453,33.0,tRNA 5-hydroxyuridine modification protein YegQ
+P698_RS0109715,kept,,450.0,450,87.0,molecular chaperone
+P698_RS0109720,kept,,290.0,290,100.0,DNA-3-methyladenine glycosylase 2
+P698_RS0109730,kept,,213.0,213,5.0,uridine kinase
+P698_RS0109735,kept,,193.0,193,10.0,dCTP deaminase
+P698_RS0109740,kept,,616.0,616,186.0,outer membrane assembly protein AsmA
+P698_RS0109750,kept,,379.0,379,18.0,polysaccharide export protein
+P698_RS0109755,kept,,147.0,147,23.0,low molecular weight protein-tyrosine-phosphatase Wzb
+P698_RS0109760,kept,,720.0,720,83.0,tyrosine-protein kinase Wzc
+P698_RS0109765,kept,,280.0,280,28.0,colanic acid biosynthesis glycosyltransferase WcaA
+P698_RS0109770,kept,,163.0,163,15.0,colanic acid biosynthesis acetyltransferase WcaB
+P698_RS0109785,kept,,249.0,248,42.0,colanic acid biosynthesis glycosyltransferase WcaE
+P698_RS0109800,kept,,321.0,321,24.0,GDP-L-fucose synthase
+P698_RS0109810,kept,,409.0,407,60.0,colanic acid biosynthesis fucosyltransferase WcaI
+P698_RS0109840,kept,,245.0,245,9.0,outer membrane protein assembly factor BamD
+P698_RS0109845,kept,,113.0,113,4.0,ribosome-associated translation inhibitor RaiA
+P698_RS0109850,kept,,386.0,386,33.0,bifunctional chorismate mutase/prephenate dehydratase
+P698_RS0109865,kept,,356.0,356,21.0,3-deoxy-7-phosphoheptulonate synthase AroF
+P698_RS0109900,kept,,115.0,115,0.0,50S ribosomal protein L19
+P698_RS0109905,kept,,255.0,255,12.0,tRNA (guanosine(37)-N1)-methyltransferase TrmD
+P698_RS0109915,kept,,82.0,82,2.0,30S ribosomal protein S16
+P698_RS0109920,kept,,453.0,453,12.0,signal recognition particle protein
+P698_RS0109925,kept,,263.0,263,13.0,inner membrane protein YpjD
+P698_RS0109930,kept,,428.0,428,23.0,HlyC/CorC family transporter
+P698_RS0109935,kept,,197.0,197,16.0,nucleotide exchange factor GrpE
+P698_RS0109940,kept,,292.0,292,10.0,NAD(+) kinase
+P698_RS0109945,kept,,553.0,553,72.0,DNA repair protein RecN
+P698_RS0109950,kept,,112.0,112,10.0,outer membrane protein assembly factor BamE
+P698_RS0109955,kept,,95.0,95,18.0,RnfH family protein
+P698_RS0109960,kept,,145.0,145,9.0,type II toxin-antitoxin system RatA family toxin
+P698_RS0109965,kept,,160.0,160,5.0,SsrA-binding protein SmpB
+P698_RS0110255,kept,,149.0,149,23.0,L-alanine exporter AlaE
+P698_RS0110260,kept,,114.0,114,7.0,DUF2002 family protein
+P698_RS0110270,kept,,79.0,79,19.0,glutaredoxin-like protein NrdH
+P698_RS0110275,kept,,136.0,136,31.0,class Ib ribonucleoside-diphosphate reductase assembly flavoprotein NrdI
+P698_RS0110285,kept,,319.0,319,47.0,class 1b ribonucleoside-diphosphate reductase subunit beta
+P698_RS0110295,kept,,354.0,354,39.0,glycine betaine/L-proline ABC transporter permease ProW
+P698_RS0110300,kept,,331.0,331,45.0,glycine betaine/L-proline ABC transporter substrate-binding protein ProX
+P698_RS0110315,kept,,390.0,390,40.0,multidrug efflux MFS transporter periplasmic adaptor subunit EmrA
+P698_RS0110320,kept,,515.0,515,43.0,multidrug efflux MFS transporter permease subunit EmrB
+P698_RS0110335,kept,,171.0,171,10.0,S-ribosylhomocysteine lyase
+P698_RS0110340,kept,,514.0,514,71.0,glutamate--cysteine ligase
+P698_RS0110380,kept,,61.0,61,1.0,carbon storage regulator CsrA
+P698_RS0110385,kept,,883.0,875,64.0,alanine--tRNA ligase
+P698_RS0110390,kept,,166.0,166,41.0,recombination regulator RecX
+P698_RS0110395,kept,,352.0,352,16.0,recombinase RecA
+P698_RS0110425,kept,,366.0,366,46.0,lytic murein transglycosylase B
+P698_RS0110515,kept,,136.0,136,25.0,formate hydrogenlyase maturation HycH family protein
+P698_RS0110520,kept,,255.0,255,30.0,NADH-quinone oxidoreductase subunit B family protein
+P698_RS0110525,kept,,180.0,180,32.0,formate hydrogenlyase complex iron-sulfur subunit
+P698_RS0110530,kept,,569.0,569,46.0,formate hydrogenlyase subunit HycE
+P698_RS0110545,kept,,202.0,202,37.0,4Fe-4S dicluster domain-containing protein
+P698_RS0110550,kept,,154.0,154,39.0,formate hydrogenlyase regulator HycA
+P698_RS0110570,kept,,373.0,373,97.0,hydrogenase formation protein HypD
+P698_RS0110580,kept,,691.0,690,92.0,formate hydrogenlyase transcriptional activator FlhA
+P698_RS0110605,kept,,114.0,114,36.0,nitrous oxide-stimulated promoter family protein
+P698_RS0110660,kept,,374.0,374,45.0,murein hydrolase activator NlpD
+P698_RS0110665,kept,,208.0,208,19.0,protein-L-isoaspartate(D-aspartate) O-methyltransferase
+P698_RS0110670,kept,,253.0,253,20.0,5'/3'-nucleotidase SurE
+P698_RS0110675,kept,,349.0,349,73.0,tRNA pseudouridine(13) synthase TruD
+P698_RS0110680,kept,,159.0,159,14.0,2-C-methyl-D-erythritol 2%2C4-cyclodiphosphate synthase
+P698_RS0110690,kept,,103.0,103,1.0,cell division protein FtsB
+P698_RS0110695,kept,,108.0,108,24.0,DUF3561 family protein
+P698_RS0110730,kept,,570.0,570,50.0,assimilatory sulfite reductase (NADPH) hemoprotein subunit
+P698_RS0110745,kept,,223.0,223,18.0,7-carboxy-7-deazaguanine synthase QueE
+P698_RS0110760,kept,,274.0,274,45.0,MurR/RpiR family transcriptional regulator
+P698_RS0110775,kept,,545.0,545,15.0,glutamine hydrolyzing CTP synthase
+P698_RS0110785,kept,,743.0,743,27.0,GTP diphosphokinase
+P698_RS0110795,kept,,919.0,919,96.0,two-component sensor histidine kinase BarA
+P698_RS0110850,kept,,280.0,280,56.0,NADPH-dependent 7-cyano-7-deazaguanine reductase QueF
+P698_RS0110865,kept,,455.0,455,30.0,L-serine ammonia-lyase
+P698_RS0110880,kept,,131.0,131,4.0,DUF423 domain-containing protein
+P698_RS0110890,kept,,75.0,75,9.0,YgdI/YgdR family lipoprotein
+P698_RS0110905,kept,,270.0,268,29.0,tRNA cyclic N6-threonylcarbamoyladenosine(37) synthase TcdA
+P698_RS0110910,kept,,365.0,365,25.0,murein transglycosylase A
+P698_RS0110930,kept,,443.0,443,19.0,amino-acid N-acetyltransferase
+P698_RS0110975,kept,,264.0,264,13.0,thymidylate synthase
+P698_RS0110980,kept,,291.0,291,18.0,prolipoprotein diacylglyceryl transferase
+P698_RS0110990,kept,,176.0,176,6.0,RNA pyrophosphohydrolase
+P698_RS0111000,kept,,72.0,72,12.0,YgdI/YgdR family lipoprotein
+P698_RS0111015,kept,,719.0,719,96.0,bifunctional acyl-ACP--phospholipid O-acyltransferase/long-chain-fatty-acid--ACP ligase
+P698_RS0111195,kept,,237.0,237,36.0,bifunctional protein-disulfide isomerase/oxidoreductase DsbC
+P698_RS0111200,kept,,298.0,298,29.0,site-specific tyrosine recombinase XerD
+P698_RS0111205,kept,,173.0,173,21.0,flavodoxin FldB
+P698_RS0111215,kept,,88.0,88,6.0,FAD assembly factor SdhE
+P698_RS0111220,kept,,326.0,326,62.0,tRNA-modifying protein YgfZ
+P698_RS0111235,kept,,477.0,477,59.0,6-phospho-beta-glucosidase BglA
+P698_RS0111240,kept,,247.0,247,40.0,SDR family oxidoreductase
+P698_RS0111260,kept,,400.0,400,74.0,FAD-dependent 2-octaprenylphenol hydroxylase
+P698_RS0111265,kept,,392.0,392,112.0,2-octaprenyl-6-methoxyphenyl hydroxylase
+P698_RS0111270,kept,,437.0,437,77.0,Xaa-Pro aminopeptidase
+P698_RS0111275,kept,,192.0,192,17.0,YecA family protein
+P698_RS0111280,kept,,109.0,109,3.0,cell division protein ZapA
+P698_RS0111290,kept,,410.0,410,19.0,phosphoglycerate dehydrogenase
+P698_RS0111295,kept,,219.0,219,9.0,ribose-5-phosphate isomerase RpiA
+P698_RS0111300,kept,,297.0,297,4.0,DNA-binding transcriptional regulator ArgP
+P698_RS0111310,kept,,211.0,211,28.0,arginine exporter ArgO
+P698_RS0111320,kept,,359.0,359,11.0,class II fructose-bisphosphate aldolase
+P698_RS0111325,kept,,387.0,387,17.0,phosphoglycerate kinase
+P698_RS0111330,kept,,339.0,339,34.0,erythrose-4-phosphate dehydrogenase
+P698_RS0111335,kept,,663.0,663,43.0,transketolase
+P698_RS0111345,kept,,306.0,306,13.0,agmatinase
+P698_RS0111500,kept,,212.0,212,23.0,HTH-type transcriptional regulator RutR
+P698_RS0111525,kept,,229.0,229,41.0,pyrimidine utilization protein B
+P698_RS0111530,kept,,128.0,128,18.0,pyrimidine utilization protein C
+P698_RS0111540,kept,,196.0,196,46.0,malonic semialdehyde reductase
+P698_RS0111545,kept,,164.0,164,34.0,NADH-dependent FMN reductase RutF
+P698_RS0111575,kept,,198.0,198,11.0,NAD(P)H:quinone oxidoreductase
+P698_RS0111580,kept,,75.0,75,7.0,YccJ family protein
+P698_RS0112005,kept,,219.0,219,13.0,FtsH protease modulator YccA
+P698_RS0112010,kept,,109.0,109,21.0,sulfurtransferase TusE
+P698_RS0112035,kept,,105.0,105,8.0,heat shock protein HspQ
+P698_RS0112045,kept,,220.0,220,77.0,curli synthesis inhibitor
+P698_RS0112055,kept,,684.0,684,149.0,DNA helicase IV
+P698_RS0112060,kept,,148.0,148,20.0,YccF domain-containing protein
+P698_RS0112070,kept,,208.0,208,55.0,TfoX/Sxy family DNA transformation protein
+P698_RS0112075,kept,,169.0,169,36.0,SOS-induced cell division inhibitor SulA
+P698_RS0112085,kept,,150.0,150,9.0,macrodomain Ter protein MatP
+P698_RS0112105,kept,,546.0,546,50.0,intermembrane transport protein PqiB
+P698_RS0112110,kept,,417.0,417,48.0,membrane integrity-associated transporter subunit PqiA
+P698_RS0112115,kept,,635.0,635,58.0,ABC transporter ATP-binding protein
+P698_RS0112120,kept,,702.0,702,68.0,bifunctional 23S rRNA (guanine(2069)-N(7))-methyltransferase RlmK/23S rRNA (guanine(2445)-N(2))-methyltransferase RlmL
+P698_RS0112130,kept,,180.0,180,24.0,cell division protein ZapC
+P698_RS0112135,kept,,336.0,336,32.0,quinone-dependent dihydroorotate dehydrogenase
+P698_RS0112140,kept,,191.0,191,37.0,NADPH-dependent FMN reductase
+P698_RS0112145,kept,,320.0,320,80.0,sulfonate ABC transporter substrate-binding protein
+P698_RS0112155,kept,,263.0,263,43.0,aliphatic sulfonate ABC transporter permease SsuC
+P698_RS0112160,kept,,256.0,256,57.0,aliphatic sulfonates ABC transporter ATP-binding protein
+P698_RS0112175,kept,,466.0,466,32.0,asparagine--tRNA ligase
+P698_RS0112190,kept,,396.0,396,40.0,aspartate transaminase
+P698_RS0112195,kept,,215.0,215,36.0,MBL fold metallo-hydrolase
+P698_RS0112220,kept,,440.0,440,17.0,chromosome partition protein MukF
+P698_RS0112235,kept,,297.0,297,39.0,YcbJ family phosphotransferase
+P698_RS0112240,kept,,248.0,248,39.0,3-deoxy-manno-octulosonate cytidylyltransferase
+P698_RS0112245,kept,,60.0,60,5.0,protein YcaR
+P698_RS0112255,kept,,325.0,325,95.0,tetraacyldisaccharide 4'-kinase
+P698_RS0112285,kept,,227.0,227,8.0,(d)CMP kinase
+P698_RS0112295,kept,,362.0,362,49.0,3-phosphoserine/phosphohydroxythreonine transaminase
+P698_RS0112310,kept,,285.0,285,16.0,formate transporter FocA
+P698_RS0112315,kept,,760.0,760,10.0,formate C-acetyltransferase
+P698_RS0112355,kept,,450.0,447,43.0,replication-associated recombination protein RarA
+P698_RS0112360,kept,,204.0,203,21.0,outer membrane lipoprotein chaperone LolA
+P698_RS0112370,kept,,164.0,164,0.0,leucine-responsive transcriptional regulator Lrp
+P698_RS0112410,kept,,106.0,106,3.0,ATP-dependent Clp protease adapter ClpS
+P698_RS0112415,kept,,73.0,73,2.0,cold shock-like protein CspD
+P698_RS0112420,kept,,646.0,646,61.0,macrolide ABC transporter ATP-binding protein/permease MacB
+P698_RS0112435,kept,,552.0,552,73.0,ATP-dependent endonuclease
+P698_RS0112445,kept,,299.0,299,55.0,lysine exporter LysO family protein
+P698_RS0112450,kept,,550.0,550,76.0,hydroxylamine reductase
+P698_RS0112455,kept,,322.0,322,88.0,NADH oxidoreductase
+P698_RS0112465,kept,,572.0,572,68.0,ubiquinone-dependent pyruvate dehydrogenase
+P698_RS0112470,kept,,333.0,333,73.0,low-specificity L-threonine aldolase
+P698_RS0112475,kept,,479.0,478,112.0,SDR family oxidoreductase
+P698_RS0112580,kept,,276.0,276,78.0,N-acetylmuramoyl-L-alanine amidase
+P698_RS0112585,kept,,107.0,107,15.0,heavy metal-binding domain-containing protein
+P698_RS0112590,kept,,172.0,172,28.0,lipoprotein
+P698_RS0112595,kept,,242.0,242,16.0,arginine ABC transporter ATP-binding protein ArtP
+P698_RS0112600,kept,,243.0,243,18.0,arginine ABC transporter substrate-binding protein ArtI
+P698_RS0112605,kept,,238.0,238,16.0,arginine ABC transporter permease ArtQ
+P698_RS0112610,kept,,222.0,222,17.0,arginine ABC transporter permease ArtM
+P698_RS0112650,kept,,172.0,157,33.0,YbjO family protein
+P698_RS0112665,kept,,377.0,377,30.0,putrescine ABC transporter ATP-binding subunit PotG
+P698_RS0112675,kept,,158.0,158,11.0,YbjN domain-containing protein
+P698_RS0112680,kept,,300.0,300,25.0,30S ribosomal protein S6--L-glutamate ligase
+P698_RS0112690,kept,,89.0,89,6.0,GrxA family glutaredoxin
+P698_RS0112700,kept,,561.0,561,25.0,aspartate:alanine antiporter
+P698_RS0112730,kept,,73.0,73,4.0,lipoprotein
+P698_RS0112760,kept,,98.0,98,1.0,DNA-binding transcriptional regulator Fis
+P698_RS0112770,kept,,303.0,293,26.0,50S ribosomal protein L11 methyltransferase
+P698_RS0112780,kept,,80.0,80,22.0,YhdT family protein
+P698_RS0112785,kept,,449.0,449,3.0,acetyl-CoA carboxylase biotin carboxylase subunit
+P698_RS0112790,kept,,154.0,154,6.0,acetyl-CoA carboxylase biotin carboxyl carrier protein
+P698_RS0112795,kept,,150.0,150,14.0,type II 3-dehydroquinate dehydratase
+P698_RS0112805,kept,,333.0,333,44.0,protein-methionine-sulfoxide reductase catalytic subunit MsrP
+P698_RS0112820,kept,,347.0,347,0.0,rod shape-determining protein MreB
+P698_RS0112825,kept,,338.0,334,11.0,rod shape-determining protein MreC
+P698_RS0112830,kept,,162.0,162,5.0,rod shape-determining protein MreD
+P698_RS0112835,kept,,197.0,197,32.0,Maf family protein
+P698_RS0112840,kept,,489.0,489,8.0,ribonuclease G
+P698_RS0112905,kept,,312.0,312,18.0,malate dehydrogenase
+P698_RS0112910,kept,,355.0,355,32.0,outer membrane-stress sensor serine endopeptidase DegS
+P698_RS0112915,kept,,455.0,455,66.0,serine endoprotease DegQ
+P698_RS0112920,kept,,132.0,132,6.0,Z-ring associated protein ZapG
+P698_RS0112930,kept,,142.0,142,5.0,50S ribosomal protein L13
+P698_RS0112940,kept,,212.0,212,7.0,stringent starvation protein SspA
+P698_RS0112965,kept,,313.0,313,66.0,TIGR01212 family radical SAM protein
+P698_RS0112980,kept,,339.0,339,32.0,NADPH-dependent aldehyde reductase Ahr
+P698_RS0112985,kept,,167.0,167,38.0,GNAT family N-acetyltransferase
+P698_RS0112995,kept,,147.0,147,9.0,DNA polymerase III subunit chi
+P698_RS0113000,kept,,503.0,503,20.0,leucyl aminopeptidase
+P698_RS0113005,kept,,366.0,366,39.0,LPS export ABC transporter permease LptF
+P698_RS0113010,kept,,360.0,360,32.0,LPS export ABC transporter permease LptG
+P698_RS0113015,kept,,777.0,777,54.0,aerobic respiration two-component sensor histidine kinase ArcB
+P698_RS0113030,kept,,90.0,90,1.0,PTS phosphocarrier protein NPr
+P698_RS0113035,kept,,284.0,284,11.0,RNase adapter RapZ
+P698_RS0113040,kept,,163.0,163,8.0,PTS IIA-like nitrogen regulatory protein PtsN
+P698_RS0113045,kept,,95.0,95,4.0,ribosome hibernation promoting factor
+P698_RS0113050,kept,,477.0,477,42.0,RNA polymerase factor sigma-54
+P698_RS0113060,kept,,184.0,184,12.0,lipopolysaccharide ABC transporter substrate-binding protein LptA
+P698_RS0113065,kept,,191.0,191,28.0,LPS export ABC transporter periplasmic protein LptC
+P698_RS0113070,kept,,188.0,188,28.0,3-deoxy-manno-octulosonate-8-phosphatase KdsC
+P698_RS0113075,kept,,328.0,328,18.0,arabinose-5-phosphate isomerase KdsD
+P698_RS0113080,kept,,325.0,325,46.0,calcium/sodium antiporter
+P698_RS0113085,kept,,270.0,270,24.0,phospholipid ABC transporter ATP-binding protein MlaF
+P698_RS0113090,kept,,260.0,260,12.0,lipid asymmetry maintenance ABC transporter permease subunit MlaE
+P698_RS0113095,kept,,182.0,182,25.0,outer membrane lipid asymmetry maintenance protein MlaD
+P698_RS0113100,kept,,211.0,211,20.0,phospholipid-binding protein MlaC
+P698_RS0113110,kept,,84.0,84,2.0,BolA family iron metabolism protein IbaG
+P698_RS0113120,kept,,95.0,95,23.0,DNA-binding transcriptional regulator SfsB
+P698_RS0113130,kept,,103.0,103,1.0,50S ribosomal protein L21
+P698_RS0113135,kept,,85.0,85,2.0,50S ribosomal protein L27
+P698_RS0113150,kept,,347.0,347,69.0,two-component system sensor histidine kinase PmrB
+P698_RS0113155,kept,,220.0,220,23.0,two-component system response regulator PmrA
+P698_RS0113165,kept,,158.0,158,8.0,transcription elongation factor GreA
+P698_RS0113170,kept,,97.0,97,2.0,ribosome assembly RNA-binding protein YhbY
+P698_RS0113180,kept,,644.0,644,6.0,ATP-dependent zinc metalloprotease FtsH
+P698_RS0113185,kept,,282.0,282,31.0,dihydropteroate synthase
+P698_RS0113190,kept,,445.0,445,26.0,phosphoglucosamine mutase
+P698_RS0113195,kept,,110.0,110,7.0,preprotein translocase subunit SecG
+P698_RS0113205,kept,,448.0,448,25.0,argininosuccinate synthase
+P698_RS0113215,kept,,150.0,150,4.0,ribosome maturation factor RimP
+P698_RS0113220,kept,,500.0,500,4.0,transcription termination factor NusA
+P698_RS0113230,kept,,134.0,134,4.0,30S ribosome-binding factor RbfA
+P698_RS0113235,kept,,316.0,316,50.0,tRNA pseudouridine(55) synthase TruB
+P698_RS0113240,kept,,89.0,89,2.0,30S ribosomal protein S15
+P698_RS0113250,kept,,294.0,294,9.0,lipoprotein NlpI
+P698_RS0113260,kept,,414.0,414,50.0,tryptophan permease
+P698_RS0113270,kept,,292.0,292,52.0,U32 family peptidase
+P698_RS0113275,kept,,331.0,331,22.0,ubiquinone anaerobic biosynthesis protein UbiU
+P698_RS0113280,kept,,174.0,174,28.0,ubiquinone anaerobic biosynthesis accessory factor UbiT
+P698_RS0113285,kept,,167.0,167,28.0,GNAT family N-acetyltransferase
+P698_RS0113290,kept,,109.0,109,24.0,GIY-YIG nuclease family protein
+P698_RS0113295,kept,,144.0,144,28.0,YhbP family protein
+P698_RS0113310,kept,,345.0,345,70.0,permease
+P698_RS0113315,kept,,191.0,191,21.0,division/outer membrane stress-associated lipid-binding lipoprotein
+P698_RS0113480,kept,,233.0,233,26.0,pirin family protein
+P698_RS0113485,kept,,300.0,300,16.0,LysR family transcriptional regulator
+P698_RS0113495,kept,,328.0,328,53.0,glutathione S-transferase family protein
+P698_RS0113500,kept,,130.0,130,17.0,DoxX family protein
+P698_RS0113505,kept,,98.0,98,25.0,YqjK-like family protein
+P698_RS0113510,kept,,132.0,132,15.0,phage holin family protein
+P698_RS0113515,kept,,101.0,101,4.0,DUF883 family protein
+P698_RS0113520,kept,,122.0,122,33.0,DUF1090 domain-containing protein
+P698_RS0113530,kept,,220.0,220,13.0,DedA family general envelope maintenance protein YqjA
+P698_RS0113540,kept,,432.0,432,34.0,MFS transporter
+P698_RS0113545,kept,,470.0,470,63.0,glucuronate isomerase
+P698_RS0113570,kept,,167.0,167,27.0,YgjP-like metallopeptidase domain-containing protein
+P698_RS0113575,kept,,378.0,378,44.0,23S rRNA (guanine(1835)-N(2))-methyltransferase RlmG
+P698_RS0113580,kept,,673.0,673,124.0,NADPH-dependent 2%2C4-dienoyl-CoA reductase
+P698_RS0113590,kept,,323.0,322,17.0,transcriptional regulator LsrR
+P698_RS0113605,kept,,327.0,325,58.0,autoinducer 2 ABC transporter permease LsrD
+P698_RS0113610,kept,,333.0,333,29.0,autoinducer 2 ABC transporter substrate-binding protein LsrB
+P698_RS0113615,kept,,295.0,295,36.0,3-hydroxy-5-phosphonooxypentane-2%2C4-dione thiolase
+P698_RS0113705,kept,,205.0,205,23.0,urease accessory protein UreG
+P698_RS0113710,kept,,224.0,224,80.0,urease accessory protein UreF
+P698_RS0113725,kept,,567.0,567,72.0,urease subunit alpha
+P698_RS0113730,kept,,104.0,104,35.0,urease subunit beta
+P698_RS0113735,kept,,100.0,100,7.0,urease subunit gamma
+P698_RS0113765,kept,,206.0,206,10.0,TIGR04211 family SH3 domain-containing protein
+P698_RS0113770,kept,,433.0,433,118.0,inorganic triphosphatase
+P698_RS0113780,kept,,476.0,476,28.0,bifunctional D-glycero-beta-D-manno-heptose-7-phosphate kinase/D-glycero-beta-D-manno-heptose 1-phosphate adenylyltransferase HldE
+P698_RS0113785,kept,,98.0,98,16.0,ubiquinone biosynthesis accessory factor UbiK
+P698_RS0113790,kept,,217.0,217,17.0,3%2C4-dihydroxy-2-butanone-4-phosphate synthase
+P698_RS0113840,kept,,210.0,210,41.0,ADP-ribose diphosphatase
+P698_RS0113845,kept,,140.0,140,9.0,DUF1249 family protein
+P698_RS0113855,kept,,193.0,193,25.0,esterase YqiA
+P698_RS0113895,kept,,104.0,104,16.0,putative quinol monooxygenase
+P698_RS0113900,kept,,193.0,193,18.0,NAD(P)H-dependent oxidoreductase
+P698_RS0113915,kept,,133.0,133,37.0,YgiW/YdeI family stress tolerance OB fold protein
+P698_RS0113920,kept,,752.0,752,59.0,DNA topoisomerase IV subunit A
+P698_RS0113995,kept,,157.0,157,18.0,tRNA (uridine(34)/cytosine(34)/5-carboxymethylaminomethyluridine(34)-2'-O)-methyltransferase TrmL
+P698_RS0114000,kept,,273.0,273,4.0,serine O-acetyltransferase
+P698_RS0114005,kept,,339.0,339,22.0,NAD(P)H-dependent glycerol-3-phosphate dehydrogenase
+P698_RS0114010,kept,,155.0,155,3.0,protein-export chaperone SecB
+P698_RS0114015,kept,,83.0,83,8.0,glutaredoxin 3
+P698_RS0114020,kept,,143.0,143,13.0,rhodanese-like domain-containing protein
+P698_RS0114025,kept,,514.0,514,71.0,2%2C3-bisphosphoglycerate-independent phosphoglycerate mutase
+P698_RS0114065,kept,,398.0,398,25.0,glycine C-acetyltransferase
+P698_RS0114070,kept,,310.0,310,13.0,ADP-glyceromanno-heptose 6-epimerase
+P698_RS0114075,kept,,348.0,348,51.0,ADP-heptose--LPS heptosyltransferase RfaF
+P698_RS0114105,kept,,424.0,424,27.0,lipid IV(A) 3-deoxy-D-manno-octulosonic acid transferase
+P698_RS0114110,kept,,256.0,256,66.0,glycosyltransferase family 2 protein
+P698_RS0114115,kept,,159.0,159,21.0,pantetheine-phosphate adenylyltransferase
+P698_RS0114120,kept,,269.0,269,30.0,bifunctional DNA-formamidopyrimidine glycosylase/DNA-(apurinic or apyrimidinic site) lyase
+P698_RS0114125,kept,,55.0,55,1.0,50S ribosomal protein L33
+P698_RS0114130,kept,,78.0,78,0.0,50S ribosomal protein L28
+P698_RS0114135,kept,,222.0,222,65.0,RadC family protein
+P698_RS0114140,kept,,403.0,403,51.0,bifunctional phosphopantothenoylcysteine decarboxylase/phosphopantothenate--cysteine ligase CoaBC
+P698_RS0114145,kept,,152.0,152,12.0,dUTP diphosphatase
+P698_RS0114150,kept,,198.0,198,10.0,nucleoid occlusion factor SlmA
+P698_RS0114155,kept,,213.0,213,24.0,orotate phosphoribosyltransferase
+P698_RS0114160,kept,,238.0,238,20.0,ribonuclease PH
+P698_RS0114165,kept,,287.0,287,17.0,YicC/YloC family endoribonuclease
+P698_RS0114220,kept,,207.0,207,9.0,guanylate kinase
+P698_RS0114225,kept,,91.0,91,0.0,DNA-directed RNA polymerase subunit omega
+P698_RS0114230,kept,,704.0,704,28.0,bifunctional GTP diphosphokinase/guanosine-3'%2C5'-bis pyrophosphate 3'-pyrophosphohydrolase
+P698_RS0114235,kept,,229.0,229,38.0,tRNA (guanosine(18)-2'-O)-methyltransferase TrmH
+P698_RS0114240,kept,,693.0,693,68.0,ATP-dependent DNA helicase RecG
+P698_RS0114250,kept,,463.0,463,31.0,xanthine/proton symporter XanP
+P698_RS0114425,kept,,465.0,463,27.0,hexose-6-phosphate:phosphate antiporter
+P698_RS0114435,kept,,501.0,501,72.0,signal transduction histidine-protein kinase/phosphatase UhpB
+P698_RS0114440,kept,,197.0,197,20.0,transcriptional regulator UhpA
+P698_RS0114445,kept,,95.0,95,5.0,acetolactate synthase small subunit
+P698_RS0114450,kept,,562.0,562,75.0,acetolactate synthase large subunit
+P698_RS0114500,kept,,115.0,115,21.0,YidH family protein
+P698_RS0114525,kept,,142.0,142,22.0,small heat shock chaperone IbpB
+P698_RS0114530,kept,,136.0,136,8.0,small heat shock chaperone IbpA
+P698_RS0114535,kept,,110.0,110,19.0,YceK/YidQ family lipoprotein
+P698_RS0114540,kept,,409.0,409,141.0,DUF3748 domain-containing protein
+P698_RS0114585,kept,,803.0,803,50.0,DNA topoisomerase (ATP-hydrolyzing) subunit B
+P698_RS0114610,kept,,547.0,546,37.0,membrane protein insertase YidC
+P698_RS0114630,kept,,248.0,248,61.0,4'-phosphopantetheinyl transferase family protein
+P698_RS0114640,kept,,445.0,445,39.0,adenine permease AdeP
+P698_RS0114655,kept,,257.0,257,11.0,phosphate ABC transporter ATP-binding protein PstB
+P698_RS0114660,kept,,296.0,296,23.0,phosphate ABC transporter permease PstA
+P698_RS0114665,kept,,319.0,319,12.0,phosphate ABC transporter permease PstC
+P698_RS0114670,kept,,346.0,346,23.0,phosphate ABC transporter substrate-binding protein PstS
+P698_RS0114675,kept,,609.0,609,25.0,glutamine--fructose-6-phosphate transaminase (isomerizing)
+P698_RS0114685,kept,,139.0,139,4.0,F0F1 ATP synthase subunit epsilon
+P698_RS0114690,kept,,460.0,460,3.0,F0F1 ATP synthase subunit beta
+P698_RS0114785,kept,,296.0,296,11.0,ribose ABC transporter substrate-binding protein RbsB
+P698_RS0114790,kept,,309.0,309,43.0,ribokinase
+P698_RS0114805,kept,,235.0,235,41.0,FadR/GntR family transcriptional regulator
+P698_RS0114860,kept,,241.0,241,36.0,phosphonate metabolism transcriptional regulator PhnF
+P698_RS0114865,kept,,150.0,150,47.0,phosphonate C-P lyase system protein PhnG
+P698_RS0114870,kept,,194.0,194,34.0,phosphonate C-P lyase system protein PhnH
+P698_RS0114980,kept,,57.0,50,24.0,Hok/Gef family protein
+P698_RS0114990,kept,,437.0,437,24.0,glutamate/aspartate:proton symporter GltP
+P698_RS0115005,kept,,549.0,549,35.0,cation/acetate symporter ActP
+P698_RS0115015,kept,,136.0,136,21.0,CidA/LrgA family protein
+P698_RS0115025,kept,,548.0,548,25.0,Na+/H+ antiporter
+P698_RS0115030,kept,,449.0,449,27.0,guanine/hypoxanthine transporter GhxP
+P698_RS0115040,kept,,152.0,152,11.0,redox-sensitive transcriptional activator SoxR
+P698_RS0115045,kept,,108.0,108,5.0,superoxide response transcriptional regulator SoxS
+P698_RS0115070,kept,,940.0,940,27.0,excinuclease ABC subunit UvrA
+P698_RS0115075,kept,,117.0,117,18.0,MmcQ/YjbR family DNA-binding protein
+P698_RS0115080,kept,,237.0,237,41.0,acid phosphatase AphA
+P698_RS0115085,kept,,397.0,397,60.0,aromatic amino acid transaminase
+P698_RS0115090,kept,,359.0,359,61.0,alanine racemase
+P698_RS0115105,kept,,80.0,80,23.0,envelope stress response protein PspG
+P698_RS0115125,kept,,170.0,170,12.0,zinc uptake transcriptional repressor Zur
+P698_RS0115140,kept,,202.0,202,11.0,transcriptional repressor LexA
+P698_RS0115145,kept,,122.0,122,15.0,diacylglycerol kinase
+P698_RS0115160,kept,,175.0,175,10.0,gluconokinase
+P698_RS0115165,kept,,331.0,331,11.0,gluconate operon transcriptional repressor GntR
+P698_RS0115175,kept,,345.0,345,78.0,oxidoreductase
+P698_RS0115185,kept,,581.0,581,76.0,gamma-glutamyltransferase
+P698_RS0115190,kept,,125.0,125,40.0,DUF2756 family protein
+P698_RS0115200,kept,,356.0,356,46.0,sn-glycerol-3-phosphate import ATP-binding protein UgpC
+P698_RS0115210,kept,,295.0,295,26.0,sn-glycerol-3-phosphate ABC transporter permease UgpA
+P698_RS0115215,kept,,438.0,438,34.0,sn-glycerol-3-phosphate ABC transporter substrate-binding protein UgpB
+P698_RS0115225,kept,,255.0,255,13.0,high-affinity branched-chain amino acid ABC transporter ATP-binding protein LivG
+P698_RS0115230,kept,,425.0,425,26.0,branched chain amino acid ABC transporter permease LivM
+P698_RS0115235,kept,,308.0,308,12.0,high-affinity branched-chain amino acid ABC transporter permease LivH
+P698_RS0115250,kept,,366.0,366,22.0,branched chain amino acid ABC transporter substrate-binding protein LivJ
+P698_RS0115255,kept,,421.0,421,85.0,4-aminobutyrate--2-oxoglutarate transaminase
+P698_RS0115260,kept,,285.0,285,9.0,RNA polymerase sigma factor RpoH
+P698_RS0115265,kept,,351.0,351,31.0,permease-like cell division protein FtsX
+P698_RS0115280,kept,,200.0,200,26.0,16S rRNA (guanine(966)-N(2))-methyltransferase
+P698_RS0115285,kept,,95.0,93,14.0,DUF1145 family protein
+P698_RS0115295,kept,,208.0,208,16.0,lysoplasmalogenase
+P698_RS0115305,kept,,289.0,289,40.0,4-hydroxybenzoate octaprenyltransferase
+P698_RS0115310,kept,,165.0,165,32.0,chorismate lyase
+P698_RS0115325,kept,,369.0,369,17.0,maltose/maltodextrin ABC transporter ATP-binding protein MalK
+P698_RS0115335,kept,,514.0,514,47.0,maltose ABC transporter permease MalF
+P698_RS0115340,kept,,296.0,296,17.0,maltose ABC transporter permease MalG
+P698_RS0115345,kept,,136.0,136,5.0,phosphate-starvation-inducible protein PsiE
+P698_RS0115350,kept,,698.0,698,76.0,YjbH domain-containing protein
+P698_RS0115365,kept,,80.0,80,5.0,exopolysaccharide production protein YjbE
+P698_RS0115370,kept,,549.0,549,39.0,glucose-6-phosphate isomerase
+P698_RS0115375,kept,,449.0,449,28.0,lysine-sensitive aspartokinase 3
+P698_RS0115380,kept,,314.0,314,40.0,ketopantoate/pantoate/pantothenate transporter PanS
+P698_RS0115425,kept,,533.0,533,70.0,malate synthase A
+P698_RS0115430,kept,,309.0,309,27.0,homoserine O-acetyltransferase MetA
+P698_RS0115605,kept,,293.0,293,85.0,LysR family transcriptional regulator
+P698_RS0115665,kept,,185.0,185,20.0,DcrB family lipoprotein
+P698_RS0115670,kept,,221.0,221,26.0,7-cyano-7-deazaguanine/7-aminomethyl-7-deazaguanine transporter
+P698_RS0115675,kept,,80.0,80,11.0,sulfurtransferase TusA
+P698_RS0115680,kept,,197.0,197,7.0,NAAT family transporter YhgN
+P698_RS0115685,kept,,367.0,367,24.0,aspartate-semialdehyde dehydrogenase
+P698_RS0115705,kept,,477.0,477,30.0,glycogen synthase GlgA
+P698_RS0115715,kept,,502.0,502,48.0,glycerol-3-phosphate dehydrogenase
+P698_RS0115720,kept,,110.0,110,10.0,thiosulfate sulfurtransferase GlpE
+P698_RS0115730,kept,,252.0,252,10.0,DeoR/GlpR family transcriptional regulator
+P698_RS0115735,kept,,901.0,901,62.0,HTH-type transcriptional regulator MalT
+P698_RS0115755,kept,,191.0,191,8.0,Fe-S biogenesis protein NfuA
+P698_RS0115785,kept,,75.0,75,8.0,ferrous iron transporter A
+P698_RS0115795,kept,,157.0,157,14.0,transcription elongation factor GreB
+P698_RS0115805,kept,,448.0,448,20.0,two-component system sensor histidine kinase EnvZ
+P698_RS0115825,kept,,233.0,227,28.0,GMP/IMP nucleotidase
+P698_RS0115835,kept,,186.0,186,16.0,ADP compounds hydrolase NudE
+P698_RS0115840,kept,,850.0,850,96.0,peptidoglycan glycosyltransferase/peptidoglycan DD-transpeptidase MrcA
+P698_RS0115870,kept,,173.0,173,0.0,shikimate kinase AroK
+P698_RS0115875,kept,,362.0,362,38.0,3-dehydroquinate synthase
+P698_RS0115885,kept,,270.0,270,30.0,adenine-specific DNA-methyltransferase
+P698_RS0115890,kept,,225.0,225,15.0,ribulose-phosphate 3-epimerase
+P698_RS0115900,kept,,340.0,334,22.0,tryptophan--tRNA ligase
+P698_RS0115910,kept,,457.0,457,74.0,siroheme synthase CysG
+P698_RS0115930,kept,,394.0,394,39.0,MFS transporter TsgA
+P698_RS0115945,kept,,187.0,187,47.0,aminodeoxychorismate synthase component 2
+P698_RS0115960,kept,,210.0,210,2.0,cAMP-activated global transcriptional regulator CRP
+P698_RS0115965,kept,,134.0,134,15.0,OsmC family protein
+P698_RS0115975,kept,,72.0,72,4.0,YheU family protein
+P698_RS0115980,kept,,340.0,340,65.0,hydrolase
+P698_RS0115985,kept,,634.0,634,60.0,ABC transporter ATP-binding protein
+P698_RS0116000,kept,,66.0,66,4.0,YheV family putative zinc ribbon protein
+P698_RS0116010,kept,,72.0,72,16.0,protein SlyX
+P698_RS0116020,kept,,240.0,240,6.0,transcriptional regulator
+P698_RS0116040,kept,,124.0,124,2.0,30S ribosomal protein S12
+P698_RS0116045,kept,,156.0,156,1.0,30S ribosomal protein S7
+P698_RS0116160,kept,,644.0,644,16.0,protein kinase YeaG
+P698_RS0116165,kept,,427.0,427,24.0,YeaH/YhbH family protein
+P698_RS0116170,kept,,168.0,166,43.0,YbaK/prolyl-tRNA synthetase associated domain-containing protein
+P698_RS0116180,kept,,148.0,148,12.0,DUF441 domain-containing protein
+P698_RS0116185,kept,,263.0,263,66.0,AraC family transcriptional regulator
+P698_RS0116190,kept,,395.0,391,102.0,CynX/NimT family MFS transporter
+P698_RS0116205,kept,,101.0,101,34.0,hypothetical protein
+P698_RS0116210,kept,,84.0,84,33.0,DUF333 domain-containing protein
+P698_RS0116225,kept,,82.0,82,6.0,GlsB/YeaQ/YmgE family stress response membrane protein
+P698_RS0116255,kept,,422.0,416,26.0,NADP-dependent isocitrate dehydrogenase
+P698_RS0116275,kept,,209.0,209,14.0,high frequency lysogenization protein HflD
+P698_RS0116280,kept,,456.0,456,31.0,adenylosuccinate lyase
+P698_RS0116285,kept,,223.0,223,11.0,two-component system response regulator PhoP
+P698_RS0116310,kept,,382.0,372,56.0,spermidine/putrescine ABC transporter ATP-binding protein PotA
+P698_RS0116315,kept,,287.0,285,38.0,spermidine/putrescine ABC transporter permease PotB
+P698_RS0116325,kept,,344.0,344,47.0,spermidine/putrescine ABC transporter substrate-binding protein PotD
+P698_RS0116355,kept,,233.0,233,19.0,lipoprotein-releasing ABC transporter ATP-binding protein LolD
+P698_RS0116360,kept,,399.0,399,42.0,lipoprotein-releasing ABC transporter permease subunit LolC
+P698_RS0116370,kept,,1148.0,1148,93.0,transcription-repair coupling factor
+P698_RS0116380,kept,,85.0,85,15.0,multiple stress resistance protein BhsA
+P698_RS0116390,kept,,179.0,179,12.0,glycine zipper 2TM domain-containing protein
+P698_RS0116395,kept,,434.0,434,27.0,NAD(P)/FAD-dependent oxidoreductase
+P698_RS0116400,kept,,180.0,180,16.0,alpha/beta hydrolase YcfP
+P698_RS0116415,kept,,215.0,214,33.0,penicillin-binding protein activator LpoB
+P698_RS0116420,kept,,124.0,124,36.0,YcfL family protein
+P698_RS0116425,kept,,119.0,119,8.0,purine nucleoside phosphoramidase
+P698_RS0116435,kept,,477.0,477,23.0,PTS glucose transporter subunit IIBC
+P698_RS0116440,kept,,264.0,264,48.0,metal-dependent hydrolase
+P698_RS0116445,kept,,334.0,334,95.0,DNA polymerase III subunit delta'
+P698_RS0116450,kept,,213.0,213,38.0,dTMP kinase
+P698_RS0116455,kept,,340.0,340,81.0,cell division protein YceG
+P698_RS0116465,kept,,413.0,413,18.0,beta-ketoacyl-ACP synthase II
+P698_RS0116470,kept,,78.0,78,0.0,acyl carrier protein
+P698_RS0116475,kept,,244.0,244,14.0,3-oxoacyl-ACP reductase FabG
+P698_RS0116490,kept,,344.0,344,23.0,phosphate acyltransferase PlsX
+P698_RS0116495,kept,,57.0,57,0.0,50S ribosomal protein L32
+P698_RS0116500,kept,,173.0,173,8.0,23S rRNA accumulation protein YceD
+P698_RS0116505,kept,,194.0,194,39.0,Maf family protein
+P698_RS0116630,kept,,348.0,348,56.0,dihydroorotase
+P698_RS0116665,kept,,349.0,349,34.0,rhodanese-related sulfurtransferase
+P698_RS0116670,kept,,308.0,308,63.0,Kdo(2)-lipid IV(A) acyltransferase
+P698_RS0116685,kept,,75.0,75,11.0,YceK/YidQ family lipoprotein
+P698_RS0116695,kept,,517.0,517,34.0,glucans biosynthesis protein MdoG
+P698_RS0116705,kept,,180.0,180,45.0,O-acetyl-ADP-ribose deacetylase
+P698_RS0116750,kept,,160.0,160,39.0,DUF1097 domain-containing protein
+P698_RS0116755,kept,,184.0,184,33.0,molecular chaperone
+P698_RS0116800,kept,,466.0,466,13.0,Si-specific NAD(P)(+) transhydrogenase
+P698_RS0116810,kept,,457.0,457,56.0,argininosuccinate lyase
+P698_RS0116815,kept,,258.0,258,16.0,acetylglutamate kinase
+P698_RS0116825,kept,,383.0,383,37.0,acetylornithine deacetylase
+P698_RS0116830,kept,,883.0,883,37.0,phosphoenolpyruvate carboxylase
+P698_RS0116885,kept,,296.0,295,15.0,methylenetetrahydrofolate reductase
+P698_RS0116890,kept,,810.0,810,46.0,bifunctional aspartate kinase/homoserine dehydrogenase II
+P698_RS0116900,kept,,105.0,105,2.0,met regulon transcriptional regulator MetJ
+P698_RS0116905,kept,,70.0,70,0.0,50S ribosomal protein L31
+P698_RS0116925,kept,,176.0,176,5.0,ATP-dependent protease subunit HslV
+P698_RS0116935,kept,,308.0,306,42.0,1%2C4-dihydroxy-2-naphthoate polyprenyltransferase
+P698_RS0116940,kept,,161.0,161,14.0,ribonuclease E activity regulator RraA
+P698_RS0116950,kept,,79.0,79,5.0,septal ring assembly protein ZapB
+P698_RS0116965,kept,,336.0,336,42.0,class II fructose-bisphosphatase
+P698_RS0116970,kept,,248.0,248,39.0,ferredoxin--NADP(+) reductase
+P698_RS0116975,kept,,139.0,139,27.0,DUF805 domain-containing protein
+P698_RS0116980,kept,,200.0,198,51.0,DUF1454 family protein
+P698_RS0117055,kept,,206.0,206,12.0,superoxide dismutase [Mn]
+P698_RS0117060,kept,,182.0,182,22.0,helix-turn-helix domain-containing protein
+P698_RS0117070,kept,,107.0,107,23.0,AzlD domain-containing protein
+P698_RS0117080,kept,,282.0,278,71.0,formate dehydrogenase accessory sulfurtransferase FdhD
+P698_RS0117095,kept,,300.0,300,14.0,formate dehydrogenase subunit beta
+P698_RS0117100,kept,,211.0,211,11.0,formate dehydrogenase cytochrome b556 subunit
+P698_RS0117125,kept,,313.0,313,17.0,fatty acid biosynthesis protein FabY
+P698_RS0117135,kept,,293.0,293,26.0,virulence factor BrkB family protein
+P698_RS0117140,kept,,199.0,199,41.0,glucose-1-phosphatase
+P698_RS0117165,kept,,607.0,607,20.0,ribosome-dependent GTPase TypA
+P698_RS0117170,kept,,469.0,469,11.0,glutamate--ammonia ligase
+P698_RS0117175,kept,,349.0,349,16.0,nitrogen regulation protein NR(II)
+P698_RS0117180,kept,,470.0,470,12.0,nitrogen regulation protein NR(I)
+P698_RS0117210,kept,,207.0,207,27.0,thiol:disulfide interchange protein DsbA
+P698_RS0117215,kept,,328.0,328,66.0,serine/threonine protein kinase
+P698_RS0117220,kept,,89.0,89,4.0,YihD family protein
+P698_RS0117230,kept,,167.0,167,64.0,molybdopterin-guanine dinucleotide biosynthesis protein MobB
+P698_RS0117300,kept,,387.0,387,53.0,alcohol dehydrogenase
+P698_RS0117305,kept,,299.0,299,33.0,AraC family transcriptional regulator
+P698_RS0117320,kept,,243.0,243,20.0,tol-pal system-associated acyl-CoA thioesterase
+P698_RS0117325,kept,,141.0,141,19.0,TonB system transport protein ExbD
+P698_RS0117330,kept,,157.0,149,60.0,hypothetical protein
+P698_RS0117335,kept,,134.0,134,37.0,hypothetical protein
+P698_RS0117620,kept,,181.0,181,39.0,menaquinone-dependent protoporphyrinogen IX dehydrogenase
+P698_RS0117625,kept,,483.0,483,16.0,Trk system potassium transporter TrkH
+P698_RS0117630,kept,,204.0,204,31.0,IMPACT family protein
+P698_RS0117635,kept,,443.0,443,46.0,Xaa-Pro dipeptidase
+P698_RS0117645,kept,,387.0,387,35.0,acetyl-CoA C-acyltransferase FadA
+P698_RS0117650,kept,,233.0,233,16.0,NAD(P)H-flavin reductase
+P698_RS0117670,kept,,256.0,256,29.0,Sec-independent protein translocase subunit TatC
+P698_RS0117675,kept,,180.0,180,36.0,Sec-independent protein translocase protein TatB
+P698_RS0117680,kept,,84.0,84,13.0,Sec-independent protein translocase subunit TatA
+P698_RS0117685,kept,,546.0,546,65.0,ubiquinone biosynthesis regulatory protein kinase UbiB
+P698_RS0117690,kept,,201.0,201,47.0,ubiquinone biosynthesis protein UbiJ
+P698_RS0117695,kept,,251.0,251,14.0,bifunctional demethylmenaquinone methyltransferase/2-methoxy-6-polyprenyl-1%2C4-benzoquinol methylase UbiE
+P698_RS0117700,kept,,485.0,485,87.0,DNA recombination protein RmuC
+P698_RS0117705,kept,,253.0,253,6.0,uridine phosphorylase
+P698_RS0117710,kept,,268.0,268,47.0,dienelactone hydrolase family protein
+P698_RS0117715,kept,,753.0,753,107.0,5-methyltetrahydropteroyltriglutamate--homocysteine S-methyltransferase
+P698_RS0117720,kept,,317.0,317,23.0,HTH-type transcriptional regulator MetR
+P698_RS0117725,kept,,266.0,266,33.0,sugar/pyridoxal phosphate phosphatase YigL
+P698_RS0117735,kept,,207.0,206,20.0,homoserine/homoserine lactone efflux protein
+P698_RS0117740,kept,,206.0,206,15.0,threonine export protein RhtC
+P698_RS0117745,kept,,609.0,609,41.0,ATP-dependent DNA helicase RecQ
+P698_RS0117750,kept,,289.0,289,38.0,phospholipase A
+P698_RS0117755,kept,,155.0,155,10.0,acyl-CoA thioesterase YigI
+P698_RS0117760,kept,,298.0,298,25.0,EamA family transporter RarD
+P698_RS0117775,kept,,238.0,238,45.0,5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase YigB
+P698_RS0117780,kept,,300.0,300,33.0,tyrosine recombinase XerC
+P698_RS0117785,kept,,235.0,235,30.0,DUF484 domain-containing protein
+P698_RS0117790,kept,,274.0,274,16.0,diaminopimelate epimerase
+P698_RS0117800,kept,,106.0,106,17.0,iron donor protein CyaY
+P698_RS0117825,kept,,399.0,399,54.0,protoheme IX biogenesis protein HemY
+P698_RS0117855,kept,,461.0,461,49.0,bifunctional threonine/serine APC transporter ThrP
+P698_RS0117860,kept,,246.0,246,46.0,lipopolysaccharide N-acetylmannosaminouronosyltransferase
+P698_RS0117870,kept,,360.0,359,102.0,TDP-N-acetylfucosamine:lipid II N-acetylfucosaminyltransferase
+P698_RS0117875,kept,,416.0,416,64.0,lipid III flippase WzxE
+P698_RS0117880,kept,,376.0,376,33.0,dTDP-4-amino-4%2C6-dideoxygalactose transaminase
+P698_RS0117910,kept,,419.0,419,2.0,transcription termination factor Rho
+P698_RS0117915,kept,,109.0,109,2.0,thioredoxin TrxA
+P698_RS0117925,kept,,494.0,494,70.0,guanosine-5'-triphosphate%2C3'-diphosphate diphosphatase
+P698_RS0117940,kept,,93.0,93,9.0,peptidylprolyl isomerase PpiC
+P698_RS0117950,kept,,296.0,296,25.0,HTH-type transcriptional activator IlvY
+P698_RS0117960,kept,,616.0,616,33.0,dihydroxy-acid dehydratase
+P698_RS0117965,kept,,309.0,309,19.0,branched-chain-amino-acid transaminase
+P698_RS0117970,kept,,87.0,87,6.0,acetolactate synthase 2 small subunit
+P698_RS0117975,kept,,548.0,548,82.0,acetolactate synthase 2 catalytic subunit
+P698_RS0117985,kept,,112.0,112,6.0,DUF413 domain-containing protein
+P698_RS0118015,kept,,196.0,196,23.0,mannitol operon repressor MtlR
+P698_RS0118020,kept,,387.0,382,47.0,mannitol-1-phosphate 5-dehydrogenase
+P698_RS0118025,kept,,635.0,635,39.0,PTS mannitol transporter subunit IICBA
+P698_RS0118040,kept,,202.0,202,40.0,glutathione S-transferase
+P698_RS0118755,kept,,111.0,111,2.0,universal stress protein UspB
+P698_RS0118760,kept,,145.0,145,2.0,universal stress protein UspA
+P698_RS0118775,kept,,280.0,280,24.0,23S rRNA (adenine(2030)-N(6))-methyltransferase RlmJ
+P698_RS0118785,kept,,549.0,549,52.0,alpha%2Calpha-trehalase
+P698_RS0118815,kept,,299.0,299,64.0,LysR family transcriptional regulator
+P698_RS0118835,kept,,257.0,257,35.0,cyclic-guanylate-specific phosphodiesterase
+P698_RS0118845,kept,,497.0,497,76.0,M16 family metallopeptidase
+P698_RS0118855,kept,,668.0,668,136.0,biofilm formation regulator HmsP
+P698_RS0118915,kept,,342.0,342,100.0,UDP-N-acetylmuramate dehydrogenase
+P698_RS0118935,kept,,465.0,465,37.0,galactose/proton symporter
+P698_RS0118940,kept,,165.0,165,24.0,SprT family zinc-dependent metalloprotease
+P698_RS0118945,kept,,235.0,235,39.0,deoxyribonuclease I
+P698_RS0118950,kept,,243.0,243,36.0,16S rRNA (uracil(1498)-N(3))-methyltransferase
+P698_RS0118955,kept,,315.0,315,25.0,glutathione synthase
+P698_RS0118960,kept,,186.0,186,19.0,YqgE/AlgH family protein
+P698_RS0118965,kept,,138.0,138,14.0,Holliday junction resolvase RuvX
+P698_RS0118980,kept,,188.0,188,24.0,YggT family protein
+P698_RS0118985,kept,,98.0,95,12.0,DUF167 family protein YggU
+P698_RS0118990,kept,,197.0,197,32.0,XTP/dITP diphosphatase
+P698_RS0119005,kept,,238.0,238,31.0,DUF2884 domain-containing protein
+P698_RS0119010,kept,,108.0,108,10.0,YggL family protein
+P698_RS0119025,kept,,90.0,90,3.0,oxidative damage protection protein
+P698_RS0119030,kept,,358.0,358,24.0,membrane-bound lytic murein transglycosylase MltC
+P698_RS0119115,kept,,338.0,338,65.0,Mal regulon transcriptional regulator MalI
+P698_RS0119125,kept,,70.0,70,11.0,ribosome-associated protein YbcJ
+P698_RS0119130,kept,,288.0,288,11.0,bifunctional methylenetetrahydrofolate dehydrogenase/methenyltetrahydrofolate cyclohydrolase FolD
+P698_RS0119325,kept,,529.0,529,42.0,bifunctional phosphoribosylaminoimidazolecarboxamide formyltransferase/IMP cyclohydrolase
+P698_RS0119330,kept,,430.0,430,51.0,phosphoribosylamine--glycine ligase
+P698_RS0119335,kept,,230.0,230,51.0,DUF1481 domain-containing protein
+P698_RS0119345,kept,,196.0,196,16.0,YjaG family protein
+P698_RS0119355,kept,,354.0,354,31.0,uroporphyrinogen decarboxylase
+P698_RS0119365,kept,,165.0,165,30.0,Rsd/AlgQ family anti-sigma factor
+P698_RS0119380,kept,,251.0,251,63.0,thiazole biosynthesis adenylyltransferase ThiF
+P698_RS0119385,kept,,66.0,66,17.0,sulfur carrier protein ThiS
+P698_RS0119395,kept,,377.0,377,78.0,2-iminoacetate synthase ThiH
+P698_RS0119405,kept,,102.0,102,6.0,PTS sugar transporter subunit IIB
+P698_RS0119410,kept,,105.0,105,10.0,PTS lactose/cellobiose transporter subunit IIA
+P698_RS0119415,kept,,1407.0,1407,23.0,DNA-directed RNA polymerase subunit beta'
+P698_RS0119430,kept,,165.0,165,5.0,50S ribosomal protein L10
+P698_RS0119435,kept,,234.0,234,3.0,50S ribosomal protein L1
+P698_RS0119440,kept,,142.0,142,2.0,50S ribosomal protein L11
+P698_RS0119445,kept,,181.0,181,3.0,transcription termination/antitermination protein NusG
+P698_RS0119450,kept,,127.0,127,5.0,preprotein translocase subunit SecE
+P698_RS0119485,kept,,157.0,157,46.0,DNA gyrase inhibitor SbmC
+P698_RS0119490,kept,,352.0,352,58.0,FUSC family protein
+P698_RS0119495,kept,,111.0,111,4.0,DUF496 family protein
+P698_RS0119585,kept,,316.0,316,41.0,HTH-type transcriptional regulator Cbl
+P698_RS0119900,kept,,299.0,299,8.0,ATP phosphoribosyltransferase
+P698_RS0119970,kept,,464.0,464,44.0,undecaprenyl-phosphate glucose phosphotransferase
+P698_RS0119975,kept,,492.0,492,82.0,colanic acid undecaprenyl disphosphate flippase WzxC
+P698_RS0119985,kept,,406.0,406,72.0,colanic acid biosynthesis glycosyltransferase WcaL
+P698_RS0120970,kept,,404.0,404,79.0,MFS transporter
+P698_RS0120985,kept,,242.0,242,82.0,phosphatase PAP2 family protein
+P698_RS0121005,kept,,208.0,208,38.0,glutathione S-transferase family protein
+P698_RS0121015,kept,,127.0,127,29.0,biofilm formation regulator BssR
+P698_RS0121030,kept,,306.0,306,37.0,glutathione ABC transporter permease GsiC
+P698_RS0121060,kept,,220.0,220,34.0,fructose-6-phosphate aldolase
+P698_RS0121065,kept,,299.0,299,89.0,glycyl-radical enzyme activating protein
+P698_RS0121105,kept,,306.0,306,21.0,L%2CD-transpeptidase
+P698_RS0121115,kept,,238.0,238,37.0,GntR family transcriptional regulator
+P698_RS0121120,kept,,440.0,440,66.0,PTS sugar transporter subunit IIC
+P698_RS0121150,kept,,527.0,527,108.0,phosphoethanolamine transferase
+P698_RS0121155,kept,,172.0,172,13.0,outer membrane protein OmpX
+P698_RS0121165,kept,,167.0,167,10.0,DNA starvation/stationary phase protection protein Dps
+P698_RS0121175,kept,,219.0,219,6.0,glutamine ABC transporter permease GlnP
+P698_RS0121180,kept,,254.0,240,23.0,glutamine ABC transporter ATP-binding protein GlnQ
+P698_RS0121205,kept,,86.0,86,13.0,DUF1471 family protein YbiJ
+P698_RS0121305,kept,,81.0,81,17.0,molybdopterin synthase sulfur carrier subunit
+P698_RS0121345,kept,,251.0,251,91.0,malonyl-ACP O-methyltransferase BioC
+P698_RS0121350,kept,,385.0,385,142.0,8-amino-7-oxononanoate synthase
+P698_RS0121380,kept,,244.0,244,49.0,histidine utilization repressor
+P698_RS0121385,kept,,312.0,311,115.0,formimidoylglutamase
+P698_RS0121390,kept,,417.0,406,134.0,imidazolonepropionase
+P698_RS0121405,kept,,331.0,331,46.0,6-phosphogluconolactonase
+P698_RS0121415,kept,,352.0,352,54.0,molybdenum ABC transporter ATP-binding protein ModC
+P698_RS0121435,kept,,262.0,262,81.0,molybdenum-dependent transcriptional regulator
+P698_RS0121445,kept,,338.0,338,30.0,UDP-glucose 4-epimerase GalE
+P698_RS0121455,kept,,382.0,382,54.0,galactokinase
+P698_RS0121470,kept,,350.0,350,34.0,3-deoxy-7-phosphoheptulonate synthase AroG
+P698_RS0121485,kept,,347.0,347,61.0,quinolinate synthase NadA
+P698_RS0121505,kept,,173.0,173,2.0,peptidoglycan-associated lipoprotein Pal
+P698_RS0121510,kept,,430.0,430,57.0,Tol-Pal system beta propeller repeat protein TolB
+P698_RS0121520,kept,,142.0,142,4.0,colicin uptake protein TolR
+P698_RS0121525,kept,,230.0,230,4.0,Tol-Pal system protein TolQ
+P698_RS0121530,kept,,134.0,134,8.0,tol-pal system-associated acyl-CoA thioesterase
+P698_RS0121600,kept,,388.0,388,5.0,ADP-forming succinate--CoA ligase subunit beta
+P698_RS0121615,kept,,238.0,238,7.0,succinate dehydrogenase iron-sulfur subunit SdhB
+P698_RS0121620,kept,,588.0,588,18.0,succinate dehydrogenase flavoprotein subunit
+P698_RS0121625,kept,,115.0,115,8.0,succinate dehydrogenase membrane anchor subunit
+P698_RS0121630,kept,,134.0,134,7.0,succinate dehydrogenase cytochrome b556 subunit
+P698_RS0121635,kept,,427.0,427,13.0,citrate synthase
+P698_RS0121645,kept,,248.0,245,83.0,5-oxoprolinase subunit PxpA
+P698_RS0121660,kept,,247.0,247,20.0,type 2 GTP cyclohydrolase I
+P698_RS0121665,kept,,470.0,470,169.0,deoxyribodipyrimidine photo-lyase
+P698_RS0121675,kept,,68.0,68,3.0,YbfA family protein
+P698_RS0121685,kept,,559.0,559,129.0,potassium-transporting ATPase subunit KdpA
+P698_RS0121690,kept,,682.0,682,63.0,potassium-transporting ATPase subunit KdpB
+P698_RS0121700,kept,,895.0,895,113.0,two-component system sensor histidine kinase KdpD
+P698_RS0121715,kept,,437.0,437,34.0,putrescine-ornithine antiporter
+P698_RS0121735,kept,,95.0,95,9.0,LexA regulated protein
+P698_RS0121745,kept,,148.0,148,5.0,ferric iron uptake transcriptional regulator
+P698_RS0121770,kept,,266.0,266,11.0,glucosamine-6-phosphate deaminase
+P698_RS0121780,kept,,406.0,406,19.0,DNA-binding transcriptional regulator NagC
+P698_RS0121785,kept,,250.0,250,18.0,ribonucleotide monophosphatase NagD
+P698_RS0121840,kept,,391.0,391,98.0,3-demethoxyubiquinol 3-hydroxylase
+P698_RS0121845,kept,,474.0,474,28.0,tRNA (N6-isopentenyl adenosine(37)-C2)-methylthiotransferase MiaB
+P698_RS0121855,kept,,155.0,155,12.0,rRNA maturation RNase YbeY
+P698_RS0121860,kept,,292.0,292,13.0,CNNM family magnesium/cobalt transport protein CorC
+P698_RS0121870,kept,,301.0,301,11.0,amino acid ABC transporter substrate-binding protein
+P698_RS0121875,kept,,246.0,246,15.0,glutamate/aspartate ABC transporter permease GltJ
+P698_RS0121885,kept,,241.0,241,12.0,amino acid ABC transporter ATP-binding protein
+P698_RS0121905,kept,,189.0,189,58.0,LPS assembly lipoprotein LptE
+P698_RS0121930,kept,,633.0,633,35.0,peptidoglycan DD-transpeptidase MrdA
+P698_RS0121935,kept,,370.0,370,9.0,peptidoglycan glycosyltransferase MrdB
+P698_RS0121945,kept,,403.0,403,16.0,D-alanyl-D-alanine carboxypeptidase DacA
+P698_RS0121950,kept,,87.0,87,2.0,DUF493 family protein YbeD
+P698_RS0121955,kept,,213.0,213,36.0,lipoyl(octanoyl) transferase LipB
+P698_RS0121965,kept,,321.0,321,9.0,lipoyl synthase
+P698_RS0121970,kept,,67.0,67,7.0,twin-arginine translocase subunit TatE
+P698_RS0121980,kept,,127.0,127,21.0,fluoride efflux transporter CrcB
+P698_RS0122000,kept,,455.0,455,41.0,anaerobic C4-dicarboxylate transporter DcuC
+P698_RS0122015,kept,,136.0,136,16.0,nucleoside diphosphate kinase regulator
+P698_RS0122025,kept,,142.0,142,13.0,universal stress protein UspG
+P698_RS0122035,kept,,187.0,187,6.0,alkyl hydroperoxide reductase subunit C
+P698_RS0122065,kept,,229.0,229,36.0,acireductone synthase
+P698_RS0122080,kept,,338.0,338,86.0,S-methyl-5-thioribose-1-phosphate isomerase
+P698_RS0122100,kept,,331.0,331,43.0,ABC transporter permease
+P698_RS0122110,kept,,362.0,362,114.0,oxidoreductase
+P698_RS0122115,kept,,247.0,247,46.0,SDR family NAD(P)-dependent oxidoreductase
+P698_RS0122130,kept,,65.0,65,12.0,YbdD/YjiX family protein
+P698_RS0122135,kept,,701.0,701,50.0,pyruvate/proton symporter CstA
+P698_RS0122145,kept,,251.0,250,72.0,2%2C3-dihydro-2%2C3-dihydroxybenzoate dehydrogenase EntA
+P698_RS0122150,kept,,284.0,284,51.0,isochorismatase
+P698_RS0122165,kept,,319.0,319,86.0,Fe2+-enterobactin ABC transporter substrate-binding protein
+P698_RS0122185,kept,,266.0,266,54.0,iron-enterobactin ABC transporter ATP-binding protein
+P698_RS0122195,kept,,70.0,70,31.0,MbtH family protein
+P698_RS0122225,kept,,490.0,490,84.0,betaine-aldehyde dehydrogenase
+P698_RS0122230,kept,,559.0,554,72.0,choline dehydrogenase
+P698_RS0122250,kept,,157.0,157,23.0,cold-shock protein
+P698_RS0122255,kept,,256.0,256,25.0,(S)-acetoin forming diacetyl reductase
+P698_RS0122265,kept,,259.0,259,29.0,acetolactate decarboxylase
+P698_RS0122410,kept,,289.0,289,37.0,helix-turn-helix transcriptional regulator
+P698_RS0122665,kept,,182.0,182,13.0,CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase
+P698_RS0122670,kept,,610.0,610,41.0,excinuclease ABC subunit UvrC
+P698_RS0122675,kept,,218.0,218,17.0,UvrY/SirA/GacA family response regulator transcription factor
+P698_RS0122680,kept,,74.0,74,8.0,DUF2594 family protein
+P698_RS0122685,kept,,240.0,240,68.0,transcriptional regulator SdiA
+P698_RS0122690,kept,,250.0,250,31.0,L-cystine ABC transporter ATP-binding protein TcyN
+P698_RS0122695,kept,,222.0,222,9.0,cystine ABC transporter permease
+P698_RS0122705,kept,,266.0,266,29.0,cystine ABC transporter substrate-binding protein
+P698_RS0122710,kept,,183.0,183,19.0,flagella biosynthesis regulatory protein FliZ
+P698_RS0122715,kept,,239.0,239,8.0,RNA polymerase sigma factor FliA
+P698_RS0122775,kept,,495.0,495,66.0,alpha-amylase
+P698_RS0122810,kept,,147.0,147,9.0,flagellar export protein FliJ
+P698_RS0122820,kept,,156.0,156,16.0,flagellar basal body-associated protein FliL
+P698_RS0122825,kept,,364.0,334,28.0,flagellar motor switch protein FliM
+P698_RS0122830,kept,,137.0,137,8.0,flagellar motor switch protein FliN
+P698_RS0122835,kept,,124.0,124,38.0,flagellar biosynthetic protein FliO
+P698_RS0122840,kept,,269.0,245,48.0,flagellar type III secretion system pore protein FliP
+P698_RS0122845,kept,,89.0,89,2.0,flagellar biosynthesis protein FliQ
+P698_RS0122855,kept,,207.0,207,8.0,transcriptional regulator RcsA
+P698_RS0122860,kept,,62.0,62,4.0,protein DsrB
+P698_RS0122865,kept,,75.0,75,12.0,YodD family peroxide/acid resistance protein
+P698_RS0122880,kept,,60.0,60,16.0,YodC family protein
+P698_RS0122905,kept,,233.0,233,100.0,phosphohydrolase
+P698_RS0122970,kept,,265.0,265,47.0,DgsA anti-repressor MtfA
+P698_RS0122990,kept,,580.0,580,181.0,IucA/IucC family protein
+P698_RS0123000,kept,,729.0,729,66.0,TonB-dependent siderophore receptor
+P698_RS23125,kept,,50.0,50,10.0,glucose uptake inhibitor SgrT
+P698_RS23320,dropped,too short after trimming,,46,,
+P698_RS23475,kept,,179.0,179,31.0,tRNA adenosine(34) deaminase TadA
+P698_RS23560,kept,,55.0,55,5.0,ribosome modulation factor
+P698_RS23805,kept,,299.0,299,34.0,carboxylate/amino acid/amine transporter
+P698_RS24070,dropped,too short after trimming,,42,,
+P698_RS24365,dropped,too short after trimming,,34,,
+P698_RS24635,dropped,too short after trimming,,43,,
+P698_RS24790,dropped,only 0/148 translatable,,0,,
+P698_RS24800,kept,,85.0,85,1.0,membrane protein insertion efficiency factor YidD
+P698_RS24955,dropped,too short after trimming,,32,,
+P698_RS25175,dropped,only 0/148 translatable,,0,,
+P698_RS25280,dropped,too short after trimming,,37,,
+P698_RS25390,dropped,too short after trimming,,34,,
+P698_RS25475,dropped,too short after trimming,,46,,
+P698_RS25490,dropped,too short after trimming,,35,,
+P698_RS25510,dropped,only 0/148 translatable,,0,,
+P698_RS25530,dropped,only 0/148 translatable,,0,,
+P698_RS25560,dropped,only 0/148 translatable,,0,,
+P698_RS25565,kept,,196.0,196,2.0,DnaA initiator-associating protein DiaA
+P698_RS25580,dropped,too short after trimming,,32,,
+P698_RS25630,dropped,only 0/148 translatable,,0,,
+P698_RS25750,kept,,55.0,55,18.0,hypothetical protein
+P698_RS26050,dropped,only 0/148 translatable,,0,,
+SD66_RS05915,kept,,695.0,692,113.0,4-alpha-glucanotransferase
+SD66_RS11500,kept,,352.0,350,58.0,A/G-specific adenine glycosylase
+YA49_RS04365,kept,,665.0,657,111.0,glycogen debranching protein GlgX
+YA49_RS07105,kept,,322.0,321,29.0,TerC family protein
+YA49_RS08280,kept,,303.0,301,52.0,fructokinase

@@ -1,0 +1,19 @@
+requested_species	accession	assembly_name	organism_name	refseq_category	assembly_level	is_type	role	ncbi_datasets_command
+Enterobacter cloacae	GCF_905331265.2	AI2999v1_cpp	Enterobacter cloacae	reference genome	Complete Genome	False	Enterobacter reference	datasets download genome accession GCF_905331265.2 --include genome
+Enterobacter cloacae subsp. cloacae	GCA_047119245.1	Ecl_13047_lr_galaxy	Enterobacter cloacae subsp. cloacae		Complete Genome	False	Enterobacter reference	datasets download genome accession GCA_047119245.1 --include genome
+Enterobacter cloacae subsp. dissolvens	GCA_043972705.1	ASM4397270v1	Enterobacter cloacae subsp. dissolvens		Complete Genome	False	Enterobacter reference	datasets download genome accession GCA_043972705.1 --include genome
+Enterobacter hormaechei	GCF_019048245.1	ASM1904824v1	Enterobacter hormaechei	reference genome	Complete Genome	True	Enterobacter reference	datasets download genome accession GCF_019048245.1 --include genome
+Enterobacter asburiae	GCF_007035805.1	ASM703580v1	Enterobacter asburiae	reference genome	Complete Genome	True	Enterobacter reference	datasets download genome accession GCF_007035805.1 --include genome
+Enterobacter kobei	GCF_023023125.1	ASM2302312v1	Enterobacter kobei	reference genome	Complete Genome	True	Enterobacter reference	datasets download genome accession GCF_023023125.1 --include genome
+Enterobacter ludwigii	GCF_001750725.1	ASM175072v1	Enterobacter ludwigii	reference genome	Complete Genome	True	Enterobacter reference	datasets download genome accession GCF_001750725.1 --include genome
+Enterobacter mori	GCF_022014715.1	ASM2201471v1	Enterobacter mori	reference genome	Complete Genome	True	Enterobacter reference	datasets download genome accession GCF_022014715.1 --include genome
+Enterobacter roggenkampii	GCF_001729805.1	ASM172980v1	Enterobacter roggenkampii	reference genome	Complete Genome	True	Enterobacter reference	datasets download genome accession GCF_001729805.1 --include genome
+Enterobacter bugandensis	GCF_900324475.1	EB-247	Enterobacter bugandensis	reference genome	Complete Genome	False	Enterobacter reference	datasets download genome accession GCF_900324475.1 --include genome
+Enterobacter cancerogenus	GCF_019047785.1	ASM1904778v1	Enterobacter cancerogenus	reference genome	Complete Genome	True	Enterobacter reference	datasets download genome accession GCF_019047785.1 --include genome
+Enterobacter quasiroggenkampii	GCF_043972695.1	ASM4397269v1	Enterobacter quasiroggenkampii	reference genome	Complete Genome	True	Enterobacter reference	datasets download genome accession GCF_043972695.1 --include genome
+Enterobacter quasihormaechei	GCF_004331385.1	ASM433138v1	Enterobacter quasihormaechei	reference genome	Contig	True	Enterobacter reference	datasets download genome accession GCF_004331385.1 --include genome
+Enterobacter sichuanensis	GCF_009036245.1	ASM903624v1	Enterobacter sichuanensis	reference genome	Complete Genome	True	Enterobacter reference	datasets download genome accession GCF_009036245.1 --include genome
+Enterobacter chuandaensis	GCF_039718975.1	ASM3971897v1	Enterobacter chuandaensis	reference genome	Complete Genome	True	Enterobacter reference	datasets download genome accession GCF_039718975.1 --include genome
+Enterobacter huaxiensis	GCF_003594935.2	ASM359493v2	Enterobacter huaxiensis	reference genome	Complete Genome	True	Enterobacter reference	datasets download genome accession GCF_003594935.2 --include genome
+Klebsiella pneumoniae	GCF_000240185.1	ASM24018v2	Klebsiella pneumoniae subsp. pneumoniae HS11286	reference genome	Complete Genome	True	outgroup	datasets download genome accession GCF_000240185.1 --include genome
+Escherichia coli	GCF_000005845.2	ASM584v2	Escherichia coli str. K-12 substr. MG1655	reference genome	Complete Genome	True	outgroup	datasets download genome accession GCF_000005845.2 --include genome

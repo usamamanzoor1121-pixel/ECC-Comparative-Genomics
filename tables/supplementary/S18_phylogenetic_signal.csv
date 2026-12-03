@@ -1,0 +1,70 @@
+n_present,note,scheme,gene,fitch_min_changes,fitch_null_mean,fitch_null_sd,fitch_p_clustered,n_permutations,fritz_purvis_D,D_interpretation,n_simulations_per_D_reference
+148,invariant; signal undefined,A_single_cluster,Ribonuclease_E,,,,,,,,
+148,invariant; signal undefined,A_single_cluster,CTP_Synthase,,,,,,,,
+148,invariant; signal undefined,A_single_cluster,Beta_N_acetylhexosaminidase,,,,,,,,
+148,invariant; signal undefined,A_single_cluster,TrmG_Methyltransferase,,,,,,,,
+148,invariant; signal undefined,A_single_cluster,PFL_Activating_Protein,,,,,,,,
+147,,A_single_cluster,FlhC_Flagellar_Regulator,1.0,1.0,0.0,1.0,1000.0,-0.3769,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+91,,A_single_cluster,Hemagglutinin,21.0,45.26,2.86,0.0,1000.0,-0.0415,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+4,,A_single_cluster,CDI_Toxin,4.0,3.98,0.15,1.0,1000.0,0.7676,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+146,,A_single_cluster,SrfA_family,2.0,2.0,0.07,1.0,1000.0,1.0592,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+0,invariant; signal undefined,A_single_cluster,SrfB_Virulence,,,,,,,,
+146,,A_single_cluster,SrfC_Virulence,2.0,2.0,0.07,1.0,1000.0,1.0592,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+140,,A_single_cluster,T6SS_TssG,6.0,7.84,0.4,0.013,1000.0,0.3201,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+147,,A_single_cluster,Enterobactin_EntC,1.0,1.0,0.0,1.0,1000.0,1.19,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+148,invariant; signal undefined,A_single_cluster,AmpC_intrinsic,,,,,,,,
+6,,A_single_cluster,AmpC_acquired_ESBL,6.0,5.92,0.27,1.0,1000.0,0.9906,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+102,,A_single_cluster,Flagellin_structural,11.0,39.15,2.32,0.0,1000.0,-0.4454,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+148,invariant; signal undefined,A_single_cluster,Fimbrial_FimA,,,,,,,,
+148,invariant; signal undefined,B_curated_family,Ribonuclease_E,,,,,,,,
+148,invariant; signal undefined,B_curated_family,CTP_Synthase,,,,,,,,
+147,,B_curated_family,Beta_N_acetylhexosaminidase,1.0,1.0,0.0,1.0,1000.0,-0.3769,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+148,invariant; signal undefined,B_curated_family,TrmG_Methyltransferase,,,,,,,,
+148,invariant; signal undefined,B_curated_family,PFL_Activating_Protein,,,,,,,,
+147,,B_curated_family,FlhC_Flagellar_Regulator,1.0,1.0,0.0,1.0,1000.0,-0.3769,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+148,invariant; signal undefined,B_curated_family,Fimbrial_FimA,,,,,,,,
+147,,B_curated_family,Enterobactin_EntC,1.0,1.0,0.0,1.0,1000.0,1.19,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+148,invariant; signal undefined,B_curated_family,AmpC_chromosomal,,,,,,,,
+4,,B_curated_family,AmpC_acquired,4.0,3.97,0.17,1.0,1000.0,1.0842,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+102,,B_curated_family,Flagellin_structural,11.0,39.15,2.32,0.0,1000.0,-0.4454,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+140,,B_curated_family,T6SS_core,6.0,7.84,0.4,0.013,1000.0,0.3201,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+140,,B_curated_family,T6SS_TssG,6.0,7.84,0.4,0.013,1000.0,0.3201,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+1,,B_curated_family,CDI_effector,1.0,1.0,0.0,1.0,1000.0,-0.3125,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+75,,B_curated_family,CDI_immunity,24.0,49.63,3.29,0.0,1000.0,-0.023,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+75,,B_curated_family,CDI_system_any,24.0,49.63,3.29,0.0,1000.0,-0.023,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+1,,B_curated_family,CdiA_toxin_named,1.0,1.0,0.0,1.0,1000.0,-0.3125,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+86,,B_curated_family,Hemagglutinin_TPS,19.0,47.25,3.08,0.0,1000.0,-0.1967,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+146,,B_curated_family,SrfA_family,2.0,2.0,0.07,1.0,1000.0,1.0592,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+143,,B_curated_family,SrfB_Virulence,5.0,4.96,0.2,1.0,1000.0,0.9335,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+146,,B_curated_family,SrfC_Virulence,2.0,2.0,0.07,1.0,1000.0,1.0592,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+148,invariant; signal undefined,D_function_closure,Ribonuclease_E,,,,,,,,
+148,invariant; signal undefined,D_function_closure,CTP_Synthase,,,,,,,,
+148,invariant; signal undefined,D_function_closure,Beta_N_acetylhexosaminidase,,,,,,,,
+148,invariant; signal undefined,D_function_closure,TrmG_Methyltransferase,,,,,,,,
+148,invariant; signal undefined,D_function_closure,PFL_Activating_Protein,,,,,,,,
+147,,D_function_closure,FlhC_Flagellar_Regulator,1.0,1.0,0.0,1.0,1000.0,-0.3769,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+148,invariant; signal undefined,D_function_closure,Fimbrial_FimA,,,,,,,,
+147,,D_function_closure,Enterobactin_EntC,1.0,1.0,0.0,1.0,1000.0,1.19,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+148,invariant; signal undefined,D_function_closure,AmpC_chromosomal,,,,,,,,
+6,,D_function_closure,AmpC_acquired,6.0,5.92,0.27,1.0,1000.0,0.9906,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+148,invariant; signal undefined,D_function_closure,Flagellin_structural,,,,,,,,
+148,invariant; signal undefined,D_function_closure,T6SS_core,,,,,,,,
+142,,D_function_closure,T6SS_TssG,4.0,5.92,0.29,0.005,1000.0,0.2546,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+117,,D_function_closure,CDI_effector,21.0,28.34,1.51,0.0,1000.0,0.4621,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+104,,D_function_closure,CDI_immunity,20.0,38.03,2.15,0.0,1000.0,0.1074,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+132,,D_function_closure,CDI_system_any,13.0,15.35,0.76,0.02,1000.0,0.4195,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+1,,D_function_closure,CdiA_toxin_named,1.0,1.0,0.0,1.0,1000.0,-0.3125,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+126,,D_function_closure,Hemagglutinin_TPS,13.0,20.76,1.07,0.0,1000.0,0.1998,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+146,,D_function_closure,SrfA_family,2.0,2.0,0.07,1.0,1000.0,1.0592,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+144,,D_function_closure,SrfB_Virulence,4.0,3.98,0.15,1.0,1000.0,0.8581,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+146,,D_function_closure,SrfC_Virulence,2.0,2.0,0.07,1.0,1000.0,1.0592,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+148,invariant; signal undefined,E_protein_domain,Flagellin_domain,,,,,,,,
+119,,E_protein_domain,TPS_domain,17.0,26.8,1.38,0.0,1000.0,0.2608,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+109,,E_protein_domain,Haemagglutinin_repeat_domain,23.0,34.52,1.9,0.0,1000.0,0.3295,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+120,,E_protein_domain,TPS_or_haemagglutinin_repeat,17.0,25.97,1.35,0.0,1000.0,0.3008,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+0,invariant; signal undefined,E_protein_domain,CdiA_CT_domain,,,,,,,,
+142,,E_protein_domain,TssG_domain,4.0,5.92,0.29,0.005,1000.0,0.2546,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+144,,E_protein_domain,SrfB_domain,4.0,3.98,0.15,1.0,1000.0,0.8581,"0 = Brownian threshold model, 1 = random with respect to the phylogeny; <0 = more clustered than Brownian",500.0
+0,invariant; signal undefined,E_protein_domain,SrfA_domain,,,,,,,,
+148,invariant; signal undefined,E_protein_domain,Beta_lactamase_domain,,,,,,,,
+148,invariant; signal undefined,E_protein_domain,Fimbrial_domain,,,,,,,,

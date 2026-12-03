@@ -1,0 +1,206 @@
+{
+  "pfam_profiles": [
+    "PF00144",
+    "PF00419",
+    "PF00669",
+    "PF00700",
+    "PF04830",
+    "PF05594",
+    "PF05860",
+    "PF06321",
+    "PF06996",
+    "PF07520",
+    "PF12545",
+    "PF13332",
+    "PF18451",
+    "PF24296"
+  ],
+  "thresholds": {
+    "full_evalue": 1e-05,
+    "best_domain_evalue": 1e-05
+  },
+  "proteome_coverage": {
+    "genomes_with_a_proteome_file": 148,
+    "median_frac_pangenome_proteins_found": 0.98155,
+    "min_frac_pangenome_proteins_found": 0.8979,
+    "genomes_below_90pct_coverage": 1
+  },
+  "domain_group_prevalence": {
+    "Flagellin_domain": {
+      "pfam_accessions": [
+        "PF00669",
+        "PF00700"
+      ],
+      "n_genomes": 148,
+      "prevalence_pct": 100.0,
+      "n_proteins": 717,
+      "n_families": 40,
+      "median_copies_per_carrier": 6.0,
+      "top_products": {
+        "flagellar hook-associated protein FlgL": 220,
+        "flagellin N-terminal helical domain-containing protein": 195,
+        "flagellin FliC": 70,
+        "FliC/FljB family flagellin": 24,
+        "flagellin": 21
+      }
+    },
+    "TPS_domain": {
+      "pfam_accessions": [
+        "PF05860"
+      ],
+      "n_genomes": 119,
+      "prevalence_pct": 80.41,
+      "n_proteins": 194,
+      "n_families": 6,
+      "median_copies_per_carrier": 2.0,
+      "top_products": {
+        "two-partner secretion domain-containing protein": 86,
+        "hemagglutinin repeat-containing protein": 65,
+        "contact-dependent inhibition effector 16S rRNA endonuclease": 28,
+        "contact-dependent inhibition toxin CdiA": 1,
+        "filamentous hemagglutinin N-terminal domain-containing protein": 1,
+        "hypothetical protein": 1
+      }
+    },
+    "Haemagglutinin_repeat_domain": {
+      "pfam_accessions": [
+        "PF05594",
+        "PF13332",
+        "PF04830"
+      ],
+      "n_genomes": 109,
+      "prevalence_pct": 73.65,
+      "n_proteins": 129,
+      "n_families": 6,
+      "median_copies_per_carrier": 1.0,
+      "top_products": {
+        "hemagglutinin repeat-containing protein": 76,
+        "contact-dependent inhibition effector 16S rRNA endonuclease": 28,
+        "two-partner secretion domain-containing protein": 12,
+        "contact-dependent inhibition toxin CdiA": 1,
+        "filamentous hemagglutinin N-terminal domain-containing protein": 1
+      }
+    },
+    "TPS_or_haemagglutinin_repeat": {
+      "pfam_accessions": [
+        "PF05860",
+        "PF05594",
+        "PF13332",
+        "PF04830"
+      ],
+      "n_genomes": 120,
+      "prevalence_pct": 81.08,
+      "n_proteins": 323,
+      "n_families": 7,
+      "median_copies_per_carrier": 3.0,
+      "top_products": {
+        "hemagglutinin repeat-containing protein": 141,
+        "two-partner secretion domain-containing protein": 98,
+        "contact-dependent inhibition effector 16S rRNA endonuclease": 56,
+        "contact-dependent inhibition toxin CdiA": 2,
+        "filamentous hemagglutinin N-terminal domain-containing protein": 2,
+        "hypothetical protein": 1
+      }
+    },
+    "CdiA_CT_domain": {
+      "pfam_accessions": [
+        "PF18451"
+      ],
+      "n_genomes": 0,
+      "prevalence_pct": 0.0,
+      "n_proteins": 0,
+      "n_families": 0,
+      "median_copies_per_carrier": 0.0,
+      "top_products": {}
+    },
+    "TssG_domain": {
+      "pfam_accessions": [
+        "PF06996"
+      ],
+      "n_genomes": 142,
+      "prevalence_pct": 95.95,
+      "n_proteins": 267,
+      "n_families": 12,
+      "median_copies_per_carrier": 2.0,
+      "top_products": {
+        "type VI secretion system baseplate subunit TssG": 267
+      }
+    },
+    "SrfB_domain": {
+      "pfam_accessions": [
+        "PF07520"
+      ],
+      "n_genomes": 144,
+      "prevalence_pct": 97.3,
+      "n_proteins": 144,
+      "n_families": 2,
+      "median_copies_per_carrier": 1.0,
+      "top_products": {
+        "virulence factor SrfB": 144
+      }
+    },
+    "SrfA_domain": {
+      "pfam_accessions": [
+        "PF24296"
+      ],
+      "n_genomes": 0,
+      "prevalence_pct": 0.0,
+      "n_proteins": 0,
+      "n_families": 0,
+      "median_copies_per_carrier": 0.0,
+      "top_products": {}
+    },
+    "Beta_lactamase_domain": {
+      "pfam_accessions": [
+        "PF00144"
+      ],
+      "n_genomes": 148,
+      "prevalence_pct": 100.0,
+      "n_proteins": 537,
+      "n_families": 19,
+      "median_copies_per_carrier": 3.0,
+      "top_products": {
+        "D-alanyl-D-alanine-carboxypeptidase/endopeptidase AmpH": 150,
+        "serine hydrolase domain-containing protein": 133,
+        "CMH family class C beta-lactamase": 56,
+        "broad-spectrum class A beta-lactamase TEM-1": 33,
+        "extended-spectrum class A beta-lactamase CTX-M-15": 17,
+        "class C beta-lactamase CMH-4": 16,
+        "ACT family cephalosporin-hydrolyzing class C beta-lactamase": 11,
+        "class C beta-lactamase CMH-24": 10
+      }
+    },
+    "Fimbrial_domain": {
+      "pfam_accessions": [
+        "PF00419",
+        "PF06321"
+      ],
+      "n_genomes": 148,
+      "prevalence_pct": 100.0,
+      "n_proteins": 3674,
+      "n_families": 185,
+      "median_copies_per_carrier": 24.0,
+      "top_products": {
+        "fimbrial protein": 2529,
+        "fimbrial-like protein": 208,
+        "type 1 fimbrial major subunit FimA": 148,
+        "type 1 fimbria D-mannose specific adhesin FimH": 146,
+        "fimbria assembly protein": 134,
+        "fimbrial protein StkG": 129,
+        "spore coat protein U domain-containing protein": 80,
+        "type 1 fimbrial protein subunit FimI": 58
+      }
+    }
+  },
+  "per_pfam_genome_counts": {
+    "PF00144": 148,
+    "PF00419": 148,
+    "PF00669": 146,
+    "PF00700": 146,
+    "PF05594": 13,
+    "PF05860": 119,
+    "PF06996": 142,
+    "PF07520": 144,
+    "PF13332": 106
+  }
+}

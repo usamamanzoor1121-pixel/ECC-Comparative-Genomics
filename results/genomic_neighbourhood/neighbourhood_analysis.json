@@ -1,0 +1,366 @@
+{
+  "criteria": {
+    "neighbourhood_bp": 20000,
+    "cdi_locus_bp": 10000,
+    "contig_edge_bp": 5000,
+    "flanking_cds_each_side": 10,
+    "mge_regex": "transposase|insertion sequence|\\bIS[0-9]|integrase|recombinase|\\bphage\\b|prophage|conjugal transfer|\\btra[A-Z]\\b|relaxase|mobilization|plasmid|replication initiat|type IV secretion|\\bparA\\b|\\bparB\\b|toxin-antitoxin|resolvase|site-specific",
+    "fragmentation_handling": "for a pair on different contigs the minimum separation consistent with the assembly is the sum of each gene's distance to its nearest contig end; the pair is classed UNRESOLVED when that sum is below the neighbourhood distance, and RESOLVED beyond the neighbourhood otherwise. Separate contigs are never treated as evidence of distance"
+  },
+  "assembly_context": {
+    "n_genomes": 148,
+    "median_contigs_per_genome": 45.0,
+    "max_contigs_per_genome": 384,
+    "n_genomes_single_contig": 10
+  },
+  "pairwise_linkage": {
+    "ampc": {
+      "AmpC_chromosomal x AmpC_acquired_CMY": {
+        "n_genomes_with_both": 2,
+        "n_same_contig": 0,
+        "pct_same_contig": 0.0,
+        "n_resolvable": 2,
+        "n_unresolved_by_assembly": 0,
+        "pct_unresolved_by_assembly": 0.0,
+        "n_within_20kb_among_resolvable": 0,
+        "pct_within_20kb_among_resolvable": 0.0,
+        "n_different_contig_resolved_beyond": 2,
+        "min_possible_separation_bp_unresolved": null,
+        "intergenic_distance_bp_same_contig": null,
+        "n_intervening_cds_same_contig_median": null,
+        "pct_same_strand_when_within_20kb": null
+      },
+      "AmpC_chromosomal x AmpC_acquired_DHA1": {
+        "n_genomes_with_both": 4,
+        "n_same_contig": 0,
+        "pct_same_contig": 0.0,
+        "n_resolvable": 2,
+        "n_unresolved_by_assembly": 2,
+        "pct_unresolved_by_assembly": 50.0,
+        "n_within_20kb_among_resolvable": 0,
+        "pct_within_20kb_among_resolvable": 0.0,
+        "n_different_contig_resolved_beyond": 2,
+        "min_possible_separation_bp_unresolved": {
+          "min": 14696,
+          "max": 18923
+        },
+        "intergenic_distance_bp_same_contig": null,
+        "n_intervening_cds_same_contig_median": null,
+        "pct_same_strand_when_within_20kb": null
+      }
+    },
+    "module_hypothesis": {
+      "Flagellin_single_cluster x TssG_single_cluster": {
+        "n_genomes_with_both": 102,
+        "n_same_contig": 65,
+        "pct_same_contig": 63.7,
+        "n_resolvable": 97,
+        "n_unresolved_by_assembly": 5,
+        "pct_unresolved_by_assembly": 4.9,
+        "n_within_20kb_among_resolvable": 0,
+        "pct_within_20kb_among_resolvable": 0.0,
+        "n_different_contig_resolved_beyond": 32,
+        "min_possible_separation_bp_unresolved": {
+          "min": 6325,
+          "max": 18945
+        },
+        "intergenic_distance_bp_same_contig": {
+          "min": 189861,
+          "median": 193841.0,
+          "max": 230585
+        },
+        "n_intervening_cds_same_contig_median": 184.0,
+        "pct_same_strand_when_within_20kb": null
+      },
+      "Hemagglutinin_single_cluster x Flagellin_single_cluster": {
+        "n_genomes_with_both": 78,
+        "n_same_contig": 17,
+        "pct_same_contig": 21.8,
+        "n_resolvable": 68,
+        "n_unresolved_by_assembly": 10,
+        "pct_unresolved_by_assembly": 12.8,
+        "n_within_20kb_among_resolvable": 0,
+        "pct_within_20kb_among_resolvable": 0.0,
+        "n_different_contig_resolved_beyond": 51,
+        "min_possible_separation_bp_unresolved": {
+          "min": 4276,
+          "max": 19119
+        },
+        "intergenic_distance_bp_same_contig": {
+          "min": 2044699,
+          "median": 2186416.0,
+          "max": 2869470
+        },
+        "n_intervening_cds_same_contig_median": 1972.0,
+        "pct_same_strand_when_within_20kb": null
+      },
+      "Hemagglutinin_single_cluster x TssG_single_cluster": {
+        "n_genomes_with_both": 89,
+        "n_same_contig": 23,
+        "pct_same_contig": 25.8,
+        "n_resolvable": 81,
+        "n_unresolved_by_assembly": 8,
+        "pct_unresolved_by_assembly": 9.0,
+        "n_within_20kb_among_resolvable": 0,
+        "pct_within_20kb_among_resolvable": 0.0,
+        "n_different_contig_resolved_beyond": 58,
+        "min_possible_separation_bp_unresolved": {
+          "min": 8669,
+          "max": 19605
+        },
+        "intergenic_distance_bp_same_contig": {
+          "min": 1818681,
+          "median": 1992250.0,
+          "max": 3496454
+        },
+        "n_intervening_cds_same_contig_median": 1785.0,
+        "pct_same_strand_when_within_20kb": null
+      }
+    },
+    "srf_cluster": {
+      "SrfA x SrfB": {
+        "n_genomes_with_both": 144,
+        "n_same_contig": 144,
+        "pct_same_contig": 100.0,
+        "n_resolvable": 144,
+        "n_unresolved_by_assembly": 0,
+        "pct_unresolved_by_assembly": 0.0,
+        "n_within_20kb_among_resolvable": 144,
+        "pct_within_20kb_among_resolvable": 100.0,
+        "n_different_contig_resolved_beyond": 0,
+        "min_possible_separation_bp_unresolved": null,
+        "intergenic_distance_bp_same_contig": {
+          "min": 5,
+          "median": 5.0,
+          "max": 5
+        },
+        "n_intervening_cds_same_contig_median": 0.0,
+        "pct_same_strand_when_within_20kb": 100.0
+      },
+      "SrfA x SrfC": {
+        "n_genomes_with_both": 146,
+        "n_same_contig": 146,
+        "pct_same_contig": 100.0,
+        "n_resolvable": 146,
+        "n_unresolved_by_assembly": 0,
+        "pct_unresolved_by_assembly": 0.0,
+        "n_within_20kb_among_resolvable": 146,
+        "pct_within_20kb_among_resolvable": 100.0,
+        "n_different_contig_resolved_beyond": 0,
+        "min_possible_separation_bp_unresolved": null,
+        "intergenic_distance_bp_same_contig": {
+          "min": 2938,
+          "median": 2983.0,
+          "max": 2983
+        },
+        "n_intervening_cds_same_contig_median": 1.0,
+        "pct_same_strand_when_within_20kb": 100.0
+      },
+      "SrfB x SrfC": {
+        "n_genomes_with_both": 144,
+        "n_same_contig": 144,
+        "pct_same_contig": 100.0,
+        "n_resolvable": 144,
+        "n_unresolved_by_assembly": 0,
+        "pct_unresolved_by_assembly": 0.0,
+        "n_within_20kb_among_resolvable": 144,
+        "pct_within_20kb_among_resolvable": 100.0,
+        "n_different_contig_resolved_beyond": 0,
+        "min_possible_separation_bp_unresolved": null,
+        "intergenic_distance_bp_same_contig": {
+          "min": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "n_intervening_cds_same_contig_median": 0.0,
+        "pct_same_strand_when_within_20kb": 100.0
+      }
+    },
+    "tps_vs_module": {
+      "Flagellin_single_cluster x TssG_single_cluster": {
+        "n_genomes_with_both": 102,
+        "n_same_contig": 65,
+        "pct_same_contig": 63.7,
+        "n_resolvable": 97,
+        "n_unresolved_by_assembly": 5,
+        "pct_unresolved_by_assembly": 4.9,
+        "n_within_20kb_among_resolvable": 0,
+        "pct_within_20kb_among_resolvable": 0.0,
+        "n_different_contig_resolved_beyond": 32,
+        "min_possible_separation_bp_unresolved": {
+          "min": 6325,
+          "max": 18945
+        },
+        "intergenic_distance_bp_same_contig": {
+          "min": 189861,
+          "median": 193841.0,
+          "max": 230585
+        },
+        "n_intervening_cds_same_contig_median": 184.0,
+        "pct_same_strand_when_within_20kb": null
+      },
+      "TPS_ambiguous_family x Flagellin_single_cluster": {
+        "n_genomes_with_both": 91,
+        "n_same_contig": 16,
+        "pct_same_contig": 17.6,
+        "n_resolvable": 89,
+        "n_unresolved_by_assembly": 2,
+        "pct_unresolved_by_assembly": 2.2,
+        "n_within_20kb_among_resolvable": 0,
+        "pct_within_20kb_among_resolvable": 0.0,
+        "n_different_contig_resolved_beyond": 73,
+        "min_possible_separation_bp_unresolved": {
+          "min": 5093,
+          "max": 7630
+        },
+        "intergenic_distance_bp_same_contig": {
+          "min": 1131932,
+          "median": 1164003.0,
+          "max": 1415771
+        },
+        "n_intervening_cds_same_contig_median": 1071.5,
+        "pct_same_strand_when_within_20kb": null
+      },
+      "TPS_ambiguous_family x TssG_single_cluster": {
+        "n_genomes_with_both": 110,
+        "n_same_contig": 20,
+        "pct_same_contig": 18.2,
+        "n_resolvable": 103,
+        "n_unresolved_by_assembly": 7,
+        "pct_unresolved_by_assembly": 6.4,
+        "n_within_20kb_among_resolvable": 0,
+        "pct_within_20kb_among_resolvable": 0.0,
+        "n_different_contig_resolved_beyond": 83,
+        "min_possible_separation_bp_unresolved": {
+          "min": 7986,
+          "max": 19506
+        },
+        "intergenic_distance_bp_same_contig": {
+          "min": 1219823,
+          "median": 1354534.5,
+          "max": 3482918
+        },
+        "n_intervening_cds_same_contig_median": 1248.0,
+        "pct_same_strand_when_within_20kb": null
+      }
+    }
+  },
+  "mobile_element_context": {
+    "AmpC_acquired_CMY": {
+      "n_gene_instances": 2,
+      "n_with_mge_signature_within_10_cds": 2,
+      "pct_with_mge_signature": 100.0,
+      "median_mge_cds_in_window": 5.5,
+      "n_on_contig_shorter_than_50kb": 1,
+      "n_near_contig_edge": 1,
+      "median_contig_len": 74126.5
+    },
+    "AmpC_acquired_DHA1": {
+      "n_gene_instances": 4,
+      "n_with_mge_signature_within_10_cds": 4,
+      "pct_with_mge_signature": 100.0,
+      "median_mge_cds_in_window": 2.5,
+      "n_on_contig_shorter_than_50kb": 4,
+      "n_near_contig_edge": 4,
+      "median_contig_len": 7597.0
+    },
+    "AmpC_chromosomal": {
+      "n_gene_instances": 149,
+      "n_with_mge_signature_within_10_cds": 1,
+      "pct_with_mge_signature": 0.7,
+      "median_mge_cds_in_window": 0.0,
+      "n_on_contig_shorter_than_50kb": 12,
+      "n_near_contig_edge": 11,
+      "median_contig_len": 162161.0
+    },
+    "CdiA_toxin_family": {
+      "n_gene_instances": 1,
+      "n_with_mge_signature_within_10_cds": 0,
+      "pct_with_mge_signature": 0.0,
+      "median_mge_cds_in_window": 0.0,
+      "n_on_contig_shorter_than_50kb": 0,
+      "n_near_contig_edge": 0,
+      "median_contig_len": 186610.0
+    },
+    "Flagellin_single_cluster": {
+      "n_gene_instances": 102,
+      "n_with_mge_signature_within_10_cds": 12,
+      "pct_with_mge_signature": 11.8,
+      "median_mge_cds_in_window": 0.0,
+      "n_on_contig_shorter_than_50kb": 4,
+      "n_near_contig_edge": 7,
+      "median_contig_len": 432378.0
+    },
+    "Hemagglutinin_single_cluster": {
+      "n_gene_instances": 104,
+      "n_with_mge_signature_within_10_cds": 8,
+      "pct_with_mge_signature": 7.7,
+      "median_mge_cds_in_window": 0.0,
+      "n_on_contig_shorter_than_50kb": 19,
+      "n_near_contig_edge": 17,
+      "median_contig_len": 153637.0
+    },
+    "SrfA": {
+      "n_gene_instances": 149,
+      "n_with_mge_signature_within_10_cds": 9,
+      "pct_with_mge_signature": 6.0,
+      "median_mge_cds_in_window": 0.0,
+      "n_on_contig_shorter_than_50kb": 10,
+      "n_near_contig_edge": 10,
+      "median_contig_len": 512899.0
+    },
+    "SrfB": {
+      "n_gene_instances": 144,
+      "n_with_mge_signature_within_10_cds": 9,
+      "pct_with_mge_signature": 6.2,
+      "median_mge_cds_in_window": 0.0,
+      "n_on_contig_shorter_than_50kb": 9,
+      "n_near_contig_edge": 9,
+      "median_contig_len": 490215.5
+    },
+    "SrfC": {
+      "n_gene_instances": 147,
+      "n_with_mge_signature_within_10_cds": 9,
+      "pct_with_mge_signature": 6.1,
+      "median_mge_cds_in_window": 0.0,
+      "n_on_contig_shorter_than_50kb": 9,
+      "n_near_contig_edge": 6,
+      "median_contig_len": 512899.0
+    },
+    "TPS_ambiguous_family": {
+      "n_gene_instances": 122,
+      "n_with_mge_signature_within_10_cds": 59,
+      "pct_with_mge_signature": 48.4,
+      "median_mge_cds_in_window": 0.0,
+      "n_on_contig_shorter_than_50kb": 15,
+      "n_near_contig_edge": 16,
+      "median_contig_len": 362443.5
+    },
+    "TssG_single_cluster": {
+      "n_gene_instances": 141,
+      "n_with_mge_signature_within_10_cds": 1,
+      "pct_with_mge_signature": 0.7,
+      "median_mge_cds_in_window": 0.0,
+      "n_on_contig_shorter_than_50kb": 8,
+      "n_near_contig_edge": 1,
+      "median_contig_len": 400780.0
+    },
+    "TssG_second_locus": {
+      "n_gene_instances": 91,
+      "n_with_mge_signature_within_10_cds": 6,
+      "pct_with_mge_signature": 6.6,
+      "median_mge_cds_in_window": 0.0,
+      "n_on_contig_shorter_than_50kb": 12,
+      "n_near_contig_edge": 10,
+      "median_contig_len": 529818.0
+    }
+  },
+  "cdi_locus_architecture": {
+    "definition": "a CDI immunity-protein gene within 10,000 bp of a two-partner-secretion or CDI-annotated gene on the same contig; necessary but not sufficient for a functional CDI system",
+    "n_genomes_with_an_immunity_gene": 102,
+    "n_genomes_with_candidate_cdi_locus": 52,
+    "pct_genomes_with_candidate_cdi_locus": 35.1,
+    "median_immunity_to_tps_distance_bp": 5.0,
+    "caveat": "CdiB was not required because no protein in the pan-genome matches the CdiB/TpsB Pfam model PF12545, so transporter presence could not be verified; completeness of these loci is therefore unproven"
+  }
+}

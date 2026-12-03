@@ -1,0 +1,10 @@
+{
+  "implemented_test": "scipy.stats.binomtest(k, n, 0.5, alternative='greater')",
+  "direction": "chosen from the data in pairwise_comparisons(): positive if best-case supporting pairs >= best-case opposing pairs",
+  "prespecified": false,
+  "consequence": "a one-sided test applied in a data-chosen direction is anti-conservative; two-sided p-values are therefore the primary result and the one-sided values are retained in the supporting table for comparison",
+  "max_deviation_reproducing_stored_one_sided_p": 0.0,
+  "n_tests": 14,
+  "n_crossing_0.05_when_two_sided": 0,
+  "n_bh_crossing_0.05_when_two_sided": 0
+}

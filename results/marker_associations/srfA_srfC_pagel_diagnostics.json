@@ -1,0 +1,132 @@
+{
+  "pair": "SrfA_family x SrfC_Virulence",
+  "scheme": "A_single_cluster",
+  "question": "whether the dependent 8-rate model is identifiable, and whether the association can be re-fitted on the half-loci replicate tree",
+  "joint_state_counts": {
+    "(0,0)": 2,
+    "(0,1)": 0,
+    "(1,0)": 0,
+    "(1,1)": 146
+  },
+  "unobserved_joint_states": [
+    "(0,1)",
+    "(1,0)"
+  ],
+  "n_unobserved_joint_states": 2,
+  "identifiability_note": "Pagel's dependent model has eight rates, two for each transition out of each joint state. A joint state that is never observed contributes no direct information about the two rates leaving it, so those rates are estimable only through the tree and are typically driven to a boundary.",
+  "trees": {
+    "core_tree (full loci)": {
+      "status": "fitted",
+      "n_tips": 148,
+      "loglik_independent": -21.0252972924216,
+      "loglik_dependent": -10.534325904430158,
+      "independent_converged": true,
+      "dependent_converged": true,
+      "lrt_statistic": 20.9819,
+      "df": 4,
+      "p_chi2_asymptotic": 0.0003192903255401926,
+      "rates_independent": [
+        7577.212,
+        108.1938,
+        7572.4099,
+        108.1042
+      ],
+      "rates_dependent": [
+        4722.5565,
+        5.3316,
+        15.4127,
+        1000000.0,
+        1000000.0,
+        8.3444,
+        0.0,
+        66.8843
+      ],
+      "boundary_diagnostics_independent": {
+        "n_params": 4,
+        "n_at_lower_bound": 0,
+        "n_at_upper_bound": 0,
+        "fraction_on_a_boundary": 0.0,
+        "min_rate": 108.10419179725,
+        "max_rate": 7577.211965686673
+      },
+      "boundary_diagnostics_dependent": {
+        "n_params": 8,
+        "n_at_lower_bound": 0,
+        "n_at_upper_bound": 2,
+        "fraction_on_a_boundary": 0.25,
+        "min_rate": 1.7395878078135203e-06,
+        "max_rate": 999999.9999999995
+      },
+      "contrasts": {
+        "best_case_supporting_pairs": 2,
+        "opposing_pairs_in_that_pairing": 0,
+        "best_case_opposing_pairs": 0,
+        "supporting_pairs_in_that_pairing": 2,
+        "direction": "positive",
+        "conservative_supporting": 2,
+        "conservative_opposing": 0,
+        "max_contrasting_pairs": 2,
+        "binomial_p": 0.25
+      }
+    },
+    "core_tree_halfloci": {
+      "status": "fitted",
+      "n_tips": 148,
+      "loglik_independent": -20.91196831999379,
+      "loglik_dependent": -10.477267864307834,
+      "independent_converged": true,
+      "dependent_converged": true,
+      "lrt_statistic": 20.8694,
+      "df": 4,
+      "p_chi2_asymptotic": 0.0003361181496501642,
+      "rates_independent": [
+        7106.6252,
+        104.417,
+        7094.7723,
+        104.224
+      ],
+      "rates_dependent": [
+        4693.4147,
+        5.3174,
+        14.5763,
+        1000000.0,
+        1000000.0,
+        7.9095,
+        0.0,
+        68.3983
+      ],
+      "boundary_diagnostics_independent": {
+        "n_params": 4,
+        "n_at_lower_bound": 0,
+        "n_at_upper_bound": 0,
+        "fraction_on_a_boundary": 0.0,
+        "min_rate": 104.22404049071926,
+        "max_rate": 7106.625160681054
+      },
+      "boundary_diagnostics_dependent": {
+        "n_params": 8,
+        "n_at_lower_bound": 0,
+        "n_at_upper_bound": 2,
+        "fraction_on_a_boundary": 0.25,
+        "min_rate": 7.291817096147755e-06,
+        "max_rate": 999999.9999999995
+      },
+      "contrasts": {
+        "best_case_supporting_pairs": 2,
+        "opposing_pairs_in_that_pairing": 0,
+        "best_case_opposing_pairs": 0,
+        "supporting_pairs_in_that_pairing": 2,
+        "direction": "positive",
+        "conservative_supporting": 2,
+        "conservative_opposing": 0,
+        "max_contrasting_pairs": 2,
+        "binomial_p": 0.25
+      }
+    }
+  },
+  "verdict": {
+    "half_loci_refit_possible": true,
+    "dependent_model_identifiable": false,
+    "summary": "The pair can be fitted on the half-loci tree as well as on the full tree, so the sensitivity analysis is reported for it. The likelihood ratio is not, however, interpretable as evidence of repeated correlated evolution: two of the four joint states are never observed, the dependent model therefore has rates that are informed only through the tree, and the fitted dependent rates sit on the optimiser boundary. The non-parametric contrast test on the same data is not significant."
+  }
+}

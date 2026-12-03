@@ -1,0 +1,101 @@
+# ===========================================================================
+# Project layout and conventions.
+#
+# The scripts resolve their paths from scripts/_paths.py, which reads the
+# ECC_DATA_ROOT environment variable. This file documents what that layout
+# is and what belongs where; changing it does not change the scripts.
+# ===========================================================================
+
+project:
+  name: ECC-Comparative-Genomics
+  title: >-
+    Comparative Pan-Genome Analysis and Targeted Marker Association of the
+    Enterobacter cloacae Complex
+  organism: Enterobacter cloacae complex
+  genomes: 148
+  licence: MIT
+  # Authorship, affiliations and funding are not yet confirmed; see
+  # CITATION.cff.
+
+roots:
+  repository: .
+  # Working data directory. Holds what is retrieved rather than
+  # redistributed, and the large intermediates derived from it. Override
+  # with the ECC_DATA_ROOT environment variable.
+  data_root: work
+  data_root_env_var: ECC_DATA_ROOT
+
+# --------------------------------------------------------------------------
+# Inputs that are retrieved, not redistributed. Paths are relative to the
+# working data directory. data/README.md explains how to populate each one.
+# --------------------------------------------------------------------------
+retrieved_inputs:
+  genome_fasta: faa_files/*_genomic.fna
+  proteomes: faa_files/*_protein.faa
+  annotations: GFF3_215/*.gff.gz
+  pangenome: output/pangenome/ppanggolin_148_results/pangenome.h5
+  pangenome_exports: output/pangenome/ppanggolin_148_results/exports/
+  genome_lists:
+    post_qc: output/pangenome/canonical_215_genomes.txt
+    analysed: output/pangenome/canonical_FINAL.txt
+  panel_definition:
+    keyword_to_family_map: output/marker_gene_family_mapping.tsv
+    scheme_a_matrix: output/matrix_final_148.csv
+    candidate_screens:
+      - output/additional_virulence_genes_candidates.tsv
+      - output/additional_virulence_genes_v2.tsv
+  baseline_outputs:
+    pairwise_fisher: output/table_fisher_pairwise.csv
+    kmeans_assignment: output/strain_clusters.csv
+    representative_protein_tree: output/phylogeny_148/tree.nwk
+  caches:
+    pfam_profiles: pfam/
+    ani_reference_genomes: reference_genomes/
+  intermediates: intermediate/
+  logs: logs/
+
+# --------------------------------------------------------------------------
+# What the repository itself holds.
+# --------------------------------------------------------------------------
+repository_contents:
+  config: analysis parameters, genome accessions, software versions
+  data/metadata: genome metadata and the retrieval manifest
+  data/reference: ANI reference genome accessions
+  data/processed: presence/absence matrices and small derived tables
+  workflow: per-stage documentation
+  scripts: the analysis code, grouped by role
+  results: machine-readable outputs, one directory per analysis stage
+  tables: main and supporting result tables
+  figures: publication figures with a manifest
+  docs: background, methods, results, interpretation, limitations
+  tests: integrity and consistency checks
+
+# --------------------------------------------------------------------------
+# Where each kind of output is written. scripts/_paths.py implements this.
+# --------------------------------------------------------------------------
+output_routing:
+  results:
+    pan_genome: pan-genome composition, openness, threshold sweep, run parameters
+    taxonomy: ANI assignment and dataset reconciliation
+    phylogeny: the core-genome trees and the build record
+    marker_distribution: panel mapping and domain evidence
+    marker_associations: association statistics and comparative tests
+    genomic_neighbourhood: physical linkage analysis
+    ampc: class C beta-lactamase copy-number resolution
+  tables:
+    main: tables cited as main results
+    supplementary: supporting tables, numbered S<n>
+  figures:
+    main: figures cited as main results
+    supplementary: supporting figures
+
+conventions:
+  random_seed: 42
+  spelling: British English in prose; identifiers keep the spelling of the data
+  dates: ISO 8601
+  text_files: UTF-8 with LF line endings
+  tabular_outputs: CSV with a header row, comma-separated, no index column unless named
+  missing_values: empty field in CSV, null in JSON; never a sentinel number
+  not_estimable: >-
+    reported explicitly as not estimable, with the reason; never replaced by a
+    p-value or an imputed estimate

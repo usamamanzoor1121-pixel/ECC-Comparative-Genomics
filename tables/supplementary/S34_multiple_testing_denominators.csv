@@ -1,0 +1,7 @@
+scheme,n_targets,total_possible_pairs,tests_performed,estimable_pairs,inestimable_pairs,bonferroni_denominator_all_pairs,bonferroni_denominator_estimable_pairs,pairs_sharing_genes_by_definition,pairs_sharing_a_family_under_closure
+A_single_cluster,17,136,136,36,100,136,36,0,0
+B_curated_family,21,210,210,105,105,210,105,5,7
+C_gene_annotation,21,210,210,78,132,210,78,5,7
+D_function_closure,21,210,210,66,144,210,66,5,7
+Dpure_function_closure,21,210,210,66,144,210,66,5,7
+E_protein_domain,10,45,45,10,35,45,10,0,0

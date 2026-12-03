@@ -1,0 +1,149 @@
+genome,best_reference,best_reference_species,best_ani_pct,second_reference_species,second_ani_pct,margin_pct,assigned_species,above_95_threshold
+GCF_000686185.1_ASM68618v1,GCF_007035805.1,Enterobacter asburiae,93.25,Enterobacter quasiroggenkampii,93.045,0.205,unassigned (<95% to every reference),False
+GCF_000755525.1_ASM75552v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.988,Enterobacter cloacae,98.518,1.47,Enterobacter cloacae subsp. cloacae,True
+GCF_000770155.1_ASM77015v1,GCF_905331265.2,Enterobacter cloacae,98.77,Enterobacter cloacae subsp. cloacae,98.765,0.005,Enterobacter cloacae,True
+GCF_000818625.1_ASM81862v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.716,Enterobacter cloacae,98.703,0.013,Enterobacter cloacae subsp. cloacae,True
+GCF_000966095.1_ASM96609v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.778,Enterobacter cloacae,98.729,0.049,Enterobacter cloacae subsp. cloacae,True
+GCF_001006645.1_ASM100664v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,98.98,Enterobacter cloacae,96.328,2.652,Enterobacter cloacae subsp. dissolvens,True
+GCF_001011715.1_ASM101171v1,GCF_905331265.2,Enterobacter cloacae,98.56,Enterobacter cloacae subsp. cloacae,98.528,0.032,Enterobacter cloacae,True
+GCF_001022575.1_ASM102257v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,99.044,Enterobacter cloacae,96.351,2.693,Enterobacter cloacae subsp. dissolvens,True
+GCF_001022695.1_ASM102269v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.683,Enterobacter cloacae,98.631,0.052,Enterobacter cloacae subsp. cloacae,True
+GCF_001055365.1_ASM105536v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.828,Enterobacter cloacae,98.803,0.024,Enterobacter cloacae subsp. cloacae,True
+GCF_001056585.1_ASM105658v1,GCF_007035805.1,Enterobacter asburiae,94.745,Enterobacter quasiroggenkampii,94.644,0.101,unassigned (<95% to every reference),False
+GCF_001057255.1_ASM105725v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.828,Enterobacter cloacae,98.803,0.025,Enterobacter cloacae subsp. cloacae,True
+GCF_001057315.1_ASM105731v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.829,Enterobacter cloacae,98.803,0.025,Enterobacter cloacae subsp. cloacae,True
+GCF_001057675.1_ASM105767v1,GCF_007035805.1,Enterobacter asburiae,93.319,Enterobacter quasiroggenkampii,93.078,0.241,unassigned (<95% to every reference),False
+GCF_001077015.1_ASM107701v1,GCF_007035805.1,Enterobacter asburiae,93.324,Enterobacter quasiroggenkampii,93.083,0.241,unassigned (<95% to every reference),False
+GCF_001190095.1_ASM119009v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,99.385,Enterobacter cloacae,96.381,3.004,Enterobacter cloacae subsp. dissolvens,True
+GCF_001472135.1_SMART_313.v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.649,Enterobacter cloacae,98.52,0.129,Enterobacter cloacae subsp. cloacae,True
+GCF_001472555.1_SMART_628.v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.371,Enterobacter cloacae,98.364,0.006,Enterobacter cloacae subsp. cloacae,True
+GCF_001472845.1_SMART_855.v1,GCF_905331265.2,Enterobacter cloacae,98.527,Enterobacter cloacae subsp. cloacae,98.506,0.021,Enterobacter cloacae,True
+GCF_001472895.1_SMART_886.v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.56,Enterobacter cloacae,98.524,0.036,Enterobacter cloacae subsp. cloacae,True
+GCF_001472955.1_SMART_901.v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.775,Enterobacter cloacae,98.707,0.068,Enterobacter cloacae subsp. cloacae,True
+GCF_001525175.1_ASM152517v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.424,Enterobacter cloacae,98.41,0.014,Enterobacter cloacae subsp. cloacae,True
+GCF_001525285.1_ASM152528v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.713,Enterobacter cloacae,98.695,0.018,Enterobacter cloacae subsp. cloacae,True
+GCF_001708345.1_ASM170834v1,GCF_905331265.2,Enterobacter cloacae,98.832,Enterobacter cloacae subsp. cloacae,98.823,0.009,Enterobacter cloacae,True
+GCF_001997105.1_ASM199710v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.988,Enterobacter cloacae,98.518,1.47,Enterobacter cloacae subsp. cloacae,True
+GCF_002086975.1_ASM208697v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,98.981,Enterobacter cloacae,96.33,2.65,Enterobacter cloacae subsp. dissolvens,True
+GCF_002278155.1_ASM227815v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.865,Enterobacter cloacae,98.717,0.147,Enterobacter cloacae subsp. cloacae,True
+GCF_002278165.1_ASM227816v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.614,Enterobacter cloacae,98.601,0.012,Enterobacter cloacae subsp. cloacae,True
+GCF_002278195.1_ASM227819v1,GCF_905331265.2,Enterobacter cloacae,98.621,Enterobacter cloacae subsp. cloacae,98.537,0.084,Enterobacter cloacae,True
+GCF_002278235.1_ASM227823v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.808,Enterobacter cloacae,98.777,0.031,Enterobacter cloacae subsp. cloacae,True
+GCF_002278265.1_ASM227826v1,GCF_905331265.2,Enterobacter cloacae,98.657,Enterobacter cloacae subsp. cloacae,98.573,0.084,Enterobacter cloacae,True
+GCF_002278295.1_ASM227829v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.835,Enterobacter cloacae,98.669,0.167,Enterobacter cloacae subsp. cloacae,True
+GCF_002303275.1_ASM230327v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.646,Enterobacter cloacae,98.626,0.019,Enterobacter cloacae subsp. cloacae,True
+GCF_002411645.1_ASM241164v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.648,Enterobacter cloacae,98.604,0.044,Enterobacter cloacae subsp. cloacae,True
+GCF_002411725.1_ASM241172v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,99.054,Enterobacter cloacae,96.379,2.675,Enterobacter cloacae subsp. dissolvens,True
+GCF_002528975.1_ASM252897v1,GCF_905331265.2,Enterobacter cloacae,98.655,Enterobacter cloacae subsp. cloacae,98.616,0.039,Enterobacter cloacae,True
+GCF_002740835.1_ASM274083v1,GCF_019048245.1,Enterobacter hormaechei,95.8,Enterobacter quasihormaechei,94.621,1.179,Enterobacter hormaechei,True
+GCF_002785915.1_ASM278591v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.92,Enterobacter cloacae,98.768,0.152,Enterobacter cloacae subsp. cloacae,True
+GCF_002885885.1_ASM288588v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.69,Enterobacter cloacae,98.603,0.087,Enterobacter cloacae subsp. cloacae,True
+GCF_002982195.1_ASM298219v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.65,Enterobacter cloacae,98.52,0.13,Enterobacter cloacae subsp. cloacae,True
+GCF_003289825.1_ASM328982v1,GCF_007035805.1,Enterobacter asburiae,94.597,Enterobacter quasiroggenkampii,94.494,0.104,unassigned (<95% to every reference),False
+GCF_003339705.1_ASM333970v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.83,Enterobacter cloacae,98.761,0.069,Enterobacter cloacae subsp. cloacae,True
+GCF_003670085.1_ASM367008v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.679,Enterobacter cloacae,98.641,0.038,Enterobacter cloacae subsp. cloacae,True
+GCF_003965415.1_ASM396541v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.637,Enterobacter cloacae,98.617,1.021,Enterobacter cloacae subsp. cloacae,True
+GCF_003965595.1_ASM396559v1,GCF_905331265.2,Enterobacter cloacae,98.519,Enterobacter cloacae subsp. cloacae,98.515,0.004,Enterobacter cloacae,True
+GCF_003985225.1_ASM398522v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.638,Enterobacter cloacae,98.616,1.021,Enterobacter cloacae subsp. cloacae,True
+GCF_003986865.1_ASM398686v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.666,Enterobacter cloacae,98.666,0.0,Enterobacter cloacae subsp. cloacae,True
+GCF_004024335.1_ASM402433v1,GCF_009036245.1,Enterobacter sichuanensis,98.194,Enterobacter roggenkampii,93.712,4.482,Enterobacter sichuanensis,True
+GCF_004126455.1_ASM412645v1,GCF_007035805.1,Enterobacter asburiae,93.096,Enterobacter quasiroggenkampii,92.952,0.144,unassigned (<95% to every reference),False
+GCF_004127335.1_ASM412733v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.616,Enterobacter cloacae,98.612,0.003,Enterobacter cloacae subsp. cloacae,True
+GCF_004127355.1_ASM412735v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.696,Enterobacter cloacae,98.694,0.003,Enterobacter cloacae subsp. cloacae,True
+GCF_004193715.1_ASM419371v1,GCF_007035805.1,Enterobacter asburiae,92.895,Enterobacter quasiroggenkampii,92.706,0.189,unassigned (<95% to every reference),False
+GCF_004801595.1_ASM480159v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.629,Enterobacter cloacae,98.62,0.01,Enterobacter cloacae subsp. cloacae,True
+GCF_006382615.1_ASM638261v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.595,Enterobacter cloacae,98.572,0.024,Enterobacter cloacae subsp. cloacae,True
+GCF_008180055.1_ASM818005v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.793,Enterobacter cloacae,98.787,0.006,Enterobacter cloacae subsp. cloacae,True
+GCF_008631235.1_ASM863123v1,GCF_905331265.2,Enterobacter cloacae,98.81,Enterobacter cloacae subsp. cloacae,98.577,0.233,Enterobacter cloacae,True
+GCF_009660455.1_ASM966045v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,98.974,Enterobacter cloacae,96.351,2.623,Enterobacter cloacae subsp. dissolvens,True
+GCF_009707405.1_ASM970740v1,GCF_905331265.2,Enterobacter cloacae,98.687,Enterobacter cloacae subsp. cloacae,98.665,0.022,Enterobacter cloacae,True
+GCF_009907475.1_ASM990747v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.731,Enterobacter cloacae,98.7,0.031,Enterobacter cloacae subsp. cloacae,True
+GCF_009907505.1_ASM990750v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.802,Enterobacter cloacae,98.677,0.126,Enterobacter cloacae subsp. cloacae,True
+GCF_009907535.1_ASM990753v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.783,Enterobacter cloacae,98.649,0.135,Enterobacter cloacae subsp. cloacae,True
+GCF_011077475.1_ASM1107747v1,GCF_019048245.1,Enterobacter hormaechei,95.555,Enterobacter quasihormaechei,94.526,1.029,Enterobacter hormaechei,True
+GCF_011078175.1_ASM1107817v1,GCF_019048245.1,Enterobacter hormaechei,95.577,Enterobacter quasihormaechei,94.548,1.029,Enterobacter hormaechei,True
+GCF_013168925.1_ASM1316892v1,GCF_905331265.2,Enterobacter cloacae,98.656,Enterobacter cloacae subsp. cloacae,98.65,0.007,Enterobacter cloacae,True
+GCF_013168985.1_ASM1316898v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.69,Enterobacter cloacae,98.659,0.031,Enterobacter cloacae subsp. cloacae,True
+GCF_013169935.1_ASM1316993v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.664,Enterobacter cloacae,98.634,0.03,Enterobacter cloacae subsp. cloacae,True
+GCF_013375935.1_ASM1337593v1,GCF_004331385.1,Enterobacter quasihormaechei,93.751,Enterobacter hormaechei,93.477,0.274,unassigned (<95% to every reference),False
+GCF_013376835.1_ASM1337683v1,GCF_004331385.1,Enterobacter quasihormaechei,93.808,Enterobacter hormaechei,93.522,0.286,unassigned (<95% to every reference),False
+GCF_014102975.1_ASM1410297v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,99.101,Enterobacter cloacae,96.353,2.748,Enterobacter cloacae subsp. dissolvens,True
+GCF_014323445.1_ASM1432344v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.807,Enterobacter cloacae,98.684,0.122,Enterobacter cloacae subsp. cloacae,True
+GCF_014840875.1_ASM1484087v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.58,Enterobacter cloacae,98.55,0.03,Enterobacter cloacae subsp. cloacae,True
+GCF_014861545.1_ASM1486154v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,99.047,Enterobacter cloacae,96.395,2.653,Enterobacter cloacae subsp. dissolvens,True
+GCF_014901735.1_ASM1490173v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.845,Enterobacter cloacae,98.69,0.155,Enterobacter cloacae subsp. cloacae,True
+GCF_015319295.1_ASM1531929v1,GCF_905331265.2,Enterobacter cloacae,98.733,Enterobacter cloacae subsp. cloacae,98.688,0.045,Enterobacter cloacae,True
+GCF_015704905.1_ASM1570490v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,99.012,Enterobacter cloacae,96.428,2.585,Enterobacter cloacae subsp. dissolvens,True
+GCF_016632955.1_ASM1663295v1,GCF_004331385.1,Enterobacter quasihormaechei,98.525,Enterobacter hormaechei,94.611,3.914,Enterobacter quasihormaechei,True
+GCF_017151325.1_ASM1715132v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.686,Enterobacter cloacae,98.654,0.032,Enterobacter cloacae subsp. cloacae,True
+GCF_018140965.1_ASM1814096v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.411,Enterobacter cloacae,98.352,0.059,Enterobacter cloacae subsp. cloacae,True
+GCF_018422095.1_ASM1842209v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.35,Enterobacter cloacae,98.275,0.075,Enterobacter cloacae subsp. cloacae,True
+GCF_018595775.1_ASM1859577v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.8,Enterobacter cloacae,98.774,0.026,Enterobacter cloacae subsp. cloacae,True
+GCF_019265065.1_ASM1926506v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.766,Enterobacter cloacae,98.765,0.001,Enterobacter cloacae subsp. cloacae,True
+GCF_019265085.1_ASM1926508v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.645,Enterobacter cloacae,98.76,0.886,Enterobacter cloacae subsp. cloacae,True
+GCF_019265105.1_ASM1926510v1,GCF_905331265.2,Enterobacter cloacae,98.764,Enterobacter cloacae subsp. cloacae,98.763,0.0,Enterobacter cloacae,True
+GCF_019265125.1_ASM1926512v1,GCF_905331265.2,Enterobacter cloacae,98.82,Enterobacter cloacae subsp. cloacae,98.774,0.047,Enterobacter cloacae,True
+GCF_019351595.1_ASM1935159v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,98.99,Enterobacter cloacae,96.294,2.697,Enterobacter cloacae subsp. dissolvens,True
+GCF_019351635.1_ASM1935163v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.687,Enterobacter cloacae,98.661,1.027,Enterobacter cloacae subsp. cloacae,True
+GCF_019351695.1_ASM1935169v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.676,Enterobacter cloacae,98.618,1.058,Enterobacter cloacae subsp. cloacae,True
+GCF_019351725.1_ASM1935172v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.732,Enterobacter cloacae,98.68,0.052,Enterobacter cloacae subsp. cloacae,True
+GCF_019351775.1_ASM1935177v1,GCF_905331265.2,Enterobacter cloacae,98.761,Enterobacter cloacae subsp. cloacae,98.554,0.208,Enterobacter cloacae,True
+GCF_019711235.1_ASM1971123v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,98.958,Enterobacter cloacae,96.543,2.415,Enterobacter cloacae subsp. dissolvens,True
+GCF_019796025.1_ASM1979602v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.766,Enterobacter cloacae,98.696,0.07,Enterobacter cloacae subsp. cloacae,True
+GCF_020072025.1_ASM2007202v1,GCF_905331265.2,Enterobacter cloacae,98.619,Enterobacter cloacae subsp. cloacae,98.59,0.029,Enterobacter cloacae,True
+GCF_020540925.1_ASM2054092v1,GCF_905331265.2,Enterobacter cloacae,98.736,Enterobacter cloacae subsp. cloacae,98.694,0.043,Enterobacter cloacae,True
+GCF_020673785.1_ASM2067378v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.654,Enterobacter cloacae,98.625,0.029,Enterobacter cloacae subsp. cloacae,True
+GCF_020675995.1_ASM2067599v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.654,Enterobacter cloacae,98.625,0.029,Enterobacter cloacae subsp. cloacae,True
+GCF_020882135.1_ASM2088213v1,GCF_905331265.2,Enterobacter cloacae,98.64,Enterobacter cloacae subsp. cloacae,98.636,0.004,Enterobacter cloacae,True
+GCF_020889525.1_ASM2088952v1,GCF_019048245.1,Enterobacter hormaechei,95.856,Enterobacter quasihormaechei,94.699,1.157,Enterobacter hormaechei,True
+GCF_020889565.1_ASM2088956v1,GCF_019048245.1,Enterobacter hormaechei,95.854,Enterobacter quasihormaechei,94.692,1.162,Enterobacter hormaechei,True
+GCF_021285205.1_ASM2128520v1,GCF_900324475.1,Enterobacter bugandensis,95.527,Enterobacter chuandaensis,94.594,0.934,Enterobacter bugandensis,True
+GCF_021287985.1_ASM2128798v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,99.007,Enterobacter cloacae,96.349,2.658,Enterobacter cloacae subsp. dissolvens,True
+GCF_021497605.1_ASM2149760v1,GCF_905331265.2,Enterobacter cloacae,98.475,Enterobacter cloacae subsp. cloacae,98.471,0.005,Enterobacter cloacae,True
+GCF_021503135.1_ASM2150313v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.542,Enterobacter cloacae,98.507,0.035,Enterobacter cloacae subsp. cloacae,True
+GCF_021649905.1_ASM2164990v1,GCF_905331265.2,Enterobacter cloacae,98.633,Enterobacter cloacae subsp. cloacae,98.589,0.043,Enterobacter cloacae,True
+GCF_022631385.1_ASM2263138v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.592,Enterobacter cloacae,98.579,0.013,Enterobacter cloacae subsp. cloacae,True
+GCF_022968175.1_ASM2296817v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.679,Enterobacter cloacae,98.629,1.05,Enterobacter cloacae subsp. cloacae,True
+GCF_023023085.1_ASM2302308v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.676,Enterobacter cloacae,98.657,0.019,Enterobacter cloacae subsp. cloacae,True
+GCF_023060475.1_ASM2306047v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.735,Enterobacter cloacae,98.615,0.12,Enterobacter cloacae subsp. cloacae,True
+GCF_023060535.1_ASM2306053v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.833,Enterobacter cloacae,98.635,0.197,Enterobacter cloacae subsp. cloacae,True
+GCF_023151745.1_ASM2315174v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.749,Enterobacter cloacae,98.715,0.034,Enterobacter cloacae subsp. cloacae,True
+GCF_023151795.1_ASM2315179v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.741,Enterobacter cloacae,98.707,0.034,Enterobacter cloacae subsp. cloacae,True
+GCF_023151815.1_ASM2315181v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.674,Enterobacter cloacae,98.651,0.023,Enterobacter cloacae subsp. cloacae,True
+GCF_023151865.1_ASM2315186v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.792,Enterobacter cloacae,98.723,0.07,Enterobacter cloacae subsp. cloacae,True
+GCF_023151915.1_ASM2315191v1,GCF_905331265.2,Enterobacter cloacae,98.882,Enterobacter cloacae subsp. cloacae,98.573,0.309,Enterobacter cloacae,True
+GCF_023152175.1_ASM2315217v1,GCF_905331265.2,Enterobacter cloacae,98.639,Enterobacter cloacae subsp. cloacae,98.577,0.062,Enterobacter cloacae,True
+GCF_023152185.1_ASM2315218v1,GCF_905331265.2,Enterobacter cloacae,98.617,Enterobacter cloacae subsp. cloacae,98.559,0.058,Enterobacter cloacae,True
+GCF_023152285.1_ASM2315228v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.678,Enterobacter cloacae,98.641,0.037,Enterobacter cloacae subsp. cloacae,True
+GCF_023152355.1_ASM2315235v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.862,Enterobacter cloacae,98.79,0.072,Enterobacter cloacae subsp. cloacae,True
+GCF_023153015.1_ASM2315301v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.694,Enterobacter cloacae,98.642,1.052,Enterobacter cloacae subsp. cloacae,True
+GCF_023153495.1_ASM2315349v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.769,Enterobacter cloacae,98.768,0.001,Enterobacter cloacae subsp. cloacae,True
+GCF_023153855.1_ASM2315385v1,GCF_905331265.2,Enterobacter cloacae,98.687,Enterobacter cloacae subsp. cloacae,98.685,0.002,Enterobacter cloacae,True
+GCF_023153935.1_ASM2315393v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.686,Enterobacter cloacae,98.663,1.023,Enterobacter cloacae subsp. cloacae,True
+GCF_023154245.1_ASM2315424v1,GCF_905331265.2,Enterobacter cloacae,98.73,Enterobacter cloacae subsp. cloacae,98.709,0.021,Enterobacter cloacae,True
+GCF_023154315.1_ASM2315431v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,98.925,Enterobacter cloacae,96.334,2.591,Enterobacter cloacae subsp. dissolvens,True
+GCF_023154545.1_ASM2315454v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,98.985,Enterobacter cloacae,96.369,2.615,Enterobacter cloacae subsp. dissolvens,True
+GCF_023154715.1_ASM2315471v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.639,Enterobacter cloacae,98.56,1.079,Enterobacter cloacae subsp. cloacae,True
+GCF_023154745.1_ASM2315474v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.805,Enterobacter cloacae,98.729,0.076,Enterobacter cloacae subsp. cloacae,True
+GCF_023154895.1_ASM2315489v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,98.996,Enterobacter cloacae,96.363,2.634,Enterobacter cloacae subsp. dissolvens,True
+GCF_023238665.1_ASM2323866v1,GCF_905331265.2,Enterobacter cloacae,98.549,Enterobacter cloacae subsp. cloacae,98.511,0.038,Enterobacter cloacae,True
+GCF_023241695.1_ASM2324169v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.759,Enterobacter cloacae,98.748,0.01,Enterobacter cloacae subsp. cloacae,True
+GCF_023558965.1_ASM2355896v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.641,Enterobacter cloacae,98.615,0.025,Enterobacter cloacae subsp. cloacae,True
+GCF_023559065.1_ASM2355906v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.66,Enterobacter cloacae,98.553,0.107,Enterobacter cloacae subsp. cloacae,True
+GCF_023572505.1_ASM2357250v1,GCF_905331265.2,Enterobacter cloacae,98.784,Enterobacter cloacae subsp. cloacae,98.783,0.0,Enterobacter cloacae,True
+GCF_023702375.1_ASM2370237v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.736,Enterobacter cloacae,98.702,0.033,Enterobacter cloacae subsp. cloacae,True
+GCF_023749615.1_ASM2374961v1,GCF_007035805.1,Enterobacter asburiae,94.549,Enterobacter sichuanensis,94.304,0.245,unassigned (<95% to every reference),False
+GCF_023749765.1_ASM2374976v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.771,Enterobacter cloacae,98.71,0.061,Enterobacter cloacae subsp. cloacae,True
+GCF_023749865.1_ASM2374986v1,GCF_905331265.2,Enterobacter cloacae,98.613,Enterobacter cloacae subsp. cloacae,98.573,0.039,Enterobacter cloacae,True
+GCF_023750045.1_ASM2375004v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.692,Enterobacter cloacae,98.627,1.065,Enterobacter cloacae subsp. cloacae,True
+GCF_023750565.1_ASM2375056v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.645,Enterobacter cloacae,98.633,0.012,Enterobacter cloacae subsp. cloacae,True
+GCF_023750965.1_ASM2375096v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.719,Enterobacter cloacae,98.716,0.003,Enterobacter cloacae subsp. cloacae,True
+GCF_023751305.1_ASM2375130v1,GCF_905331265.2,Enterobacter cloacae,98.497,Enterobacter cloacae subsp. cloacae,98.488,0.009,Enterobacter cloacae,True
+GCF_023754265.1_ASM2375426v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.66,Enterobacter cloacae,98.553,0.107,Enterobacter cloacae subsp. cloacae,True
+GCF_024451285.1_ASM2445128v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.647,Enterobacter cloacae,98.62,1.028,Enterobacter cloacae subsp. cloacae,True
+GCF_024451425.1_ASM2445142v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.515,Enterobacter cloacae,98.512,0.003,Enterobacter cloacae subsp. cloacae,True
+GCF_024451445.1_ASM2445144v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,99.676,Enterobacter cloacae,98.641,1.035,Enterobacter cloacae subsp. cloacae,True
+GCF_024583295.1_ASM2458329v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.755,Enterobacter cloacae,98.673,0.081,Enterobacter cloacae subsp. cloacae,True
+GCF_024609825.1_ASM2460982v1,GCF_905331265.2,Enterobacter cloacae,98.707,Enterobacter cloacae subsp. cloacae,98.631,0.075,Enterobacter cloacae,True
+GCF_024706725.1_ASM2470672v1,GCA_043972705.1,Enterobacter cloacae subsp. dissolvens,99.054,Enterobacter cloacae,96.447,2.607,Enterobacter cloacae subsp. dissolvens,True
+GCF_024917615.1_ASM2491761v1,GCA_047119245.1,Enterobacter cloacae subsp. cloacae,98.732,Enterobacter cloacae,98.699,0.034,Enterobacter cloacae subsp. cloacae,True

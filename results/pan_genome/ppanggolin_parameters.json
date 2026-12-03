@@ -1,0 +1,80 @@
+{
+  "status": {
+    "NeighborsGraph": 1,
+    "Partitioned": 1,
+    "defragmented": 0,
+    "geneFamilySequences": 1,
+    "geneSequences": 1,
+    "genesClustered": 1,
+    "genomesAnnotated": 1,
+    "metadata": 1,
+    "modules": 0,
+    "predictedRGP": 0,
+    "spots": 0,
+    "translation_table": 11,
+    "version": "2.3.2"
+  },
+  "numberOfClusters": 23657,
+  "numberOfGenes": 692602,
+  "numberOfGenomes": 148,
+  "numberOfPersistent": 3958,
+  "numberOfShell": 1738,
+  "numberOfCloud": 17961,
+  "numberOfPartitions": 3,
+  "numberOfEdges": 35279,
+  "parameters": {
+    "annotate": {
+      "# used_local_identifiers": true,
+      "use_pseudo": false,
+      "# is_translation_table_user_specified": false,
+      "# translation_table_from_annotation_files": 11,
+      "translation_table": 11,
+      "# read_annotations_from_file": true
+    },
+    "cluster": {
+      "coverage": 0.8,
+      "identity": 0.8,
+      "mode": "1",
+      "# defragmentation": true,
+      "no_defrag": false,
+      "translation_table": 11,
+      "# read_clustering_from_file": false
+    },
+    "graph": {},
+    "partition": {
+      "beta": 0.0,
+      "max_degree_smoothing": 10,
+      "free_dispersion": false,
+      "ICL_margin": 0.05,
+      "seed": 42,
+      "# computed nb of partitions": false,
+      "nb_of_partitions": 3,
+      "# final nb of partitions": 3,
+      "krange": [
+        3,
+        20
+      ]
+    }
+  },
+  "persistentStats": {
+    "min_genomes_frequency": 0.72,
+    "max_genomes_frequency": 1.0,
+    "sd_genomes_frequency": 0.05,
+    "mean_genomes_frequency": 0.97
+  },
+  "shellStats": {
+    "min_genomes_frequency": 0.1,
+    "max_genomes_frequency": 0.71,
+    "sd_genomes_frequency": 0.16,
+    "mean_genomes_frequency": 0.25
+  },
+  "cloudStats": {
+    "min_genomes_frequency": 0.01,
+    "max_genomes_frequency": 0.09,
+    "sd_genomes_frequency": 0.02,
+    "mean_genomes_frequency": 0.02
+  },
+  "numberOfSubpartitions": {
+    "S1": 1738
+  }
+}

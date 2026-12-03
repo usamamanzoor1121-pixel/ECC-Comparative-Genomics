@@ -1,0 +1,18 @@
+gene,chi2,p_value,dof,note,n_hypotheses,p_bonferroni,p_bh_fdr
+Ribonuclease_E,,,,invariant gene; test not defined,,,
+CTP_Synthase,,,,invariant gene; test not defined,,,
+Beta_N_acetylhexosaminidase,,,,invariant gene; test not defined,,,
+TrmG_Methyltransferase,,,,invariant gene; test not defined,,,
+PFL_Activating_Protein,,,,invariant gene; test not defined,,,
+FlhC_Flagellar_Regulator,0.9035,0.6365002604649068,2.0,,9.0,1.0,0.6365002604649068
+Hemagglutinin,108.6172,2.594631884699617e-24,2.0,gene used to build the clusters,9.0,2.335168696229655e-23,1.1675843481148277e-23
+CDI_Toxin,3.8166,0.14832923035948417,2.0,,9.0,1.0,0.19070901046219393
+SrfA_family,4.4955,0.10563489389338053,2.0,,9.0,0.9507140450404248,0.15845234084007082
+SrfB_Virulence,,,,invariant gene; test not defined,,,
+SrfC_Virulence,4.4955,0.10563489389338053,2.0,,9.0,0.9507140450404248,0.15845234084007082
+T6SS_TssG,18.7528,8.469978323420042e-05,2.0,gene used to build the clusters,9.0,0.0007622980491078038,0.0002540993497026013
+Enterobactin_EntC,5.2018,0.07420624043271595,2.0,,9.0,0.6678561638944436,0.15845234084007082
+AmpC_intrinsic,,,,invariant gene; test not defined,,,
+AmpC_acquired_ESBL,1.1661,0.5581943475615536,2.0,,9.0,1.0,0.6279686410067479
+Flagellin_structural,148.0,7.281290178321771e-33,2.0,gene used to build the clusters,9.0,6.553161160489594e-32,6.553161160489594e-32
+Fimbrial_FimA,,,,invariant gene; test not defined,,,

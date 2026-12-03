@@ -1,0 +1,1314 @@
+{
+  "provenance": {
+    "ppanggolin_version": "ppanggolin 2.3.2",
+    "mmseqs_version": "8cc5ce367b5638c4306c2d7cfc652dd099a4643f",
+    "cpu": "6",
+    "fixed: mode": "1 defrag=on translation_table=11 partition_K=3 beta=0 seed=42",
+    "date": "2026-11-27T11:59:27+05:00"
+  },
+  "design": "one dimension varied at a time about the 80/80 baseline; mode 1, defragmentation on, translation table 11, partitioning K = 3, beta = 0, seed 42 held constant. Every run, including the baseline, was built from the same annotation inputs with one recorded MMseqs2 build, so this is a controlled comparison and not a reproduction of the primary clustering, whose MMseqs2 build was not recorded",
+  "n_runs_requested": 10,
+  "n_runs_completed": 10,
+  "runs_failed": [],
+  "recorded_build_rerun_vs_primary_run": {
+    "primary_run": {
+      "families": 23657,
+      "persistent": 3958,
+      "shell": 1738,
+      "cloud": 17961
+    },
+    "rerun_80_80": {
+      "n_gene_families": 23652,
+      "persistent": 3958,
+      "shell": 1739,
+      "cloud": 17955
+    },
+    "difference_in_families": -5,
+    "pct_difference": -0.02,
+    "interpretation": "re-running the 80/80 setting under a recorded MMseqs2 build reproduces the primary family count to within a few families, so the unrecorded build used for the primary clustering is not a material source of uncertainty"
+  },
+  "across_all_settings": {
+    "n_gene_families": {
+      "min": 18068.0,
+      "max": 38213.0
+    },
+    "persistent": {
+      "min": 3624.0,
+      "max": 3969.0
+    },
+    "persistent_pct": {
+      "min": 9.48,
+      "max": 21.34
+    },
+    "shell_pct": {
+      "min": 2.63,
+      "max": 8.58
+    },
+    "cloud_pct": {
+      "min": 70.08,
+      "max": 87.88
+    },
+    "singleton_families": {
+      "min": 5721.0,
+      "max": 16969.0
+    }
+  },
+  "pangenome_by_run": [
+    {
+      "run": "id0.50_cov0.80",
+      "status": "ok",
+      "identity": 0.5,
+      "coverage": 0.8,
+      "dimension": "identity",
+      "n_genomes": 148,
+      "n_gene_families": 18068,
+      "persistent": 3855,
+      "shell": 1551,
+      "cloud": 12662,
+      "persistent_pct": 21.34,
+      "shell_pct": 8.58,
+      "cloud_pct": 70.08,
+      "singleton_families": 5721,
+      "families_in_all_genomes": 2027,
+      "pct_change_in_families_vs_primary_run": -23.63
+    },
+    {
+      "run": "id0.60_cov0.80",
+      "status": "ok",
+      "identity": 0.6,
+      "coverage": 0.8,
+      "dimension": "identity",
+      "n_genomes": 148,
+      "n_gene_families": 19779,
+      "persistent": 3912,
+      "shell": 1600,
+      "cloud": 14267,
+      "persistent_pct": 19.78,
+      "shell_pct": 8.09,
+      "cloud_pct": 72.13,
+      "singleton_families": 6655,
+      "families_in_all_genomes": 2028,
+      "pct_change_in_families_vs_primary_run": -16.39
+    },
+    {
+      "run": "id0.70_cov0.80",
+      "status": "ok",
+      "identity": 0.7,
+      "coverage": 0.8,
+      "dimension": "identity",
+      "n_genomes": 148,
+      "n_gene_families": 21485,
+      "persistent": 3948,
+      "shell": 1752,
+      "cloud": 15785,
+      "persistent_pct": 18.38,
+      "shell_pct": 8.15,
+      "cloud_pct": 73.47,
+      "singleton_families": 7620,
+      "families_in_all_genomes": 2014,
+      "pct_change_in_families_vs_primary_run": -9.18
+    },
+    {
+      "run": "id0.80_cov0.50",
+      "status": "ok",
+      "identity": 0.8,
+      "coverage": 0.5,
+      "dimension": "coverage",
+      "n_genomes": 148,
+      "n_gene_families": 23184,
+      "persistent": 3959,
+      "shell": 1742,
+      "cloud": 17483,
+      "persistent_pct": 17.08,
+      "shell_pct": 7.51,
+      "cloud_pct": 75.41,
+      "singleton_families": 8505,
+      "families_in_all_genomes": 1996,
+      "pct_change_in_families_vs_primary_run": -2.0
+    },
+    {
+      "run": "id0.80_cov0.60",
+      "status": "ok",
+      "identity": 0.8,
+      "coverage": 0.6,
+      "dimension": "coverage",
+      "n_genomes": 148,
+      "n_gene_families": 23309,
+      "persistent": 3958,
+      "shell": 1743,
+      "cloud": 17608,
+      "persistent_pct": 16.98,
+      "shell_pct": 7.48,
+      "cloud_pct": 75.54,
+      "singleton_families": 8588,
+      "families_in_all_genomes": 1994,
+      "pct_change_in_families_vs_primary_run": -1.47
+    },
+    {
+      "run": "id0.80_cov0.70",
+      "status": "ok",
+      "identity": 0.8,
+      "coverage": 0.7,
+      "dimension": "coverage",
+      "n_genomes": 148,
+      "n_gene_families": 23442,
+      "persistent": 3959,
+      "shell": 1738,
+      "cloud": 17745,
+      "persistent_pct": 16.89,
+      "shell_pct": 7.41,
+      "cloud_pct": 75.7,
+      "singleton_families": 8679,
+      "families_in_all_genomes": 1993,
+      "pct_change_in_families_vs_primary_run": -0.91
+    },
+    {
+      "run": "id0.80_cov0.80",
+      "status": "ok",
+      "identity": 0.8,
+      "coverage": 0.8,
+      "dimension": "baseline",
+      "n_genomes": 148,
+      "n_gene_families": 23652,
+      "persistent": 3958,
+      "shell": 1739,
+      "cloud": 17955,
+      "persistent_pct": 16.73,
+      "shell_pct": 7.35,
+      "cloud_pct": 75.91,
+      "singleton_families": 8809,
+      "families_in_all_genomes": 1992,
+      "pct_change_in_families_vs_primary_run": -0.02
+    },
+    {
+      "run": "id0.80_cov0.90",
+      "status": "ok",
+      "identity": 0.8,
+      "coverage": 0.9,
+      "dimension": "coverage",
+      "n_genomes": 148,
+      "n_gene_families": 24081,
+      "persistent": 3958,
+      "shell": 1729,
+      "cloud": 18394,
+      "persistent_pct": 16.44,
+      "shell_pct": 7.18,
+      "cloud_pct": 76.38,
+      "singleton_families": 9068,
+      "families_in_all_genomes": 1983,
+      "pct_change_in_families_vs_primary_run": 1.79
+    },
+    {
+      "run": "id0.90_cov0.80",
+      "status": "ok",
+      "identity": 0.9,
+      "coverage": 0.8,
+      "dimension": "identity",
+      "n_genomes": 148,
+      "n_gene_families": 28750,
+      "persistent": 3969,
+      "shell": 1815,
+      "cloud": 22966,
+      "persistent_pct": 13.81,
+      "shell_pct": 6.31,
+      "cloud_pct": 79.88,
+      "singleton_families": 11631,
+      "families_in_all_genomes": 1833,
+      "pct_change_in_families_vs_primary_run": 21.53
+    },
+    {
+      "run": "id0.95_cov0.80",
+      "status": "ok",
+      "identity": 0.95,
+      "coverage": 0.8,
+      "dimension": "identity",
+      "n_genomes": 148,
+      "n_gene_families": 38213,
+      "persistent": 3624,
+      "shell": 1006,
+      "cloud": 33583,
+      "persistent_pct": 9.48,
+      "shell_pct": 2.63,
+      "cloud_pct": 87.88,
+      "singleton_families": 16969,
+      "families_in_all_genomes": 1397,
+      "pct_change_in_families_vs_primary_run": 61.53
+    }
+  ],
+  "targets_by_run": [
+    {
+      "run": "id0.50_cov0.80",
+      "identity": 0.5,
+      "coverage": 0.8,
+      "target": "Flagellin_structural",
+      "n_families_matched": 10,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "ABR32_RS20430",
+      "single_family_n_genomes": 148,
+      "single_family_pct": 100.0
+    },
+    {
+      "run": "id0.50_cov0.80",
+      "identity": 0.5,
+      "coverage": 0.8,
+      "target": "Hemagglutinin_TPS",
+      "n_families_matched": 7,
+      "function_level_n_genomes": 127,
+      "function_level_pct": 85.81,
+      "largest_single_family": "FYC79_RS20970",
+      "single_family_n_genomes": 119,
+      "single_family_pct": 80.41
+    },
+    {
+      "run": "id0.50_cov0.80",
+      "identity": 0.5,
+      "coverage": 0.8,
+      "target": "T6SS_TssG",
+      "n_families_matched": 8,
+      "function_level_n_genomes": 142,
+      "function_level_pct": 95.95,
+      "largest_single_family": "ABR32_RS08845",
+      "single_family_n_genomes": 140,
+      "single_family_pct": 94.59
+    },
+    {
+      "run": "id0.50_cov0.80",
+      "identity": 0.5,
+      "coverage": 0.8,
+      "target": "CDI_system_any",
+      "n_families_matched": 10,
+      "function_level_n_genomes": 133,
+      "function_level_pct": 89.86,
+      "largest_single_family": "FYC79_RS20970",
+      "single_family_n_genomes": 119,
+      "single_family_pct": 80.41
+    },
+    {
+      "run": "id0.50_cov0.80",
+      "identity": 0.5,
+      "coverage": 0.8,
+      "target": "SrfB_Virulence",
+      "n_families_matched": 1,
+      "function_level_n_genomes": 144,
+      "function_level_pct": 97.3,
+      "largest_single_family": "HWQ17_RS10940",
+      "single_family_n_genomes": 144,
+      "single_family_pct": 97.3
+    },
+    {
+      "run": "id0.50_cov0.80",
+      "identity": 0.5,
+      "coverage": 0.8,
+      "target": "SrfA_family",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "HWQ14_RS15830",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.50_cov0.80",
+      "identity": 0.5,
+      "coverage": 0.8,
+      "target": "SrfC_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ADB56_RS21770",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.50_cov0.80",
+      "identity": 0.5,
+      "coverage": 0.8,
+      "target": "AmpC_acquired",
+      "n_families_matched": 1,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "DD600_RS24445",
+      "single_family_n_genomes": 148,
+      "single_family_pct": 100.0
+    },
+    {
+      "run": "id0.60_cov0.80",
+      "identity": 0.6,
+      "coverage": 0.8,
+      "target": "Flagellin_structural",
+      "n_families_matched": 14,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "ABR32_RS20430",
+      "single_family_n_genomes": 148,
+      "single_family_pct": 100.0
+    },
+    {
+      "run": "id0.60_cov0.80",
+      "identity": 0.6,
+      "coverage": 0.8,
+      "target": "Hemagglutinin_TPS",
+      "n_families_matched": 7,
+      "function_level_n_genomes": 127,
+      "function_level_pct": 85.81,
+      "largest_single_family": "FYC79_RS20970",
+      "single_family_n_genomes": 119,
+      "single_family_pct": 80.41
+    },
+    {
+      "run": "id0.60_cov0.80",
+      "identity": 0.6,
+      "coverage": 0.8,
+      "target": "T6SS_TssG",
+      "n_families_matched": 10,
+      "function_level_n_genomes": 142,
+      "function_level_pct": 95.95,
+      "largest_single_family": "ABR32_RS08845",
+      "single_family_n_genomes": 140,
+      "single_family_pct": 94.59
+    },
+    {
+      "run": "id0.60_cov0.80",
+      "identity": 0.6,
+      "coverage": 0.8,
+      "target": "CDI_system_any",
+      "n_families_matched": 12,
+      "function_level_n_genomes": 133,
+      "function_level_pct": 89.86,
+      "largest_single_family": "FYC79_RS20970",
+      "single_family_n_genomes": 119,
+      "single_family_pct": 80.41
+    },
+    {
+      "run": "id0.60_cov0.80",
+      "identity": 0.6,
+      "coverage": 0.8,
+      "target": "SrfB_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 144,
+      "function_level_pct": 97.3,
+      "largest_single_family": "ABR32_RS16635",
+      "single_family_n_genomes": 143,
+      "single_family_pct": 96.62
+    },
+    {
+      "run": "id0.60_cov0.80",
+      "identity": 0.6,
+      "coverage": 0.8,
+      "target": "SrfA_family",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16640",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.60_cov0.80",
+      "identity": 0.6,
+      "coverage": 0.8,
+      "target": "SrfC_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16630",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.60_cov0.80",
+      "identity": 0.6,
+      "coverage": 0.8,
+      "target": "AmpC_acquired",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "ABR32_RS07185",
+      "single_family_n_genomes": 148,
+      "single_family_pct": 100.0
+    },
+    {
+      "run": "id0.70_cov0.80",
+      "identity": 0.7,
+      "coverage": 0.8,
+      "target": "Flagellin_structural",
+      "n_families_matched": 23,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "ABR32_RS20430",
+      "single_family_n_genomes": 148,
+      "single_family_pct": 100.0
+    },
+    {
+      "run": "id0.70_cov0.80",
+      "identity": 0.7,
+      "coverage": 0.8,
+      "target": "Hemagglutinin_TPS",
+      "n_families_matched": 9,
+      "function_level_n_genomes": 126,
+      "function_level_pct": 85.14,
+      "largest_single_family": "FYC79_RS20970",
+      "single_family_n_genomes": 118,
+      "single_family_pct": 79.73
+    },
+    {
+      "run": "id0.70_cov0.80",
+      "identity": 0.7,
+      "coverage": 0.8,
+      "target": "T6SS_TssG",
+      "n_families_matched": 11,
+      "function_level_n_genomes": 142,
+      "function_level_pct": 95.95,
+      "largest_single_family": "ABR32_RS08845",
+      "single_family_n_genomes": 140,
+      "single_family_pct": 94.59
+    },
+    {
+      "run": "id0.70_cov0.80",
+      "identity": 0.7,
+      "coverage": 0.8,
+      "target": "CDI_system_any",
+      "n_families_matched": 12,
+      "function_level_n_genomes": 132,
+      "function_level_pct": 89.19,
+      "largest_single_family": "FYC79_RS20970",
+      "single_family_n_genomes": 118,
+      "single_family_pct": 79.73
+    },
+    {
+      "run": "id0.70_cov0.80",
+      "identity": 0.7,
+      "coverage": 0.8,
+      "target": "SrfB_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 144,
+      "function_level_pct": 97.3,
+      "largest_single_family": "ABR32_RS16635",
+      "single_family_n_genomes": 143,
+      "single_family_pct": 96.62
+    },
+    {
+      "run": "id0.70_cov0.80",
+      "identity": 0.7,
+      "coverage": 0.8,
+      "target": "SrfA_family",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16640",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.70_cov0.80",
+      "identity": 0.7,
+      "coverage": 0.8,
+      "target": "SrfC_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16630",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.70_cov0.80",
+      "identity": 0.7,
+      "coverage": 0.8,
+      "target": "AmpC_acquired",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "L8P05_RS20430",
+      "single_family_n_genomes": 148,
+      "single_family_pct": 100.0
+    },
+    {
+      "run": "id0.80_cov0.50",
+      "identity": 0.8,
+      "coverage": 0.5,
+      "target": "Flagellin_structural",
+      "n_families_matched": 37,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "CGQ17_RS18255",
+      "single_family_n_genomes": 105,
+      "single_family_pct": 70.95
+    },
+    {
+      "run": "id0.80_cov0.50",
+      "identity": 0.8,
+      "coverage": 0.5,
+      "target": "Hemagglutinin_TPS",
+      "n_families_matched": 7,
+      "function_level_n_genomes": 126,
+      "function_level_pct": 85.14,
+      "largest_single_family": "HWQ14_RS08230",
+      "single_family_n_genomes": 118,
+      "single_family_pct": 79.73
+    },
+    {
+      "run": "id0.80_cov0.50",
+      "identity": 0.8,
+      "coverage": 0.5,
+      "target": "T6SS_TssG",
+      "n_families_matched": 12,
+      "function_level_n_genomes": 142,
+      "function_level_pct": 95.95,
+      "largest_single_family": "ABR32_RS08845",
+      "single_family_n_genomes": 140,
+      "single_family_pct": 94.59
+    },
+    {
+      "run": "id0.80_cov0.50",
+      "identity": 0.8,
+      "coverage": 0.5,
+      "target": "CDI_system_any",
+      "n_families_matched": 13,
+      "function_level_n_genomes": 131,
+      "function_level_pct": 88.51,
+      "largest_single_family": "HWQ14_RS08230",
+      "single_family_n_genomes": 118,
+      "single_family_pct": 79.73
+    },
+    {
+      "run": "id0.80_cov0.50",
+      "identity": 0.8,
+      "coverage": 0.5,
+      "target": "SrfB_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 144,
+      "function_level_pct": 97.3,
+      "largest_single_family": "ABR32_RS16635",
+      "single_family_n_genomes": 143,
+      "single_family_pct": 96.62
+    },
+    {
+      "run": "id0.80_cov0.50",
+      "identity": 0.8,
+      "coverage": 0.5,
+      "target": "SrfA_family",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16640",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.80_cov0.50",
+      "identity": 0.8,
+      "coverage": 0.5,
+      "target": "SrfC_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16630",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.80_cov0.50",
+      "identity": 0.8,
+      "coverage": 0.5,
+      "target": "AmpC_acquired",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 6,
+      "function_level_pct": 4.05,
+      "largest_single_family": "DD600_RS24445",
+      "single_family_n_genomes": 4,
+      "single_family_pct": 2.7
+    },
+    {
+      "run": "id0.80_cov0.60",
+      "identity": 0.8,
+      "coverage": 0.6,
+      "target": "Flagellin_structural",
+      "n_families_matched": 37,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "CGQ17_RS18255",
+      "single_family_n_genomes": 104,
+      "single_family_pct": 70.27
+    },
+    {
+      "run": "id0.80_cov0.60",
+      "identity": 0.8,
+      "coverage": 0.6,
+      "target": "Hemagglutinin_TPS",
+      "n_families_matched": 9,
+      "function_level_n_genomes": 125,
+      "function_level_pct": 84.46,
+      "largest_single_family": "HWQ14_RS08230",
+      "single_family_n_genomes": 117,
+      "single_family_pct": 79.05
+    },
+    {
+      "run": "id0.80_cov0.60",
+      "identity": 0.8,
+      "coverage": 0.6,
+      "target": "T6SS_TssG",
+      "n_families_matched": 12,
+      "function_level_n_genomes": 142,
+      "function_level_pct": 95.95,
+      "largest_single_family": "ABR32_RS08845",
+      "single_family_n_genomes": 140,
+      "single_family_pct": 94.59
+    },
+    {
+      "run": "id0.80_cov0.60",
+      "identity": 0.8,
+      "coverage": 0.6,
+      "target": "CDI_system_any",
+      "n_families_matched": 13,
+      "function_level_n_genomes": 131,
+      "function_level_pct": 88.51,
+      "largest_single_family": "HWQ14_RS08230",
+      "single_family_n_genomes": 117,
+      "single_family_pct": 79.05
+    },
+    {
+      "run": "id0.80_cov0.60",
+      "identity": 0.8,
+      "coverage": 0.6,
+      "target": "SrfB_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 144,
+      "function_level_pct": 97.3,
+      "largest_single_family": "ABR32_RS16635",
+      "single_family_n_genomes": 143,
+      "single_family_pct": 96.62
+    },
+    {
+      "run": "id0.80_cov0.60",
+      "identity": 0.8,
+      "coverage": 0.6,
+      "target": "SrfA_family",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16640",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.80_cov0.60",
+      "identity": 0.8,
+      "coverage": 0.6,
+      "target": "SrfC_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16630",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.80_cov0.60",
+      "identity": 0.8,
+      "coverage": 0.6,
+      "target": "AmpC_acquired",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 6,
+      "function_level_pct": 4.05,
+      "largest_single_family": "DD600_RS24445",
+      "single_family_n_genomes": 4,
+      "single_family_pct": 2.7
+    },
+    {
+      "run": "id0.80_cov0.70",
+      "identity": 0.8,
+      "coverage": 0.7,
+      "target": "Flagellin_structural",
+      "n_families_matched": 37,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "CGQ17_RS18255",
+      "single_family_n_genomes": 102,
+      "single_family_pct": 68.92
+    },
+    {
+      "run": "id0.80_cov0.70",
+      "identity": 0.8,
+      "coverage": 0.7,
+      "target": "Hemagglutinin_TPS",
+      "n_families_matched": 10,
+      "function_level_n_genomes": 125,
+      "function_level_pct": 84.46,
+      "largest_single_family": "HWQ14_RS08230",
+      "single_family_n_genomes": 116,
+      "single_family_pct": 78.38
+    },
+    {
+      "run": "id0.80_cov0.70",
+      "identity": 0.8,
+      "coverage": 0.7,
+      "target": "T6SS_TssG",
+      "n_families_matched": 12,
+      "function_level_n_genomes": 142,
+      "function_level_pct": 95.95,
+      "largest_single_family": "ABR32_RS08845",
+      "single_family_n_genomes": 140,
+      "single_family_pct": 94.59
+    },
+    {
+      "run": "id0.80_cov0.70",
+      "identity": 0.8,
+      "coverage": 0.7,
+      "target": "CDI_system_any",
+      "n_families_matched": 13,
+      "function_level_n_genomes": 131,
+      "function_level_pct": 88.51,
+      "largest_single_family": "HWQ14_RS08230",
+      "single_family_n_genomes": 116,
+      "single_family_pct": 78.38
+    },
+    {
+      "run": "id0.80_cov0.70",
+      "identity": 0.8,
+      "coverage": 0.7,
+      "target": "SrfB_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 144,
+      "function_level_pct": 97.3,
+      "largest_single_family": "ABR32_RS16635",
+      "single_family_n_genomes": 143,
+      "single_family_pct": 96.62
+    },
+    {
+      "run": "id0.80_cov0.70",
+      "identity": 0.8,
+      "coverage": 0.7,
+      "target": "SrfA_family",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16640",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.80_cov0.70",
+      "identity": 0.8,
+      "coverage": 0.7,
+      "target": "SrfC_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16630",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.80_cov0.70",
+      "identity": 0.8,
+      "coverage": 0.7,
+      "target": "AmpC_acquired",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 6,
+      "function_level_pct": 4.05,
+      "largest_single_family": "DD600_RS24445",
+      "single_family_n_genomes": 4,
+      "single_family_pct": 2.7
+    },
+    {
+      "run": "id0.80_cov0.80",
+      "identity": 0.8,
+      "coverage": 0.8,
+      "target": "Flagellin_structural",
+      "n_families_matched": 37,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "CGQ17_RS18255",
+      "single_family_n_genomes": 102,
+      "single_family_pct": 68.92
+    },
+    {
+      "run": "id0.80_cov0.80",
+      "identity": 0.8,
+      "coverage": 0.8,
+      "target": "Hemagglutinin_TPS",
+      "n_families_matched": 9,
+      "function_level_n_genomes": 126,
+      "function_level_pct": 85.14,
+      "largest_single_family": "ABR32_RS12825",
+      "single_family_n_genomes": 116,
+      "single_family_pct": 78.38
+    },
+    {
+      "run": "id0.80_cov0.80",
+      "identity": 0.8,
+      "coverage": 0.8,
+      "target": "T6SS_TssG",
+      "n_families_matched": 12,
+      "function_level_n_genomes": 142,
+      "function_level_pct": 95.95,
+      "largest_single_family": "ABR32_RS08845",
+      "single_family_n_genomes": 140,
+      "single_family_pct": 94.59
+    },
+    {
+      "run": "id0.80_cov0.80",
+      "identity": 0.8,
+      "coverage": 0.8,
+      "target": "CDI_system_any",
+      "n_families_matched": 13,
+      "function_level_n_genomes": 132,
+      "function_level_pct": 89.19,
+      "largest_single_family": "ABR32_RS12825",
+      "single_family_n_genomes": 116,
+      "single_family_pct": 78.38
+    },
+    {
+      "run": "id0.80_cov0.80",
+      "identity": 0.8,
+      "coverage": 0.8,
+      "target": "SrfB_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 144,
+      "function_level_pct": 97.3,
+      "largest_single_family": "ABR32_RS16635",
+      "single_family_n_genomes": 143,
+      "single_family_pct": 96.62
+    },
+    {
+      "run": "id0.80_cov0.80",
+      "identity": 0.8,
+      "coverage": 0.8,
+      "target": "SrfA_family",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16640",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.80_cov0.80",
+      "identity": 0.8,
+      "coverage": 0.8,
+      "target": "SrfC_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16630",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.80_cov0.80",
+      "identity": 0.8,
+      "coverage": 0.8,
+      "target": "AmpC_acquired",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 6,
+      "function_level_pct": 4.05,
+      "largest_single_family": "DD600_RS24445",
+      "single_family_n_genomes": 4,
+      "single_family_pct": 2.7
+    },
+    {
+      "run": "id0.80_cov0.90",
+      "identity": 0.8,
+      "coverage": 0.9,
+      "target": "Flagellin_structural",
+      "n_families_matched": 37,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "CGQ17_RS18255",
+      "single_family_n_genomes": 102,
+      "single_family_pct": 68.92
+    },
+    {
+      "run": "id0.80_cov0.90",
+      "identity": 0.8,
+      "coverage": 0.9,
+      "target": "Hemagglutinin_TPS",
+      "n_families_matched": 10,
+      "function_level_n_genomes": 126,
+      "function_level_pct": 85.14,
+      "largest_single_family": "ABR32_RS12825",
+      "single_family_n_genomes": 115,
+      "single_family_pct": 77.7
+    },
+    {
+      "run": "id0.80_cov0.90",
+      "identity": 0.8,
+      "coverage": 0.9,
+      "target": "T6SS_TssG",
+      "n_families_matched": 12,
+      "function_level_n_genomes": 142,
+      "function_level_pct": 95.95,
+      "largest_single_family": "ABR32_RS08845",
+      "single_family_n_genomes": 140,
+      "single_family_pct": 94.59
+    },
+    {
+      "run": "id0.80_cov0.90",
+      "identity": 0.8,
+      "coverage": 0.9,
+      "target": "CDI_system_any",
+      "n_families_matched": 14,
+      "function_level_n_genomes": 132,
+      "function_level_pct": 89.19,
+      "largest_single_family": "ABR32_RS12825",
+      "single_family_n_genomes": 115,
+      "single_family_pct": 77.7
+    },
+    {
+      "run": "id0.80_cov0.90",
+      "identity": 0.8,
+      "coverage": 0.9,
+      "target": "SrfB_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 144,
+      "function_level_pct": 97.3,
+      "largest_single_family": "ABR32_RS16635",
+      "single_family_n_genomes": 143,
+      "single_family_pct": 96.62
+    },
+    {
+      "run": "id0.80_cov0.90",
+      "identity": 0.8,
+      "coverage": 0.9,
+      "target": "SrfA_family",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16640",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.80_cov0.90",
+      "identity": 0.8,
+      "coverage": 0.9,
+      "target": "SrfC_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16630",
+      "single_family_n_genomes": 146,
+      "single_family_pct": 98.65
+    },
+    {
+      "run": "id0.80_cov0.90",
+      "identity": 0.8,
+      "coverage": 0.9,
+      "target": "AmpC_acquired",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 6,
+      "function_level_pct": 4.05,
+      "largest_single_family": "DD600_RS24445",
+      "single_family_n_genomes": 4,
+      "single_family_pct": 2.7
+    },
+    {
+      "run": "id0.90_cov0.80",
+      "identity": 0.9,
+      "coverage": 0.8,
+      "target": "Flagellin_structural",
+      "n_families_matched": 45,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "ABR32_RS09825",
+      "single_family_n_genomes": 99,
+      "single_family_pct": 66.89
+    },
+    {
+      "run": "id0.90_cov0.80",
+      "identity": 0.9,
+      "coverage": 0.8,
+      "target": "Hemagglutinin_TPS",
+      "n_families_matched": 16,
+      "function_level_n_genomes": 127,
+      "function_level_pct": 85.81,
+      "largest_single_family": "ABR32_RS07475",
+      "single_family_n_genomes": 84,
+      "single_family_pct": 56.76
+    },
+    {
+      "run": "id0.90_cov0.80",
+      "identity": 0.9,
+      "coverage": 0.8,
+      "target": "T6SS_TssG",
+      "n_families_matched": 17,
+      "function_level_n_genomes": 142,
+      "function_level_pct": 95.95,
+      "largest_single_family": "ABR32_RS08845",
+      "single_family_n_genomes": 140,
+      "single_family_pct": 94.59
+    },
+    {
+      "run": "id0.90_cov0.80",
+      "identity": 0.9,
+      "coverage": 0.8,
+      "target": "CDI_system_any",
+      "n_families_matched": 13,
+      "function_level_n_genomes": 107,
+      "function_level_pct": 72.3,
+      "largest_single_family": "ABR35_RS13260",
+      "single_family_n_genomes": 75,
+      "single_family_pct": 50.68
+    },
+    {
+      "run": "id0.90_cov0.80",
+      "identity": 0.9,
+      "coverage": 0.8,
+      "target": "SrfB_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 144,
+      "function_level_pct": 97.3,
+      "largest_single_family": "ABR32_RS16635",
+      "single_family_n_genomes": 143,
+      "single_family_pct": 96.62
+    },
+    {
+      "run": "id0.90_cov0.80",
+      "identity": 0.9,
+      "coverage": 0.8,
+      "target": "SrfA_family",
+      "n_families_matched": 5,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "LWU68_RS16735",
+      "single_family_n_genomes": 137,
+      "single_family_pct": 92.57
+    },
+    {
+      "run": "id0.90_cov0.80",
+      "identity": 0.9,
+      "coverage": 0.8,
+      "target": "SrfC_Virulence",
+      "n_families_matched": 5,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16630",
+      "single_family_n_genomes": 129,
+      "single_family_pct": 87.16
+    },
+    {
+      "run": "id0.90_cov0.80",
+      "identity": 0.9,
+      "coverage": 0.8,
+      "target": "AmpC_acquired",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 6,
+      "function_level_pct": 4.05,
+      "largest_single_family": "DD600_RS24445",
+      "single_family_n_genomes": 4,
+      "single_family_pct": 2.7
+    },
+    {
+      "run": "id0.95_cov0.80",
+      "identity": 0.95,
+      "coverage": 0.8,
+      "target": "Flagellin_structural",
+      "n_families_matched": 46,
+      "function_level_n_genomes": 148,
+      "function_level_pct": 100.0,
+      "largest_single_family": "ABR32_RS09825",
+      "single_family_n_genomes": 99,
+      "single_family_pct": 66.89
+    },
+    {
+      "run": "id0.95_cov0.80",
+      "identity": 0.95,
+      "coverage": 0.8,
+      "target": "Hemagglutinin_TPS",
+      "n_families_matched": 20,
+      "function_level_n_genomes": 126,
+      "function_level_pct": 85.14,
+      "largest_single_family": "ABR32_RS07475",
+      "single_family_n_genomes": 84,
+      "single_family_pct": 56.76
+    },
+    {
+      "run": "id0.95_cov0.80",
+      "identity": 0.95,
+      "coverage": 0.8,
+      "target": "T6SS_TssG",
+      "n_families_matched": 23,
+      "function_level_n_genomes": 142,
+      "function_level_pct": 95.95,
+      "largest_single_family": "ABR32_RS08845",
+      "single_family_n_genomes": 123,
+      "single_family_pct": 83.11
+    },
+    {
+      "run": "id0.95_cov0.80",
+      "identity": 0.95,
+      "coverage": 0.8,
+      "target": "CDI_system_any",
+      "n_families_matched": 13,
+      "function_level_n_genomes": 107,
+      "function_level_pct": 72.3,
+      "largest_single_family": "ABR35_RS13260",
+      "single_family_n_genomes": 75,
+      "single_family_pct": 50.68
+    },
+    {
+      "run": "id0.95_cov0.80",
+      "identity": 0.95,
+      "coverage": 0.8,
+      "target": "SrfB_Virulence",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 144,
+      "function_level_pct": 97.3,
+      "largest_single_family": "ABR32_RS16635",
+      "single_family_n_genomes": 143,
+      "single_family_pct": 96.62
+    },
+    {
+      "run": "id0.95_cov0.80",
+      "identity": 0.95,
+      "coverage": 0.8,
+      "target": "SrfA_family",
+      "n_families_matched": 11,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16640",
+      "single_family_n_genomes": 125,
+      "single_family_pct": 84.46
+    },
+    {
+      "run": "id0.95_cov0.80",
+      "identity": 0.95,
+      "coverage": 0.8,
+      "target": "SrfC_Virulence",
+      "n_families_matched": 10,
+      "function_level_n_genomes": 146,
+      "function_level_pct": 98.65,
+      "largest_single_family": "ABR32_RS16630",
+      "single_family_n_genomes": 128,
+      "single_family_pct": 86.49
+    },
+    {
+      "run": "id0.95_cov0.80",
+      "identity": 0.95,
+      "coverage": 0.8,
+      "target": "AmpC_acquired",
+      "n_families_matched": 2,
+      "function_level_n_genomes": 6,
+      "function_level_pct": 4.05,
+      "largest_single_family": "DD600_RS24445",
+      "single_family_n_genomes": 4,
+      "single_family_pct": 2.7
+    }
+  ],
+  "target_stability": {
+    "AmpC_acquired": {
+      "function_level_pct": {
+        "min": 4.05,
+        "max": 100.0
+      },
+      "single_family_pct": {
+        "min": 2.7,
+        "max": 100.0
+      },
+      "n_families_matched": {
+        "min": 1,
+        "max": 2
+      }
+    },
+    "CDI_system_any": {
+      "function_level_pct": {
+        "min": 72.3,
+        "max": 89.86
+      },
+      "single_family_pct": {
+        "min": 50.68,
+        "max": 80.41
+      },
+      "n_families_matched": {
+        "min": 10,
+        "max": 14
+      }
+    },
+    "Flagellin_structural": {
+      "function_level_pct": {
+        "min": 100.0,
+        "max": 100.0
+      },
+      "single_family_pct": {
+        "min": 66.89,
+        "max": 100.0
+      },
+      "n_families_matched": {
+        "min": 10,
+        "max": 46
+      }
+    },
+    "Hemagglutinin_TPS": {
+      "function_level_pct": {
+        "min": 84.46,
+        "max": 85.81
+      },
+      "single_family_pct": {
+        "min": 56.76,
+        "max": 80.41
+      },
+      "n_families_matched": {
+        "min": 7,
+        "max": 20
+      }
+    },
+    "SrfA_family": {
+      "function_level_pct": {
+        "min": 98.65,
+        "max": 98.65
+      },
+      "single_family_pct": {
+        "min": 84.46,
+        "max": 98.65
+      },
+      "n_families_matched": {
+        "min": 2,
+        "max": 11
+      }
+    },
+    "SrfB_Virulence": {
+      "function_level_pct": {
+        "min": 97.3,
+        "max": 97.3
+      },
+      "single_family_pct": {
+        "min": 96.62,
+        "max": 97.3
+      },
+      "n_families_matched": {
+        "min": 1,
+        "max": 2
+      }
+    },
+    "SrfC_Virulence": {
+      "function_level_pct": {
+        "min": 98.65,
+        "max": 98.65
+      },
+      "single_family_pct": {
+        "min": 86.49,
+        "max": 98.65
+      },
+      "n_families_matched": {
+        "min": 2,
+        "max": 10
+      }
+    },
+    "T6SS_TssG": {
+      "function_level_pct": {
+        "min": 95.95,
+        "max": 95.95
+      },
+      "single_family_pct": {
+        "min": 83.11,
+        "max": 94.59
+      },
+      "n_families_matched": {
+        "min": 8,
+        "max": 23
+      }
+    }
+  }
+}
