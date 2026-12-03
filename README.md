@@ -332,7 +332,7 @@ These are characteristics of the study as performed, and are discussed in full i
 
 Code and documentation in this repository are released under the [MIT Licence](LICENSE).
 
-This licence covers **only** the contents of this repository. It does not extend to third-party data: genome assemblies and annotations are subject to [NCBI's data usage policies](https://www.ncbi.nlm.nih.gov/home/about/policies/), and Pfam profile HMMs to the [InterPro/Pfam terms](https://www.ebi.ac.uk/interpro/). Derived result tables and figures in this repository are original work and are covered by the repository licence.
+This licence covers **only** the contents of this repository: the code, the documentation, and the derived result tables and figures. It does not extend to the third-party data the analysis reads, none of which is redistributed here — see [`NOTICE.md`](NOTICE.md) for each source and its terms.
 
 ---
 

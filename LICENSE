@@ -19,16 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This licence covers the contents of this repository only: the analysis code,
-the documentation, and the derived result tables and figures.
-
-It does not extend to third-party data, which this repository does not
-redistribute and which remain subject to their own terms:
-
-  * genome assemblies and annotations - NCBI RefSeq
-    https://www.ncbi.nlm.nih.gov/home/about/policies/
-  * Pfam profile hidden Markov models - InterPro / Pfam
-    https://www.ebi.ac.uk/interpro/

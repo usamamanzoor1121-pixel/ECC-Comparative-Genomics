@@ -2,7 +2,7 @@
 
 Every file in this repository, what it is for, and why it is here - together with every file that was deliberately left out and the reason.
 
-**Included:** 176 files, 8.8 MB.  
+**Included:** 177 files, 8.7 MB.  
 **Excluded and documented below:** 13 large inputs or intermediates and 7 categories of non-analysis material.
 
 The machine-readable form of this inventory, including the exclusions, is `PROJECT_FILE_INVENTORY.csv` in the directory above this repository.
@@ -17,9 +17,10 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 | `.gitignore` | configuration | 2.8 KB | excludes manuscripts, credentials, working data and large intermediates |
 | `CHANGELOG.md` | documentation | 2.8 KB | what each release of this repository contains |
 | `CITATION.cff` | citation metadata | 2.1 KB | machine-readable citation; authorship unconfirmed |
-| `LICENSE` | licence | 1.5 KB | MIT licence for the repository contents |
-| `PROJECT_FILE_INVENTORY.md` | documentation | 21.7 KB | this inventory: every file, its purpose and the decision taken |
-| `README.md` | documentation | 23.9 KB | entry point: question, methods, findings, limitations |
+| `LICENSE` | licence | 1.1 KB | MIT licence for the repository contents |
+| `NOTICE.md` | file | 1.4 KB | repository file |
+| `PROJECT_FILE_INVENTORY.md` | documentation | 21.8 KB | this inventory: every file, its purpose and the decision taken |
+| `README.md` | documentation | 23.8 KB | entry point: question, methods, findings, limitations |
 | `checksums.sha256.tsv` | integrity manifest | 19.2 KB | SHA-256 of every tracked file |
 | `environment.yml` | configuration | 1.1 KB | conda environment including the non-Python tools |
 | `requirements.txt` | configuration | 780 B | pinned Python dependencies |
@@ -29,7 +30,7 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 | File | Type | Size | Purpose |
 |---|---|---|---|
 | `analysis_parameters.yaml` | configuration manifest | 8.7 KB | records the parameters, accessions and software versions the analysis used |
-| `genome_accessions.tsv` | configuration manifest | 29.4 KB | records the parameters, accessions and software versions the analysis used |
+| `genome_accessions.tsv` | configuration manifest | 29.3 KB | records the parameters, accessions and software versions the analysis used |
 | `project_config.yaml` | configuration manifest | 4.3 KB | records the parameters, accessions and software versions the analysis used |
 | `software_versions.tsv` | configuration manifest | 2.0 KB | records the parameters, accessions and software versions the analysis used |
 
@@ -43,23 +44,23 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 
 | File | Type | Size | Purpose |
 |---|---|---|---|
-| `genome_metadata.tsv` | genome metadata | 29.4 KB | identifies and describes every analysed genome |
-| `sample_manifest.tsv` | genome metadata | 24.9 KB | identifies and describes every analysed genome |
+| `genome_metadata.tsv` | genome metadata | 29.3 KB | identifies and describes every analysed genome |
+| `sample_manifest.tsv` | genome metadata | 24.7 KB | identifies and describes every analysed genome |
 
 ### `data/processed/`
 
 | File | Type | Size | Purpose |
 |---|---|---|---|
 | `README.md` | processed data | 2.7 KB | direct input to the statistical and figure stages |
-| `core_loci_used.csv` | processed data | 115.1 KB | direct input to the statistical and figure stages |
-| `family_frequency.csv` | processed data | 1001.5 KB | direct input to the statistical and figure stages |
-| `pangenome_rarefaction.csv` | processed data | 11.3 KB | direct input to the statistical and figure stages |
-| `presence_matrix_scheme_A.csv` | processed data | 9.5 KB | direct input to the statistical and figure stages |
-| `presence_matrix_scheme_B.csv` | processed data | 10.7 KB | direct input to the statistical and figure stages |
-| `presence_matrix_scheme_C.csv` | processed data | 10.7 KB | direct input to the statistical and figure stages |
-| `presence_matrix_scheme_D.csv` | processed data | 10.7 KB | direct input to the statistical and figure stages |
-| `presence_matrix_scheme_D_pure.csv` | processed data | 10.7 KB | direct input to the statistical and figure stages |
-| `presence_matrix_scheme_E.csv` | processed data | 7.3 KB | direct input to the statistical and figure stages |
+| `core_loci_used.csv` | processed data | 113.5 KB | direct input to the statistical and figure stages |
+| `family_frequency.csv` | processed data | 978.4 KB | direct input to the statistical and figure stages |
+| `pangenome_rarefaction.csv` | processed data | 11.1 KB | direct input to the statistical and figure stages |
+| `presence_matrix_scheme_A.csv` | processed data | 9.3 KB | direct input to the statistical and figure stages |
+| `presence_matrix_scheme_B.csv` | processed data | 10.5 KB | direct input to the statistical and figure stages |
+| `presence_matrix_scheme_C.csv` | processed data | 10.5 KB | direct input to the statistical and figure stages |
+| `presence_matrix_scheme_D.csv` | processed data | 10.5 KB | direct input to the statistical and figure stages |
+| `presence_matrix_scheme_D_pure.csv` | processed data | 10.5 KB | direct input to the statistical and figure stages |
+| `presence_matrix_scheme_E.csv` | processed data | 7.2 KB | direct input to the statistical and figure stages |
 
 ### `data/reference/`
 
@@ -98,25 +99,25 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 |---|---|---|---|
 | `cdi_locus_characterisation.pdf` | figure | 31.5 KB | main figure |
 | `cdi_locus_characterisation.png` | figure | 273.0 KB | main figure |
-| `cdi_locus_characterisation.svg` | figure | 142.1 KB | main figure |
+| `cdi_locus_characterisation.svg` | figure | 138.5 KB | main figure |
 | `core_genome_phylogeny.pdf` | figure | 31.0 KB | main figure |
 | `core_genome_phylogeny.png` | figure | 119.8 KB | main figure |
-| `core_genome_phylogeny.svg` | figure | 192.1 KB | main figure |
+| `core_genome_phylogeny.svg` | figure | 187.3 KB | main figure |
 | `genomic_neighbourhood_analysis.pdf` | figure | 31.3 KB | main figure |
 | `genomic_neighbourhood_analysis.png` | figure | 182.1 KB | main figure |
-| `genomic_neighbourhood_analysis.svg` | figure | 152.7 KB | main figure |
+| `genomic_neighbourhood_analysis.svg` | figure | 149.3 KB | main figure |
 | `marker_association_forest.pdf` | figure | 34.8 KB | main figure |
 | `marker_association_forest.png` | figure | 312.5 KB | main figure |
-| `marker_association_forest.svg` | figure | 164.4 KB | main figure |
+| `marker_association_forest.svg` | figure | 160.2 KB | main figure |
 | `marker_distribution.pdf` | figure | 27.8 KB | main figure |
 | `marker_distribution.png` | figure | 166.8 KB | main figure |
-| `marker_distribution.svg` | figure | 90.4 KB | main figure |
+| `marker_distribution.svg` | figure | 87.8 KB | main figure |
 | `pan_genome_accumulation.pdf` | figure | 37.9 KB | main figure |
 | `pan_genome_accumulation.png` | figure | 225.2 KB | main figure |
-| `pan_genome_accumulation.svg` | figure | 115.4 KB | main figure |
+| `pan_genome_accumulation.svg` | figure | 111.8 KB | main figure |
 | `pan_genome_composition.pdf` | figure | 27.8 KB | main figure |
 | `pan_genome_composition.png` | figure | 154.2 KB | main figure |
-| `pan_genome_composition.svg` | figure | 122.0 KB | main figure |
+| `pan_genome_composition.svg` | figure | 118.1 KB | main figure |
 
 ### `figures/supplementary/`
 
@@ -124,13 +125,13 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 |---|---|---|---|
 | `accessory_genome_structure.pdf` | figure | 28.1 KB | supporting figure |
 | `accessory_genome_structure.png` | figure | 180.5 KB | supporting figure |
-| `accessory_genome_structure.svg` | figure | 96.0 KB | supporting figure |
+| `accessory_genome_structure.svg` | figure | 93.4 KB | supporting figure |
 | `clustering_threshold_sensitivity.pdf` | figure | 27.6 KB | supporting figure |
 | `clustering_threshold_sensitivity.png` | figure | 198.2 KB | supporting figure |
-| `clustering_threshold_sensitivity.svg` | figure | 96.3 KB | supporting figure |
+| `clustering_threshold_sensitivity.svg` | figure | 93.7 KB | supporting figure |
 | `marker_panel_construction.pdf` | figure | 31.4 KB | supporting figure |
 | `marker_panel_construction.png` | figure | 150.7 KB | supporting figure |
-| `marker_panel_construction.svg` | figure | 81.4 KB | supporting figure |
+| `marker_panel_construction.svg` | figure | 79.1 KB | supporting figure |
 
 ### `results/`
 
@@ -165,9 +166,9 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 
 | File | Type | Size | Purpose |
 |---|---|---|---|
-| `domain_presence.json` | result | 5.8 KB | panel mapping and domain evidence |
+| `domain_presence.json` | result | 5.6 KB | panel mapping and domain evidence |
 | `domain_validation.json` | result | 34.6 KB | panel mapping and domain evidence |
-| `gene_table_build.json` | result | 826 B | panel mapping and domain evidence |
+| `gene_table_build.json` | result | 798 B | panel mapping and domain evidence |
 | `panel_mapping_summary.json` | result | 56.5 KB | panel mapping and domain evidence |
 
 ### `results/pan_genome/`
@@ -176,7 +177,7 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 |---|---|---|---|
 | `heaps_law.json` | result | 5.2 KB | pan-genome composition and openness |
 | `pangenome_partition_summary.json` | result | 1.8 KB | pan-genome composition and openness |
-| `ppanggolin_parameters.json` | result | 2.0 KB | pan-genome composition and openness |
+| `ppanggolin_parameters.json` | result | 1.9 KB | pan-genome composition and openness |
 | `threshold_sweep.json` | result | 35.7 KB | pan-genome composition and openness |
 
 ### `results/phylogeny/`
@@ -191,8 +192,8 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 
 | File | Type | Size | Purpose |
 |---|---|---|---|
-| `ani_taxonomy.json` | result | 4.7 KB | genome-based taxonomy and dataset reconciliation |
-| `dataset_reconciliation.json` | result | 968 B | genome-based taxonomy and dataset reconciliation |
+| `ani_taxonomy.json` | result | 4.5 KB | genome-based taxonomy and dataset reconciliation |
+| `dataset_reconciliation.json` | result | 927 B | genome-based taxonomy and dataset reconciliation |
 
 ### `scripts/`
 
@@ -274,7 +275,7 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 | `CDI_family_validation.csv` | result table | 36.7 KB | supporting table |
 | `S10_pairwise_associations_all_schemes.csv` | result table | 235.0 KB | supporting table |
 | `S10_pairwise_associations_all_schemes_flagged.csv` | result table | 256.7 KB | supporting table |
-| `S11_cdi_sensitivity_simulation.csv` | result table | 565 B | supporting table |
+| `S11_cdi_sensitivity_simulation.csv` | result table | 552 B | supporting table |
 | `S12_baseline_estimator_comparison.csv` | result table | 10.5 KB | supporting table |
 | `S13_neighbourhood_gene_loci.csv` | result table | 235.3 KB | supporting table |
 | `S14_mobile_element_context.csv` | result table | 134.8 KB | supporting table |
@@ -282,28 +283,28 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 | `S16_jaccard_summary.csv` | result table | 785 B | supporting table |
 | `S17_cluster_chisquare.csv` | result table | 1.4 KB | supporting table |
 | `S18_phylogenetic_signal.csv` | result table | 9.6 KB | supporting table |
-| `S1_genome_quality_control.csv` | result table | 36.7 KB | supporting table |
+| `S1_genome_quality_control.csv` | result table | 36.5 KB | supporting table |
 | `S21_software_versions.csv` | result table | 932 B | supporting table |
-| `S24_cdi_locus_architecture.csv` | result table | 11.4 KB | supporting table |
+| `S24_cdi_locus_architecture.csv` | result table | 11.3 KB | supporting table |
 | `S25_deduplication_sensitivity.csv` | result table | 2.2 KB | supporting table |
-| `S26_ani_reference_assignment.csv` | result table | 23.2 KB | supporting table |
-| `S27_ani_reference_matrix.csv` | result table | 22.5 KB | supporting table |
+| `S26_ani_reference_assignment.csv` | result table | 23.1 KB | supporting table |
+| `S27_ani_reference_matrix.csv` | result table | 22.4 KB | supporting table |
 | `S28_ani_reference_genomes.csv` | result table | 2.8 KB | supporting table |
 | `S29_threshold_sweep_pangenome.csv` | result table | 1.1 KB | supporting table |
-| `S2_dataset_taxonomy.csv` | result table | 30.6 KB | supporting table |
-| `S30_threshold_sweep_targets.csv` | result table | 6.0 KB | supporting table |
-| `S31_functional_target_families.csv` | result table | 13.7 KB | supporting table |
-| `S32_target_definition_overlap.csv` | result table | 16.8 KB | supporting table |
+| `S2_dataset_taxonomy.csv` | result table | 30.5 KB | supporting table |
+| `S30_threshold_sweep_targets.csv` | result table | 5.9 KB | supporting table |
+| `S31_functional_target_families.csv` | result table | 13.4 KB | supporting table |
+| `S32_target_definition_overlap.csv` | result table | 16.6 KB | supporting table |
 | `S33_contrast_pvalues_one_vs_two_sided.csv` | result table | 2.4 KB | supporting table |
 | `S34_multiple_testing_denominators.csv` | result table | 514 B | supporting table |
-| `S35_ani_assignment_vs_clustering.csv` | result table | 453 B | supporting table |
-| `S3_target_family_mapping.csv` | result table | 137.4 KB | supporting table |
-| `S4_candidate_screening.csv` | result table | 5.7 KB | supporting table |
+| `S35_ani_assignment_vs_clustering.csv` | result table | 444 B | supporting table |
+| `S3_target_family_mapping.csv` | result table | 136.5 KB | supporting table |
+| `S4_candidate_screening.csv` | result table | 5.6 KB | supporting table |
 | `S5_prevalence_by_calling_scheme.csv` | result table | 1.7 KB | supporting table |
 | `S6_domain_validation_families.csv` | result table | 1.6 MB | supporting table |
 | `S7_focus_family_domain_profiles.csv` | result table | 7.1 KB | supporting table |
-| `S8_proteome_scan_coverage.csv` | result table | 13.6 KB | supporting table |
-| `S9_domain_copy_number_by_genome.csv` | result table | 7.1 KB | supporting table |
+| `S8_proteome_scan_coverage.csv` | result table | 13.4 KB | supporting table |
+| `S9_domain_copy_number_by_genome.csv` | result table | 7.0 KB | supporting table |
 
 ### `tests/`
 
