@@ -102,8 +102,9 @@ not a shared locus, an operon, or a co-mobilised element.
 
 ## *srfABC*: conserved locus organisation
 
-5 bp and 0 bp intergenic spacing between adjacent genes in **all 144** carriers, and 2,983 bp from *srfA* to *srfC* across *srfB* in all 146, with no genome in
-which the assembly leaves the question open. This is conserved locus
+5 bp and 0 bp intergenic spacing between neighbouring genes in **all 144** genomes that carry all three as intact coding sequences, and 2,983 bp from *srfA* to *srfC* across the *srfB* position in all **146**, with no genome in which the assembly leaves the question open.
+
+The two genomes without an *srfB* call are not missing the gene. Each carries a RefSeq-annotated pseudogene at that position - one frameshifted, one with an internal stop, both annotated *virulence factor SrfB* - which the pan-genome excluded because it was built with pseudogenes switched off. The locus is therefore intact in its organisation across all 146 carriers and degraded in its coding content in two of them, which is a different statement from absence and is the one the data support. This is conserved locus
 organisation, and it explains the statistical association between *srfA* and
 *srfC* completely - two genes in a fixed arrangement co-occur because they are
 one unit.

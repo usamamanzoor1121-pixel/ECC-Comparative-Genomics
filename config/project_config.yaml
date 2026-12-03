@@ -14,8 +14,8 @@ project:
   organism: Enterobacter cloacae complex
   genomes: 148
   licence: MIT
-  # Authorship, affiliations and funding are not yet confirmed; see
-  # CITATION.cff.
+  # Authorship and affiliations are confirmed and recorded in
+  # CITATION.cff; funding is not stated.
 
 roots:
   repository: .

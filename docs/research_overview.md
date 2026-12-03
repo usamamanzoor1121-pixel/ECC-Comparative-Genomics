@@ -23,7 +23,7 @@ one.
 
 This study asks what the ECC pan-genome contains, how its genomes are related,
 and how a panel of named determinants is distributed - and it asks the last
-question **six times, under six independent definitions of gene presence**, so
+question **six times, under six alternative analytical definitions of target presence**, so
 that the dependence of every answer on the definition is measurable rather
 than assumed.
 
@@ -75,8 +75,14 @@ near-duplicate genomes.
 **The determinants that co-occur are not physically linked.** The
 haemagglutinin and flagellin genes are 2.19 Mb apart in the median carrier and
 never within 20 kb in any genome where the assembly can resolve the question.
-*srfABC*, by contrast, is contiguous in all 144 carriers - 5 bp and 0 bp
-spacing - which explains its statistical association completely.
+The *srfABC* genes, by contrast, are adjacent wherever they occur: 5 bp
+between *srfA* and *srfB* and 0 bp between *srfB* and *srfC* in all 144
+genomes carrying all three as intact coding sequences, and 2,983 bp from
+*srfA* to *srfC* across the *srfB* position in all 146. That arrangement
+explains their statistical association completely. In the two genomes
+without an *srfB* call the position is occupied by an annotated
+pseudogene, so 144 is the count of complete three-gene arrangements, not
+the count of genomes carrying the locus.
 
 **The CDI signal resolves into several non-equivalent quantities.** A named
 CdiA toxin in 0.68% of genomes; CDI immunity proteins in 50.7-70.3%; any

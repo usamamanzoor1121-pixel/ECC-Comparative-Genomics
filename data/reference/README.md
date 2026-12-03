@@ -4,11 +4,14 @@
 genome's average nucleotide identity was computed in stage 21:
 
 - **16 *Enterobacter* genomes** - one reference or type-strain genome per
-  named species of the complex and its close relatives. 14 of the 18 are type
-  strains.
+  named species of the complex and its close relatives; 12 of these 16 are
+  type strains. The four that are not are *E. cloacae*, *E. cloacae* subsp.
+  *cloacae*, *E. cloacae* subsp. *dissolvens* and *E. bugandensis*.
 - **2 outgroups** - *Klebsiella pneumoniae* HS11286 and *Escherichia coli*
-  K-12 MG1655, included so that the ANI scale carries values well below the
-  species boundary.
+  K-12 MG1655, both type strains, included so that the ANI scale carries
+  values well below the species boundary.
+
+14 of the 18 are type strains in total.
 
 Each row gives the accession, assembly name, NCBI organism name, RefSeq
 category, assembly level, whether it is a type strain, its role, and a

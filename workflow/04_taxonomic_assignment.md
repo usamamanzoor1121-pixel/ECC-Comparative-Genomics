@@ -15,9 +15,10 @@ are known to be unreliable - and 58 of the candidate assemblies carry an NCBI
 | 18 reference genomes | NCBI, retrieved by accession; listed in `../data/reference/ani_reference_genomes.tsv` |
 
 The reference panel is 16 *Enterobacter* reference or type-strain genomes - one
-per named species of the complex and its close relatives, 14 of them type
-strains - plus *Klebsiella pneumoniae* HS11286 and *Escherichia coli* K-12
-MG1655 as outgroups.
+per named species of the complex and its close relatives, 12 of the 16 being
+type strains - plus *Klebsiella pneumoniae* HS11286 and *Escherichia coli* K-12
+MG1655 as outgroups, both also type strains. 14 of the 18 are type strains
+in total.
 
 ## Software
 

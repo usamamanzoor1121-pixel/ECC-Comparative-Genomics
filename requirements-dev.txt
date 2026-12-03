@@ -1,0 +1,16 @@
+# Dependencies for the test suite only; the analysis itself needs none of
+# these. Install alongside requirements.txt:
+#
+#     python -m pip install -r requirements-dev.txt
+#     python -m pytest tests/ -v
+
+pytest
+
+# tests/test_input_files.py parses the YAML configuration and CITATION.cff
+pyyaml
+
+# tests/test_audit_corrections.py validates CITATION.cff against the
+# Citation File Format 1.2.0 schema. cffconvert is used only as the source
+# of that schema; the test skips if either package is absent.
+jsonschema
+cffconvert

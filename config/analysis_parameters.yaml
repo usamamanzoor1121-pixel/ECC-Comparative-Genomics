@@ -97,8 +97,12 @@ clustering_threshold_sweep:
   held_constant: mode 1, defragmentation on, translation table 11, K 3, beta 0, seed 42
 
 presence_calling:
-  # six independent definitions of gene presence; data/processed holds one
-  # presence/absence matrix per definition
+  # Six ALTERNATIVE analytical definitions of target presence; one
+  # presence/absence matrix per definition in data/processed. They are
+  # not statistically independent: five read the same product
+  # annotations, four traverse the same gene families, and all six use
+  # the same 148 genomes. Varying them measures sensitivity to
+  # annotation, gene-family assignment and domain classification.
   A_single_cluster:
     rule: >-
       present if the genome carries a member of any keyword-matched gene

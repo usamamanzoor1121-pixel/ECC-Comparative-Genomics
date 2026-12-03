@@ -94,7 +94,13 @@ assumptions at all.
 | SrfA x SrfC | **not interpretable** | not significant | explained by physical linkage |
 
 The haemagglutinin-flagellin association also survives re-fitting on the
-independent half-loci tree.
+independent half-loci tree (LR 18.82, Bonferroni chi-square *P* = 0.0034).
+
+The parametric bootstrap has a resolution floor: with 100 replicates and 10
+fitted hypotheses the Bonferroni-corrected bootstrap *P* cannot fall below
+0.099, and all three pairs sit at exactly that value. It therefore shows only
+that each observed likelihood ratio exceeded all 100 null replicates, and the
+chi-square Bonferroni values carry the significance statements.
 
 ## Identifiability is checked before a likelihood ratio is believed
 
@@ -120,7 +126,7 @@ two-sided values are the ones reported.
 ## Genomic organisation
 
 Determinants that co-occur statistically are not physically associated;
-*srfABC* is invariantly contiguous:
+the *srfABC* genes are adjacent in every genome carrying them:
 
 | Gene pair | Carrying both | Resolvable | Unresolved | Median separation | Within 20 kb |
 |---|---:|---:|---:|---:|---:|
@@ -131,9 +137,30 @@ Determinants that co-occur statistically are not physically associated;
 | *srfB* x *srfC* | 144 | 144 | 0 | **0 bp** | 144 of 144 |
 | *srfA* x *srfC* | 146 | 146 | 0 | **2,983 bp** | 146 of 146 |
 
-The *srfA* x *srfC* separation spans *srfB*, with a median of one intervening
-coding sequence; its two extra carriers are genomes in which *srfA* and
-*srfC* are called present and *srfB* is not.
+**What the three rows mean, and what they do not.** 146 genomes carry both
+*srfA* and *srfC*; 144 of those also carry an intact *srfB* coding sequence.
+The two exceptions - `GCF_004801595.1` and `GCF_018595775.1` - are not
+missing the gene: each carries a RefSeq-annotated **pseudogene** at the
+*srfB* position, `E7729_RS10190` (frameshifted) and `KKQ43_RS07360`
+(internal stop), both with the product *virulence factor SrfB*. Pseudogenes
+were excluded from the pan-genome because PPanGGOLiN was run with
+`use_pseudo: false`, so those two genomes carry no *srfB* **call** while the
+locus position is occupied. In both, no other coding sequence lies between
+*srfA* and *srfC*.
+
+So the locus is structurally present in all 146 carriers, and
+**a complete three-gene arrangement of intact coding sequences is present in
+144.** Nothing here should be read as 146 genomes carrying a complete
+contiguous *srfABC* locus.
+
+**How the distances were measured.** Each value is the edge-to-edge gap
+between the closest pair of instances on the same contig - `max(start₂ −
+stop₁, start₁ − stop₂, 0)` - so it is clamped at zero where two genes abut or
+overlap. The *srfA*–*srfC* gap therefore spans *srfB* and the two short
+intergenic gaps either side of it, which is why it is 2,983 bp rather than a
+few base pairs; the median number of intervening coding sequences for that
+pair is one. All three medians were re-derived independently from the
+coordinates in `S13_neighbourhood_gene_loci.csv`.
 
 A pair is **unresolved** when the two genes lie on different contigs whose ends
 are close enough that a separation below 20 kb remains possible. Unresolved
@@ -182,7 +209,7 @@ describes covariation between allele classes, not between a gene and its
 absence. The genes are 2.19 Mb apart in the median carrier and never within
 20 kb in any resolvable genome, so whatever links them is not a shared locus.
 
-*srfABC* is the opposite case: 5 bp and 0 bp adjacent spacing in all 144 carriers is
+*srfABC* is the opposite case: 5 bp and 0 bp spacing between neighbouring genes in all 144 genomes carrying three intact coding sequences is
 conserved locus organisation, and it explains the statistical association
 completely. Co-transcription has not been tested, and is not claimed.
 

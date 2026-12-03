@@ -86,8 +86,11 @@ precision.** No result in this repository is stratified by species.
 
 18 genomes form the ANI reference panel: 16 *Enterobacter* reference or
 type-strain genomes - one per named species of the complex and its close
-relatives, 14 of them type strains - plus *Klebsiella pneumoniae* HS11286 and
-*Escherichia coli* K-12 MG1655 as outgroups. Accessions and roles are in
+relatives, 12 of the 16 being type strains - plus *Klebsiella pneumoniae*
+HS11286 and *Escherichia coli* K-12 MG1655 as outgroups, both of which are
+also type strains. 14 of the 18 are type strains in total; the four
+*Enterobacter* entries that are not are *E. cloacae*, *E. cloacae* subsp.
+*cloacae*, *E. cloacae* subsp. *dissolvens* and *E. bugandensis*. Accessions and roles are in
 [`../data/reference/ani_reference_genomes.tsv`](../data/reference/ani_reference_genomes.tsv).
 
 One genome per named species is the minimum that makes assignment possible,

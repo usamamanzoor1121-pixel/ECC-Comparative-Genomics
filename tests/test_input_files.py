@@ -180,15 +180,51 @@ def test_yaml_parses(rel):
     assert isinstance(obj, dict) and obj
 
 
-def test_citation_has_no_invented_author():
+CONFIRMED_AUTHORS = [
+    ("Usama", "Manzoor", "Jinnah Sindh Medical University"),
+    ("Ayesha", "Khalid", "Lahore College for Women University"),
+    ("Yulia A.", "Medvedeva",
+     "Muhammad Bin Zaid University of Artificial Intelligence"),
+]
+
+
+def test_citation_carries_the_confirmed_author_list():
+    """The author list, its order and the affiliations are all pinned.
+
+    Authorship was confirmed on 3 December 2026. This test fails if a name,
+    an affiliation or the author order changes, or if a fourth author
+    appears, so that the attribution cannot drift unnoticed.
+    """
     yaml = pytest.importorskip("yaml")
     cff = yaml.safe_load((ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-    assert cff["authors"], "CITATION.cff must carry an authors entry"
-    # authorship is unconfirmed, so no personal name may be asserted
-    for a in cff["authors"]:
-        assert "family-names" not in a and "given-names" not in a, (
-            "a personal author name has appeared in CITATION.cff; confirm "
-            "authorship deliberately rather than by accident")
+    authors = cff["authors"]
+    assert len(authors) == len(CONFIRMED_AUTHORS), (
+        f"expected {len(CONFIRMED_AUTHORS)} authors, found {len(authors)}")
+    for i, (given, family, affil) in enumerate(CONFIRMED_AUTHORS):
+        a = authors[i]
+        assert a.get("given-names") == given, (
+            f"author {i + 1}: given-names {a.get('given-names')!r} != {given!r}")
+        assert a.get("family-names") == family, (
+            f"author {i + 1}: family-names {a.get('family-names')!r} "
+            f"!= {family!r}")
+        assert a.get("affiliation") == affil, (
+            f"author {i + 1}: affiliation {a.get('affiliation')!r} != {affil!r}")
+
+
+def test_citation_invents_no_personal_or_doi_metadata():
+    """No ORCID, email or DOI was supplied, so none may appear."""
+    yaml = pytest.importorskip("yaml")
+    raw = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+    cff = yaml.safe_load(raw)
+    for i, a in enumerate(cff["authors"], 1):
+        assert "orcid" not in a, (
+            f"author {i} carries an ORCID; none was supplied")
+        assert "email" not in a, (
+            f"author {i} carries an email address; none was supplied")
+    assert "doi" not in cff, "no DOI has been minted, so none may be asserted"
+    assert "0000-0000-0000-0000" not in raw.split("authors:")[-1], (
+        "the ORCID format template must stay in the header comment, not in "
+        "the author entries")
 
 
 # --------------------------------------------------------------------------

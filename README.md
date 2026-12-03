@@ -16,7 +16,7 @@ Two features make the ECC genomically awkward and scientifically interesting. Th
 
 Pan-genome analysis is the natural framework for describing that gene space, because it supplies a defined gene-family structure across a population rather than isolated similarity hits. But between the pan-genome and any biological conclusion sits a step that is rarely examined. A named determinant has to be **mapped** onto gene families, and that mapping requires two decisions: which sequence clusters constitute the determinant, and how annotation text selects them. Both decisions bite hardest where the biology is most interesting. Hypervariable surface genes fragment across clusters at a fixed identity threshold; multidomain proteins that share a conserved module coalesce into one cluster.
 
-This project characterises the ECC pan-genome, establishes the genome-based taxonomy and core-genome phylogeny of the collection, and then examines a 17-target marker panel under **six independent definitions of gene presence** — five annotation-based and one protein-domain search that uses no annotation text at all. Prevalence estimation, association testing, phylogenetic comparative analysis and genomic-neighbourhood analysis are repeated under each definition, so that the dependence of every conclusion on the definition is measurable rather than assumed.
+This project characterises the ECC pan-genome, establishes the genome-based taxonomy and core-genome phylogeny of the collection, and then examines a 17-target marker panel under **six alternative analytical definitions of target presence** — five annotation-based and one protein-domain search that uses no annotation text at all. Prevalence estimation, association testing, phylogenetic comparative analysis and genomic-neighbourhood analysis are repeated under each definition, so that the sensitivity of every conclusion to annotation, gene-family assignment and domain-based classification is measurable rather than assumed. The six are not statistically independent: they share annotations, gene families and genomes by construction, and agreement across them is evidence of robustness to the mapping decision, not independent replication.
 
 ---
 
@@ -147,7 +147,7 @@ CdiA toxins and filamentous haemagglutinins share an N-terminal two-partner secr
 
 ### Genomic organisation
 
-The determinants that co-occur statistically are **not** physically associated, while *srfABC* is invariantly contiguous:
+The determinants that co-occur statistically are **not** physically associated, while the *srfABC* genes are adjacent in every genome that carries them:
 
 | Gene pair | Carrying both | Resolvable | Unresolved | Median separation | Within 20 kb |
 |---|---:|---:|---:|---:|---:|
@@ -157,6 +157,31 @@ The determinants that co-occur statistically are **not** physically associated, 
 | *srfA* × *srfB* | 144 | 144 | 0 | **5 bp** | 144 of 144 |
 | *srfB* × *srfC* | 144 | 144 | 0 | **0 bp** | 144 of 144 |
 | *srfA* × *srfC* | 146 | 146 | 0 | **2,983 bp** | 146 of 146 |
+
+**What the three rows mean, and what they do not.** 146 genomes carry both
+*srfA* and *srfC*; 144 of those also carry an intact *srfB* coding sequence.
+The two exceptions — `GCF_004801595.1` and `GCF_018595775.1` — are not
+missing the gene: each carries a RefSeq-annotated **pseudogene** at the
+*srfB* position, `E7729_RS10190` (frameshifted) and `KKQ43_RS07360`
+(internal stop), both with the product *virulence factor SrfB*. Pseudogenes
+were excluded from the pan-genome because PPanGGOLiN was run with
+`use_pseudo: false`, so those two genomes carry no *srfB* **call** while the
+locus position is occupied. In both, no other coding sequence lies between
+*srfA* and *srfC*.
+
+So the locus is structurally present in all 146 carriers, and
+**a complete three-gene arrangement of intact coding sequences is present in
+144.** Nothing here should be read as 146 genomes carrying a complete
+contiguous *srfABC* locus.
+
+**How the distances were measured.** Each value is the edge-to-edge gap
+between the closest pair of instances on the same contig — `max(start₂ −
+stop₁, start₁ − stop₂, 0)` — so it is clamped at zero where two genes abut or
+overlap. The *srfA*–*srfC* gap therefore spans *srfB* and the two short
+intergenic gaps either side of it, which is why it is 2,983 bp rather than a
+few base pairs; the median number of intervening coding sequences for that
+pair is one. All three medians were re-derived independently from the
+coordinates in `S13_neighbourhood_gene_loci.csv`.
 
 A pair is *unresolved* when the two genes lie on different contigs whose ends are close enough that a separation below 20 kb remains possible. Unresolved pairs are never counted as evidence of physical separation. The *srfABC* arrangement is described as conserved locus organisation; co-transcription has not been tested.
 
@@ -198,9 +223,39 @@ Three different things can be meant by "reproducing this analysis", and they are
 
 | Level | Achievable here? |
 |---|---|
-| **Reproducing the reported results from the stored outputs** — recomputing every number, table and figure from the files in `results/` and `tables/` | **Yes.** The tests in `tests/` do exactly this, and the figure script regenerates every figure. |
+| **Reproducing the reported results from the stored outputs** — recomputing every number and table from the files in `results/` and `tables/` | **Yes.** The 209 tests in `tests/` do exactly this, with no external data. Eight of the ten figures also regenerate byte for byte; see the note below. |
 | **Re-running the analysis with the documented workflow** — rebuilding the pan-genome and downstream analyses from the genome accessions | **Yes, with caveats.** All parameters are recorded and all scripts are included. Requires retrieving ~2 GB of genomes from NCBI, a Linux or WSL environment for PPanGGOLiN, and substantial compute. |
 | **Exact reproduction of the original computational environment** | **No.** The MMseqs2 build used for the primary clustering is not recorded in the stored output and cannot be recovered. See the note below. |
+
+### What runs from this repository alone, and what does not
+
+Measured by running each script with the working data directory pointed at an
+empty folder, so that only committed files were reachable:
+
+| Script | Outcome |
+|---|---|
+| `tests/` — all 209 checks | pass |
+| `scripts/visualisation/16_make_figures.py` | runs; writes all ten figures |
+| `scripts/statistics/12_phylogenetic_comparative.py` | runs; reproduced the priority pairs' likelihood ratios, chi-square p-values and contrast counts exactly |
+| `scripts/validation/V1`, `V2`, `V4` | run |
+| `scripts/validation/V3_cross_analysis_reconciliation.py` | **exits** — its denominator reconciliation completes, but its other three parts need the gene table, the threshold sweep and the within-dataset ANI matrix |
+| `scripts/statistics/09_marker_association_tests.py` | **exits** — it reads `output/table_fisher_pairwise.csv` (the baseline pairwise Fisher table) and the whole-pan-genome Jaccard matrix from the working data directory, neither of which is redistributed here |
+
+**Two of the ten figures do not reproduce byte for byte from committed files
+alone**, and both differ only in their third panel:
+
+- `pan_genome_composition` panel C draws the partition-sensitivity runs from
+  the working data directory. Without them the panel renders empty and the
+  script does **not** fail, so this is a silent degradation. The committed
+  figure is the complete one.
+- `accessory_genome_structure` panel 3 selects Jaccard rows by label; the
+  committed image predates a label harmonisation, so a regenerated figure
+  includes one row the committed image omits.
+
+Neither difference is non-determinism: two independent renders were
+byte-identical for all ten figures. Full detail in
+[`workflow/README.md`](workflow/README.md) and
+[`figures/README.md`](figures/README.md).
 
 ### The MMseqs2 version limitation
 
@@ -304,12 +359,21 @@ This repository. A permanent archived snapshot has **not** yet been created; if 
 A manuscript describing this work is in preparation. Until it appears, please cite the repository:
 
 ```
-[Author list to be confirmed]. Comparative Pan-Genome Analysis and Targeted
-Marker Association of the Enterobacter cloacae Complex. GitHub repository,
-2026. https://github.com/usamamanzoor1121-pixel/ECC-Comparative-Genomics
+Manzoor U, Khalid A, Medvedeva YA. Comparative Pan-Genome Analysis and
+Targeted Marker Association of the Enterobacter cloacae Complex. GitHub
+repository, 2026.
+https://github.com/usamamanzoor1121-pixel/ECC-Comparative-Genomics
 ```
 
-Machine-readable metadata is in [`CITATION.cff`](CITATION.cff). Author details, ORCIDs and affiliations are placeholders pending confirmation; no authorship, journal, DOI or publication date has been assumed.
+### Authors
+
+| Author | Affiliation |
+|---|---|
+| Usama Manzoor | Jinnah Sindh Medical University |
+| Ayesha Khalid | Lahore College for Women University |
+| Yulia A. Medvedeva | Muhammad Bin Zaid University of Artificial Intelligence |
+
+Machine-readable metadata is in [`CITATION.cff`](CITATION.cff). No ORCID identifiers or email addresses are recorded, because none were supplied. No DOI is recorded: no archived snapshot has been minted, and no journal or publication date is asserted.
 
 ---
 

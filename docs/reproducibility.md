@@ -8,7 +8,7 @@ repository and which are not.
 
 | Level | Achievable? |
 |---|---|
-| **1. Recompute the reported results from the stored outputs** - every number, table and figure from the files in `../results/` and `../tables/` | **Yes** |
+| **1. Recompute the reported results from the stored outputs** - every number and table from the files in `../results/` and `../tables/`, and eight of the ten figures byte for byte | **Yes** |
 | **2. Re-run the documented workflow** - rebuild the pan-genome and the downstream analyses from the genome accessions | **Yes, with caveats** |
 | **3. Reproduce the original computational environment exactly** | **No** |
 
@@ -25,16 +25,28 @@ stored results are internally consistent, and that the headline numbers quoted
 in `README.md` and `docs/` match the files they are quoted from. No genome
 data, no network access and no external tools are required.
 
-Every figure regenerates from committed files alone:
+The figure script also runs from committed files alone:
 
 ```bash
 python scripts/visualisation/16_make_figures.py
 ```
 
-The statistical and comparative stages (9 and 10) also re-run from the
-committed presence matrices and trees, so the association statistics, the
-phylogenetic comparative tests, the genomic-neighbourhood analysis and the
-four independent checks can all be recomputed without the genome data.
+It is deterministic - two independent runs give byte-identical PNGs - and
+eight of its ten figures reproduce the committed images byte for byte. The
+two that do not are documented in [`../figures/README.md`](../figures/README.md);
+both differ only in their third panel, one because that panel needs the
+partition-sensitivity runs and one because of a row label that has since
+been harmonised.
+
+Of the downstream stages, **what was demonstrated** is this: the
+phylogenetic comparative tests re-run from the committed trees and matrices
+and reproduce the priority pairs' likelihood ratios, chi-square p-values and
+contrast counts exactly; and three of the four validation checks run to
+completion. Stage 9 does **not** run from committed files alone - it reads the
+baseline pairwise Fisher table and the whole-pan-genome Jaccard matrix from
+the working data directory - and validation check 3 needs the gene table, the
+threshold sweep and the ANI matrix for three of its four parts. The per-script
+outcomes are tabulated in [`../workflow/README.md`](../workflow/README.md).
 
 ### Level 2: re-running the workflow
 

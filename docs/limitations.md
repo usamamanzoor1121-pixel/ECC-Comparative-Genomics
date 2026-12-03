@@ -172,7 +172,7 @@ in this repository. See [`reproducibility.md`](reproducibility.md).
 
 | Item | Status |
 |---|---|
-| Authorship, affiliations, funding | **not confirmed**; `CITATION.cff` carries a placeholder author entry |
+| Authorship and affiliations | **confirmed** 3 December 2026 and recorded in `CITATION.cff` and `README.md`. Funding is not stated, and no ORCID identifier or email address is recorded, because none was supplied |
 | Archived snapshot and DOI | **none minted** |
 | External deposit of the derived results | **none**; this repository is the only location |
 
@@ -191,6 +191,10 @@ The findings that do not depend on the choices above:
 - the haemagglutinin/TPS-flagellin association survives Bonferroni
   correction, two phylogenetic tests, an independent tree, a second presence
   definition and genome deduplication;
-- *srfABC* is contiguous in all 144 carriers with no unresolved genome;
+- the *srfABC* genes are adjacent in every genome carrying them, with no
+  genome in which the assembly leaves the question open: a complete
+  three-gene arrangement of intact coding sequences in 144, and the
+  *srfB* position occupied by an annotated pseudogene in the other two of
+  the 146 *srfA*/*srfC* carriers;
 - an intrinsic chromosomal class C cephalosporinase is present in every
   genome, and acquired plasmid-mediated class C determinants in 6 of 148.

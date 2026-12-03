@@ -2,7 +2,7 @@
 
 Every file in this repository, what it is for, and why it is here - together with every file that was deliberately left out and the reason.
 
-**Included:** 177 files, 8.7 MB.  
+**Included:** 179 files, 8.8 MB.  
 **Excluded and documented below:** 13 large inputs or intermediates and 7 categories of non-analysis material.
 
 The machine-readable form of this inventory, including the exclusions, is `PROJECT_FILE_INVENTORY.csv` in the directory above this repository.
@@ -15,21 +15,22 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 |---|---|---|---|
 | `.gitattributes` | configuration | 665 B | line endings and diff behaviour |
 | `.gitignore` | configuration | 2.8 KB | excludes manuscripts, credentials, working data and large intermediates |
-| `CHANGELOG.md` | documentation | 2.8 KB | what each release of this repository contains |
-| `CITATION.cff` | citation metadata | 2.1 KB | machine-readable citation; authorship unconfirmed |
+| `CHANGELOG.md` | documentation | 7.0 KB | what each release of this repository contains |
+| `CITATION.cff` | citation metadata | 2.7 KB | machine-readable citation with the confirmed author list and affiliations |
 | `LICENSE` | licence | 1.1 KB | MIT licence for the repository contents |
 | `NOTICE.md` | file | 1.4 KB | repository file |
-| `PROJECT_FILE_INVENTORY.md` | documentation | 21.8 KB | this inventory: every file, its purpose and the decision taken |
-| `README.md` | documentation | 23.8 KB | entry point: question, methods, findings, limitations |
-| `checksums.sha256.tsv` | integrity manifest | 19.2 KB | SHA-256 of every tracked file |
+| `PROJECT_FILE_INVENTORY.md` | documentation | 22.0 KB | this inventory: every file, its purpose and the decision taken |
+| `README.md` | documentation | 27.7 KB | entry point: question, methods, findings, limitations |
+| `checksums.sha256.tsv` | integrity manifest | 19.4 KB | SHA-256 of every tracked file |
 | `environment.yml` | configuration | 1.1 KB | conda environment including the non-Python tools |
+| `requirements-dev.txt` | file | 526 B | repository file |
 | `requirements.txt` | configuration | 780 B | pinned Python dependencies |
 
 ### `config/`
 
 | File | Type | Size | Purpose |
 |---|---|---|---|
-| `analysis_parameters.yaml` | configuration manifest | 8.7 KB | records the parameters, accessions and software versions the analysis used |
+| `analysis_parameters.yaml` | configuration manifest | 9.0 KB | records the parameters, accessions and software versions the analysis used |
 | `genome_accessions.tsv` | configuration manifest | 29.3 KB | records the parameters, accessions and software versions the analysis used |
 | `project_config.yaml` | configuration manifest | 4.3 KB | records the parameters, accessions and software versions the analysis used |
 | `software_versions.tsv` | configuration manifest | 2.0 KB | records the parameters, accessions and software versions the analysis used |
@@ -66,7 +67,7 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 
 | File | Type | Size | Purpose |
 |---|---|---|---|
-| `README.md` | reference manifest | 1.7 KB | identifies the ANI reference panel |
+| `README.md` | reference manifest | 1.9 KB | identifies the ANI reference panel |
 | `ani_reference_genomes.tsv` | reference manifest | 3.8 KB | identifies the ANI reference panel |
 
 ### `docs/`
@@ -74,23 +75,23 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 | File | Type | Size | Purpose |
 |---|---|---|---|
 | `README.md` | documentation | 1.4 KB | background, methods, results, interpretation and limitations |
-| `biological_interpretation.md` | documentation | 10.3 KB | background, methods, results, interpretation and limitations |
-| `data_description.md` | documentation | 5.2 KB | background, methods, results, interpretation and limitations |
-| `glossary.md` | documentation | 9.5 KB | background, methods, results, interpretation and limitations |
-| `limitations.md` | documentation | 9.0 KB | background, methods, results, interpretation and limitations |
-| `methods.md` | documentation | 12.5 KB | background, methods, results, interpretation and limitations |
-| `reproducibility.md` | documentation | 7.2 KB | background, methods, results, interpretation and limitations |
+| `biological_interpretation.md` | documentation | 10.9 KB | background, methods, results, interpretation and limitations |
+| `data_description.md` | documentation | 5.4 KB | background, methods, results, interpretation and limitations |
+| `glossary.md` | documentation | 9.8 KB | background, methods, results, interpretation and limitations |
+| `limitations.md` | documentation | 9.3 KB | background, methods, results, interpretation and limitations |
+| `methods.md` | documentation | 13.2 KB | background, methods, results, interpretation and limitations |
+| `reproducibility.md` | documentation | 8.0 KB | background, methods, results, interpretation and limitations |
 | `research_objectives.md` | documentation | 4.9 KB | background, methods, results, interpretation and limitations |
-| `research_overview.md` | documentation | 6.2 KB | background, methods, results, interpretation and limitations |
-| `results.md` | documentation | 15.5 KB | background, methods, results, interpretation and limitations |
+| `research_overview.md` | documentation | 6.6 KB | background, methods, results, interpretation and limitations |
+| `results.md` | documentation | 17.2 KB | background, methods, results, interpretation and limitations |
 | `scientific_background.md` | documentation | 7.5 KB | background, methods, results, interpretation and limitations |
-| `statistical_analysis.md` | documentation | 8.3 KB | background, methods, results, interpretation and limitations |
+| `statistical_analysis.md` | documentation | 9.2 KB | background, methods, results, interpretation and limitations |
 
 ### `figures/`
 
 | File | Type | Size | Purpose |
 |---|---|---|---|
-| `README.md` | figure manifest | 2.6 KB | caption and source files for each figure |
+| `README.md` | figure manifest | 3.4 KB | caption and source files for each figure |
 | `figure_manifest.csv` | figure manifest | 8.5 KB | caption and source files for each figure |
 
 ### `figures/main/`
@@ -232,7 +233,7 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 | File | Type | Size | Purpose |
 |---|---|---|---|
 | `09_marker_association_tests.py` | analysis script | 24.3 KB | association and comparative statistics |
-| `11_accessory_structure.py` | analysis script | 13.9 KB | association and comparative statistics |
+| `11_accessory_structure.py` | analysis script | 14.0 KB | association and comparative statistics |
 | `12_phylogenetic_comparative.py` | analysis script | 30.3 KB | association and comparative statistics |
 | `12_phylogenetic_comparative_reference_implementation.py` | analysis script | 23.7 KB | association and comparative statistics |
 
@@ -310,9 +311,10 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 
 | File | Type | Size | Purpose |
 |---|---|---|---|
-| `README.md` | test | 1.2 KB | integrity and consistency check |
+| `README.md` | test | 2.0 KB | integrity and consistency check |
+| `test_audit_corrections.py` | test | 13.7 KB | integrity and consistency check |
 | `test_data_integrity.py` | test | 13.7 KB | integrity and consistency check |
-| `test_input_files.py` | test | 11.0 KB | integrity and consistency check |
+| `test_input_files.py` | test | 12.5 KB | integrity and consistency check |
 | `test_result_consistency.py` | test | 17.8 KB | integrity and consistency check |
 
 ### `workflow/`
@@ -322,14 +324,14 @@ The machine-readable form of this inventory, including the exclusions, is `PROJE
 | `01_genome_acquisition_and_quality_control.md` | workflow documentation | 3.6 KB | per-stage inputs, parameters, outputs and quality control |
 | `02_pangenome_construction.md` | workflow documentation | 4.7 KB | per-stage inputs, parameters, outputs and quality control |
 | `03_pangenome_openness.md` | workflow documentation | 2.7 KB | per-stage inputs, parameters, outputs and quality control |
-| `04_taxonomic_assignment.md` | workflow documentation | 3.8 KB | per-stage inputs, parameters, outputs and quality control |
+| `04_taxonomic_assignment.md` | workflow documentation | 3.9 KB | per-stage inputs, parameters, outputs and quality control |
 | `05_gene_table.md` | workflow documentation | 2.3 KB | per-stage inputs, parameters, outputs and quality control |
-| `06_marker_panel_definition.md` | workflow documentation | 5.9 KB | per-stage inputs, parameters, outputs and quality control |
+| `06_marker_panel_definition.md` | workflow documentation | 6.6 KB | per-stage inputs, parameters, outputs and quality control |
 | `07_protein_domain_evidence.md` | workflow documentation | 5.3 KB | per-stage inputs, parameters, outputs and quality control |
 | `08_core_genome_phylogeny.md` | workflow documentation | 4.3 KB | per-stage inputs, parameters, outputs and quality control |
 | `09_association_statistics.md` | workflow documentation | 6.4 KB | per-stage inputs, parameters, outputs and quality control |
-| `10_comparative_and_organisation.md` | workflow documentation | 9.1 KB | per-stage inputs, parameters, outputs and quality control |
-| `README.md` | workflow documentation | 3.9 KB | per-stage inputs, parameters, outputs and quality control |
+| `10_comparative_and_organisation.md` | workflow documentation | 10.9 KB | per-stage inputs, parameters, outputs and quality control |
+| `README.md` | workflow documentation | 5.9 KB | per-stage inputs, parameters, outputs and quality control |
 
 ## Excluded: large inputs and intermediates
 

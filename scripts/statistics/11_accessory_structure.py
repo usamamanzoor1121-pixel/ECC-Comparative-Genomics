@@ -239,7 +239,9 @@ def main() -> None:
                 "pct_pairs_identical": round(
                     100 * float(np.mean(sim == 1.0)), 2)}
 
-    jac_rows = [jac_summary(XA, "17-target panel, single-cluster calls")]
+    # this label is matched verbatim by the figure script's row selector in
+    # scripts/visualisation/16_make_figures.py; keep the two in step
+    jac_rows = [jac_summary(XA, "17-target panel")]
     var_cols = [c for c in A.columns if 0 < A[c].sum() < len(A)]
     jac_rows.append(jac_summary(A[var_cols].to_numpy(float),
                                 f"variable panel genes only ({len(var_cols)})"))

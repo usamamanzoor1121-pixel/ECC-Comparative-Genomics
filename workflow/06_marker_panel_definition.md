@@ -55,6 +55,17 @@ a sixth that uses no annotation text at all.
 | **D-pure** | the same closure restricted to families where at least half the members carry it | no |
 | **E** protein domain (stage 7) | any protein of the genome carries the target Pfam domain | **yes** |
 
+These six are **alternative analytical definitions, not statistically
+independent measurements.** Five of the six read the same NCBI product
+annotations, four of those traverse the same MMseqs2 gene families, and all
+six are computed on the same 148 genomes, so their results are strongly
+correlated by construction. What varying them measures is *sensitivity* -
+how much a prevalence or an association depends on annotation text, on
+gene-family assignment, and on domain-based classification. Agreement across
+them is therefore evidence that a finding does not rest on one mapping
+decision; it is not independent replication, and the p-values from different
+schemes must not be combined or treated as repeated trials.
+
 Scheme C is the most exposed to annotation drift: the 148 genomes carry 148
 different RefSeq annotation releases, so a gene can be "absent" under C purely
 because its genome was annotated in a different year. Scheme D is the call a

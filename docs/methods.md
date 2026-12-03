@@ -101,6 +101,17 @@ Six definitions of gene presence were then applied:
 
 Only E is independent of annotation text.
 
+These six are **alternative analytical definitions, not statistically
+independent measurements.** Five of the six read the same NCBI product
+annotations, four of those traverse the same MMseqs2 gene families, and all
+six are computed on the same 148 genomes, so their results are strongly
+correlated by construction. What varying them measures is *sensitivity* -
+how much a prevalence or an association depends on annotation text, on
+gene-family assignment, and on domain-based classification. Agreement across
+them is therefore evidence that a finding does not rest on one mapping
+decision; it is not independent replication, and the p-values from different
+schemes must not be combined or treated as repeated trials.
+
 ## Protein-domain evidence
 
 Profile HMMs for a fixed, pre-specified list of Pfam families were retrieved

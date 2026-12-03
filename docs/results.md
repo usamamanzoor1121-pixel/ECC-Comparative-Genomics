@@ -175,7 +175,15 @@ Both flagellin associations become **inestimable** under the four definitions
 in which flagellin is universal. That is the correct consequence of a variable
 becoming constant, not a failure of the test.
 
-### Why the SrfA x SrfC likelihood ratio is not interpretable
+The haemagglutinin-flagellin association also survives re-fitting on the
+independent half-loci tree (LR 18.82, Bonferroni chi-square *P* = 0.0034).
+
+The parametric bootstrap carries a resolution floor and is reported with
+one: at 100 replicates and 10 fitted hypotheses the corrected bootstrap
+*P* cannot fall below 0.099, and all three pairs sit at exactly that value.
+The bootstrap therefore shows only that each observed likelihood ratio
+exceeded all 100 null replicates; the significance statements rest on the
+chi-square Bonferroni values. See [`statistical_analysis.md`](statistical_analysis.md).
 
 From `marker_associations/srfA_srfC_pagel_diagnostics.json`: only two genomes
 lack the genes, so **two of the four joint states are never observed**, and
@@ -259,10 +267,30 @@ From `tables/main/genomic_neighbourhoods.csv` and
 | *srfB* x *srfC* | 144 | 144 | 0 | **0 bp** | 144 of 144 |
 | *srfA* x *srfC* | 146 | 146 | 0 | **2,983 bp** | 146 of 146 |
 
-The *srfA* x *srfC* row spans *srfB*, with a median of one intervening coding
-sequence, which is why its separation is 2,983 bp rather than a few base
-pairs. Its two extra carriers are genomes in which *srfA* and *srfC* are
-called present and *srfB* is not.
+**What the three rows mean, and what they do not.** 146 genomes carry both
+*srfA* and *srfC*; 144 of those also carry an intact *srfB* coding sequence.
+The two exceptions - `GCF_004801595.1` and `GCF_018595775.1` - are not
+missing the gene: each carries a RefSeq-annotated **pseudogene** at the
+*srfB* position, `E7729_RS10190` (frameshifted) and `KKQ43_RS07360`
+(internal stop), both with the product *virulence factor SrfB*. Pseudogenes
+were excluded from the pan-genome because PPanGGOLiN was run with
+`use_pseudo: false`, so those two genomes carry no *srfB* **call** while the
+locus position is occupied. In both, no other coding sequence lies between
+*srfA* and *srfC*.
+
+So the locus is structurally present in all 146 carriers, and
+**a complete three-gene arrangement of intact coding sequences is present in
+144.** Nothing here should be read as 146 genomes carrying a complete
+contiguous *srfABC* locus.
+
+**How the distances were measured.** Each value is the edge-to-edge gap
+between the closest pair of instances on the same contig - `max(start₂ −
+stop₁, start₁ − stop₂, 0)` - so it is clamped at zero where two genes abut or
+overlap. The *srfA*–*srfC* gap therefore spans *srfB* and the two short
+intergenic gaps either side of it, which is why it is 2,983 bp rather than a
+few base pairs; the median number of intervening coding sequences for that
+pair is one. All three medians were re-derived independently from the
+coordinates in `S13_neighbourhood_gene_loci.csv`.
 
 A pair is **unresolved** when the two genes lie on different contigs whose ends
 are close enough that a separation below 20 kb remains possible. Unresolved
@@ -286,7 +314,7 @@ inserted beside the chromosomal locus:
 | Chromosomal class C x acquired DHA-1 | 4 | 2 | 2 | 0 of 2 |
 
 The determinants that co-occur statistically are **not** physically
-associated. *srfABC* is invariantly contiguous, which explains its statistical
+associated. The *srfABC* genes are adjacent wherever they occur, which explains their statistical
 association completely; co-transcription was not tested and is not claimed.
 
 ## 11. Class C beta-lactamases

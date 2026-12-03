@@ -57,16 +57,43 @@ rather than implied.
 | 6 | **No** - needs the gene table from stage 5 |
 | 7 | **No** - needs the proteomes and network access to InterPro for the Pfam profiles |
 | 8 | **No** - needs the pan-genome and substantial compute |
-| 9 | **Yes** - reads the committed presence matrices |
-| 10 | **Yes** - reads the committed trees, matrices and tables |
+| 9 | **Partly** - the prevalence and association tests read the committed presence matrices, but the script also reads the baseline pairwise Fisher table and the whole-pan-genome Jaccard matrix from the working data directory, and exits if they are absent |
+| 10 | **Mostly** - the comparative tests, the neighbourhood analysis and checks 1, 2 and 4 run from committed files; check 3 needs the gene table, the threshold sweep and the ANI matrix from the working data directory |
 
-The four validation checks in `../scripts/validation/` also run from committed
-files, except the clustering-membership comparison in check 3, which needs the
-threshold-sweep output from stage 2.
+Checks 1, 2 and 4 in `../scripts/validation/` were run from committed files
+alone and completed. Check 3 was run the same way and exits: its
+denominator reconciliation reads the committed matrices, but its other three
+parts need the gene table, the threshold-sweep output and the within-dataset
+ANI matrix, none of which is redistributed.
 
-What *does* run from the repository alone is the recomputation of every
-reported number from the stored results, and the regeneration of every figure.
-That is what `../tests/` exercises.
+### What was actually run, and what it produced
+
+These were executed from a copy of the repository with the working data
+directory pointed at an empty folder, so that only committed files were
+reachable:
+
+| Script | Outcome |
+|---|---|
+| `12_phylogenetic_comparative.py` | ran; reproduced the three priority pairs exactly - LR 17.2422 / 12.7897 / 20.9811, the same chi-square p-values, and contrast counts 33:13, 8:0 and 2:0. The full run, with the parametric bootstrap over all pairs, exceeded a ten-minute probe budget and was not carried to completion |
+| `16_make_figures.py` | ran; wrote all ten figures. Two independent renders were byte-identical to each other, and eight of the ten were byte-identical to the committed PNGs |
+| `V1_model_identifiability.py` | ran |
+| `V2_contrast_test_two_sided.py` | ran |
+| `V4_flag_structurally_dependent_pairs.py` | ran |
+| `V3_cross_analysis_reconciliation.py` | exited: three of its four parts need working data |
+| `09_marker_association_tests.py` | exited: needs the baseline pairwise Fisher table |
+
+The two figures that did not match byte-for-byte differ only in their
+third panel. `pan_genome_composition` panel C reads the partition-sensitivity
+runs from the working data directory and renders empty without them.
+`accessory_genome_structure` panel 3 selects Jaccard rows by label, and the
+committed image was rendered before that label was harmonised, so the
+regenerated figure includes a row the committed one omits. Neither
+difference is non-determinism: the script is deterministic, as the two
+identical renders show.
+
+The recomputation of every reported number from the stored results is what
+`../tests/` exercises, and all 192 of those checks pass with no external
+data.
 
 ## Conventions that hold across all stages
 

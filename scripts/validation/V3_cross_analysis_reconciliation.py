@@ -61,7 +61,7 @@ def denominators() -> pd.DataFrame:
                   if r.n_families_shared_under_D_closure > 0}
     rows = []
     for lab, f in SCHEME_FILES.items():
-        m = pd.read_csv(INT / f, index_col=0)
+        m = pd.read_csv(PROC / f, index_col=0)
         n = m.shape[1]
         sub = allp[allp.scheme == lab]
         pairs = [frozenset((a, b)) for a, b in
@@ -85,7 +85,7 @@ def denominators() -> pd.DataFrame:
     df = pd.DataFrame(rows)
     a_cols = set(pd.read_csv(PROC / SCHEME_FILES["A_single_cluster"],
                              index_col=0).columns)
-    b_cols = set(pd.read_csv(INT / SCHEME_FILES["B_curated_family"],
+    b_cols = set(pd.read_csv(PROC / SCHEME_FILES["B_curated_family"],
                              index_col=0).columns)
     e_cols = set(pd.read_csv(PROC / SCHEME_FILES["E_protein_domain"],
                              index_col=0).columns)

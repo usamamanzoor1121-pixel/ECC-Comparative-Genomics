@@ -111,6 +111,22 @@ insensitive to model misspecification and much less powerful.
 A result supported by both the parametric and the non-parametric test is
 better supported than one resting on either.
 
+### A resolution limit in the parametric bootstrap
+
+The parametric bootstrap uses 100 replicates, so the smallest p-value it can
+return is 1/101 = 0.0099, and the Bonferroni-corrected value over the 10
+fitted hypotheses cannot fall below **0.099**. All three priority pairs sit
+at exactly that floor: an uncorrected bootstrap p of 0.0099 and a corrected
+0.099.
+
+This means the corrected bootstrap p-value **could not have reached 0.05 for
+any pair, however strong the signal.** It is a resolution limit of the
+chosen replicate count, not evidence against the associations, and the
+bootstrap should be read only as "the observed likelihood ratio exceeded
+every one of 100 null replicates" — which it did for all three. The
+chi-square Bonferroni values, which carry no such floor, are the ones on
+which the significance statements rest.
+
 ### Identifiability is checked before a likelihood ratio is believed
 
 A significant likelihood ratio from a non-identifiable model is not evidence.

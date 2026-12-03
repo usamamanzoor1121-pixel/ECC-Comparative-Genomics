@@ -46,4 +46,18 @@ rather than left to taste:
 python scripts/visualisation/16_make_figures.py
 ```
 
-This reads only committed files, so it runs without the genome data.
+The script is deterministic: two independent runs produce byte-identical
+PNGs. Run with no working data directory, it completes and writes all ten
+figures, and **eight of the ten reproduce the committed PNGs byte for byte**.
+
+Two do not, and both differ only in their third panel:
+
+- `pan_genome_composition` panel C draws the partition-sensitivity runs,
+  which live in the working data directory. Without them the panel renders
+  empty - the script does not fail, so this is a silent degradation worth
+  knowing about. The committed figure is the complete one.
+- `accessory_genome_structure` panel 3 selects Jaccard rows by label. The
+  committed image was rendered before that label was harmonised with
+  `S16_jaccard_summary.csv`, so a regenerated figure includes one row that
+  the committed image omits. The regenerated version is the more complete
+  of the two.

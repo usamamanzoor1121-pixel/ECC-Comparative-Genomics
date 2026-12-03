@@ -119,8 +119,12 @@ TPS.
 most variable proteins in the genome. Detected in all 148 genomes here, across
 40 gene families.
 
-**srfABC** - a three-gene locus found contiguous (5 bp and 0 bp spacing) in
-all 144 carriers in this dataset.
+**srfABC locus:** A three-gene locus comprising srfA, srfB and srfC,
+structurally present in 146 genomes. All three genes are annotated as intact
+coding sequences in 144 genomes; in the remaining two, srfB is annotated as
+a pseudogene (one frameshifted and one containing an internal stop codon).
+The pseudogenised copies occupy the expected srfB position between srfA and
+srfC.
 
 **AmpC / class C beta-lactamase** - a cephalosporinase. Intrinsic and
 chromosomal in all ECC members; also found as acquired plasmid-mediated
